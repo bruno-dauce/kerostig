@@ -6,7 +6,7 @@ import { echeanceDepassee } from "./scrapers/echeance.mjs";
 import { extraireDescription, resumerDescription, lienSourceOriginale, lienContactEditeurs } from "./scrapers/extrait.mjs";
 import { trouverAppelConjoint } from "./scrapers/numerosConjoints.mjs";
 import { execFileSync } from "node:child_process";
-import { lastmodAppel, plusRecente, enIso } from "./scrapers/lastmodSitemap.mjs";
+import { lastmodAppel, plusRecente, enIso, plafonner } from "./scrapers/lastmodSitemap.mjs";
 import { descriptionMetaRevue, revuesVoisines } from "./scrapers/ficheRevue.mjs";
 import { titreMetaAppel, descriptionMetaAppel } from "./scrapers/metaAppel.mjs";
 
@@ -834,7 +834,9 @@ export default async function (eleventyConfig) {
         } else if (/(about|mentions-legales|soutenir)\.html$/.test(page.inputPath || "")) {
             t = dateDernierCommit(page.inputPath);
         }
-        return enIso(t);
+        // Plafond commun a toutes les pages : aucun lastmod dans le futur, quelle
+        // que soit la source de la date (appel, dernier commit, horloge du clone).
+        return enIso(plafonner(t));
     });
 
     eleventyConfig.addShortcode("currentYear", () => `${new Date().getFullYear()}`);

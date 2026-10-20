@@ -33,13 +33,23 @@ export function lastmodAppel(call, { maintenant = Date.now(), toleranceJours = 7
     const base = ms(call.dateModification) ?? ms(call.pubDate);
     if (base === null) return null;
 
+    // La cloture ne compte que si elle est DEJA passee : une echeance a venir
+    // n'est pas un changement de contenu, et sa date de cloture serait future.
     let cloture = null;
     const echeance = echeanceSoumission(call);
     if (echeance !== null) {
         const t = echeance + toleranceJours * JOUR_MS;
         if (t <= maintenant) cloture = t;
     }
-    return cloture !== null && cloture > base ? cloture : base;
+    const derniere = cloture !== null && cloture > base ? cloture : base;
+    // Aucun lastmod dans le futur (pubDate ou dateModification mal horodates).
+    return plafonner(derniere, maintenant);
+}
+
+// Plafonne une date (ms) a l'instant donne : un lastmod futur est une erreur
+// que Google signale et ignore.
+export function plafonner(valeurMs, maintenant = Date.now()) {
+    return typeof valeurMs === 'number' && !Number.isNaN(valeurMs) ? Math.min(valeurMs, maintenant) : null;
 }
 
 // La plus recente d'une liste de dates (ms ou null), ou null si aucune n'est fiable.
