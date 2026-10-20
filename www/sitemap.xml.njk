@@ -12,7 +12,10 @@ eleventyExcludeFromCollections: true
         {% if not page.data.robots and (page.data.tag | pageTagIndexable) %}
         <url>
             <loc>{{ meta.url }}{{ page.url | url }}</loc>
-            <lastmod>{{ page.date.toISOString() }}</lastmod>
+            {# Date de contenu, pas date du build : cf lastmodSitemap. Omise quand
+               elle n'est pas fiable. #}
+            {% set dernierChangement = page | lastmodSitemap(calls, journals) %}
+            {% if dernierChangement %}<lastmod>{{ dernierChangement }}</lastmod>{% endif %}
         </url>
         {% endif %}
     {% endfor %}
