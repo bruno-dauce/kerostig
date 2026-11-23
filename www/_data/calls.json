@@ -1,5 +1,75 @@
 [
   {
+    "journal": "Finance Contrôle Stratégie",
+    "abbreviation": "ojsfr",
+    "issn": "2261-5512",
+    "metaTitle": "Appel à contributions : Les entreprises familiales face aux défis contemporains : performance, croissance, mutations et transmission — Numéro spécial Revue FCS Finance - Contrôle – Stratégie",
+    "url": "https://journals.openedition.org/fcs/15851",
+    "title": "Les entreprises familiales face aux défis contemporains : performance, croissance, mutations et transmission",
+    "slug": "ojsfr-appel-a-contributions-les-entreprises-familiales-face-aux-defis-contemporains-performance-croissance-mutations-et-transmission-numero-special-revue-fcs-finance-controle-strategie",
+    "contentHash": "ed0d1efb34104726661e92244d8e0b09b267dc343ea2964fdb615ed22797f08c",
+    "topics": [
+      "Performance financière des entreprises familiales",
+      "Stratégies d'innovation",
+      "Relations sociales, capital humain et engagement des salariés",
+      "Résilience face aux crises",
+      "Responsabilité sociale et environnementale",
+      "Stratégies de croissance, fusion-acquisition et internationalisation",
+      "Successions et préparation des héritiers",
+      "Transmission et enjeux patrimoniaux et fiscaux"
+    ],
+    "description": {
+      "paragraphs": [
+        "Les entreprises familiales jouent un rôle économique majeur dans la création de valeur et l'emploi. Elles se distinguent par l'interaction complexe entre dimensions économiques, patrimoniales, familiales et managériales, ce qui façonne leurs stratégies et décisions.",
+        "Confrontées à la digitalisation, l'intelligence artificielle, la transition environnementale et les changements géopolitiques, ces entreprises doivent adapter leurs modèles pour assurer leur croissance et pérennité. Ce numéro spécial vise à examiner comment elles relèvent ces défis contemporains et à favoriser le dialogue entre chercheurs sur les mécanismes de performance et de transmission.",
+        "La revue accepte des articles empiriques quantitatifs et des revues de littérature portant sur des entreprises familiales de toutes tailles, cotées ou non, dans divers contextes institutionnels et géographiques."
+      ]
+    },
+    "tags": [
+      "entreprises familiales",
+      "gouvernance",
+      "transmission",
+      "performance financière",
+      "stratégie"
+    ],
+    "editors": [
+      {
+        "name": "Edith Ginglinger",
+        "affiliation": "Université Paris-Dauphine PSL"
+      },
+      {
+        "name": "François Aubert",
+        "affiliation": "Université Clermont Auvergne"
+      }
+    ],
+    "associate_editors": [],
+    "dates": [
+      {
+        "date": "2026-12-20T12:00:00.000Z",
+        "description": "Date limite d'envoi des articles",
+        "is_full_paper_submission_deadline": true
+      },
+      {
+        "date": "2027-06-10T12:00:00.000Z",
+        "description": "Notification d'acceptation des articles",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2027-07-01T12:00:00.000Z",
+        "description": "Soumission des manuscrits complets",
+        "is_full_paper_submission_deadline": false
+      }
+    ],
+    "controle": {
+      "longueur": 871,
+      "tauxCopie": 0,
+      "relance": false,
+      "topicsTropLongs": 0
+    },
+    "active": true,
+    "pubDate": "2026-11-23T10:45:09.200Z"
+  },
+  {
     "journal": "Business Horizons",
     "abbreviation": "elsevier",
     "issn": "1873-6068",
@@ -1468,29 +1538,33 @@
     "url": "https://journals.openedition.org/fcs/15844",
     "title": "Gouverner par les comptes ? Comptabilité, accountability et transformations de la gouvernance",
     "slug": "ojsfr-appel-a-contributions-gouverner-par-les-comptes-comptabilite-accountability-et-transformations-de-la-gouvernance-5e-journee-de-recherche-finance-controle-strategie-3-septembre-2027",
-    "contentHash": "4062206d5afa27c8b6077c840f17a84a322db60a3124362a8ed99d72af54827d",
+    "contentHash": "33a044ad72b2bf0f7d9680c6e3826a17d719411883df504b85bd70bd229912cb",
     "topics": [
       "Comptabilité, accountability et architecture de la gouvernance",
-      "Élargissement de l'accountability et pluralité des parties prenantes",
+      "Conseil d'administration et surveillance",
+      "Comités d'audit et comités spécialisés",
+      "Systèmes de contrôle interne",
+      "Audit externe et dispositifs d'assurance",
+      "Accountability envers les parties prenantes",
       "Reporting financier et extra-financier",
-      "Gouvernance par les nombres : indicateurs et performance",
-      "Transformations technologiques de la comptabilité et de la gouvernance",
+      "Gouvernance par les nombres et indicateurs de performance",
       "Intelligence artificielle et reddition des comptes",
-      "Gouvernance des données et algorithmes"
+      "Gouvernance des données et des algorithmes"
     ],
     "description": {
       "paragraphs": [
-        "Cette journée de recherche interroge les interactions entre comptabilité, accountability et gouvernance organisationnelle. Elle dépasse une conception de la comptabilité comme simple technique d'information pour analyser comment les comptes, indicateurs et reportings façonnent activement les structures de gouvernance et les rapports de pouvoir, tandis que les systèmes de gouvernance déterminent ce qui doit être mesuré et rapporté.",
-        "La journée répond à des enjeux contemporains : élargissement de l'accountability au-delà des actionnaires vers une pluralité de parties prenantes, développement du reporting de durabilité, et gouvernance croissante par les nombres et les algorithmes. Elle accueille des recherches quantitatives, qualitatives ou mixtes dans tous les types d'organisations, avec un accent particulier sur les études théorisant explicitement les interactions entre ces trois domaines."
+        "Cette journée de recherche interroge les interactions entre comptabilité, accountability et gouvernance. Elle dépasse une vision instrumentale de la comptabilité pour l'envisager comme un dispositif qui contribue à façonner les structures de responsabilité et les rapports de pouvoir, tandis que ces systèmes de gouvernance déterminent simultanément ce qui doit être mesuré et communiqué.",
+        "La journée s'intéresse à l'élargissement contemporain des responsabilités organisationnelles, qui dépasse la seule accountability financière envers les actionnaires pour inclure des demandes d'une pluralité de parties prenantes concernant les impacts sociaux, environnementaux et territoriaux. Elle explore aussi la question de savoir si la gouvernance s'effectue de plus en plus par les nombres, à travers indicateurs, objectifs chiffrés et systèmes de mesure de performance.",
+        "L'appel accueille des travaux mobilisant diverses perspectives théoriques et méthodologiques, sur les entreprises privées, les organisations publiques, hybrides ou les associations, privilégiant une théorisation explicite des interactions entre comptabilité, accountability et gouvernance."
       ]
     },
     "tags": [
-      "accounting",
-      "governance",
+      "comptabilité",
+      "gouvernance",
       "accountability",
-      "performance measurement",
-      "sustainability reporting",
-      "organizational control"
+      "reporting",
+      "performance",
+      "stakeholders"
     ],
     "editors": [
       {
@@ -1547,8 +1621,8 @@
       }
     ],
     "controle": {
-      "longueur": 899,
-      "tauxCopie": 0.008695652173913044,
+      "longueur": 1153,
+      "tauxCopie": 0,
       "relance": true,
       "topicsTropLongs": 0
     },
@@ -10584,40 +10658,36 @@
     "url": "https://think.taylorandfrancis.com/special_issues/entrepreneurial-ecosystem-leadership-processes-practices-and-contexts/",
     "title": "Entrepreneurial Ecosystem Leadership: Processes, Practices, and Contexts",
     "slug": "tandf-entrepreneurial-ecosystem-leadership-processes-practices-and-contexts",
-    "contentHash": "e466fff2da0f8ac14b2ec210c3581332998eb1e81fe9ba6d8db286771f987248",
+    "contentHash": "84481fc2e5dc3ff8456320f3633382c1e5d692d85eb0ca9afd770cd0511ce2ce",
     "topics": [
-      "Conceptualization and theory of entrepreneurial ecosystem (EE) leadership across formal, informal, individual, collective, organizational, distributed, relational, and processual perspectives",
-      "Dimensions and manifestations of EE leadership (e.g., public, entrepreneurial, community)",
-      "Interaction between EE leadership and other ecosystem elements such as networks, institutions, finance, or culture",
-      "Contextual uniqueness shaping forms and theorization of EE leadership across different institutional, cultural, and geographical settings",
-      "Elements of EE leadership affecting how entrepreneurs and supportive agents cohere around shared norms, values, and goals",
-      "Relational characteristics (e.g., coordination, collaboration, communication) supporting effective ecosystem leadership",
-      "Participation, legitimacy, and authority emergence in EE leadership processes",
-      "How characteristics of ecosystem actors (lived experience, place attachment, prosocial orientation, identity) shape participation in ecosystem leadership",
-      "Activities, practices, and processes constituting ecosystem leadership and their collective goals",
-      "Distribution of leadership activities across ecosystem actors and how interactions shape collective direction and coordinated action",
-      "Forms of leadership and agency emergence, evolution, and enabling coordinated action within EEs",
-      "Evolution of ecosystem leadership across phases of development and consequences of different forms",
-      "Conditions under which leadership can compensate for weaknesses in other ecosystem elements",
-      "Differences in EE leadership across unstable, transforming, and crisis-affected contexts",
-      "Direction provision under sustainability pressures, digital transformation, geopolitical tension, or resource disruption",
-      "Negotiation of competing priorities through EE leadership during simultaneous disruptions",
-      "Measurement and integration of EE leadership activities, practices, and relational processes into existing ecosystem measurement frameworks",
-      "Use of network metrics to assess distribution of participation, influence, and coordination within EE leadership processes",
-      "Measures capturing whether EE leadership is concentrated or distributed, formal or informal, and how these configurations change over time"
+      "Entrepreneurial ecosystem leadership conceptualization",
+      "Formal and informal leadership in ecosystems",
+      "Collective and distributed leadership",
+      "Leadership legitimacy and followership",
+      "Ecosystem orchestration and governance",
+      "Local champions and intermediaries",
+      "Leadership across institutional contexts",
+      "Leadership in stable and crisis-affected ecosystems",
+      "Digitalization and leadership transformation",
+      "Sustainability transitions in ecosystems",
+      "Geopolitical change and ecosystem leadership",
+      "Poly-crisis and ecosystem leadership",
+      "Network coordination and collective action",
+      "Leadership measurement and metrics",
+      "Meso-level leadership processes",
+      "Shared norms and values in ecosystems"
     ],
     "description": {
       "paragraphs": [
-        "This special issue examines leadership within entrepreneurial ecosystems as a central yet underexplored phenomenon shaping ecosystem dynamics and outcomes. Rather than treating leadership as a residual category of individual actors or positions, the issue conceptualizes it as a relational process through which direction develops, priorities are negotiated, support is mobilized, and ecosystem development is influenced. The focus spans stable, transforming, and crisis-affected ecosystems, recognizing that contexts such as digitalization, sustainability transitions, and geopolitical disruptions shape how leadership emerges and evolves.",
-        "The special issue seeks to move beyond describing static ecosystem structures toward explaining how collective action is generated, coordinated, and sustained over time. It welcomes diverse theoretical perspectives and methodological approaches that develop, challenge, extend, or offer alternative conceptualizations of EE leadership. Research should address who assumes leadership roles, how legitimacy and followership emerge, and how different leadership configurations can compensate for weaknesses in networks, resources, or institutions."
+        "This special issue examines entrepreneurial ecosystem leadership as a central but under-theorized phenomenon. While leadership is widely recognized as important for ecosystem success, the field lacks clear conceptualizations of what it is and how it functions. The editors propose understanding ecosystem leadership as a relational process through which direction is developed, priorities are negotiated, and ecosystem development is influenced.",
+        "The special issue invites research across conceptualization, participation and legitimacy, processes and dynamics, transformation and crises, and measurement approaches. Submissions may examine leadership in stable ecosystems or those experiencing institutional transition, technological change, or sustainability pressures. The issue welcomes conceptual and empirical papers using diverse methodologies and interdisciplinary perspectives."
       ]
     },
     "tags": [
       "entrepreneurial ecosystems",
       "leadership",
-      "organizational behavior",
-      "economic development",
-      "ecosystem governance"
+      "ecosystem governance",
+      "regional development"
     ],
     "editors": [
       {
@@ -10634,7 +10704,7 @@
       },
       {
         "name": "Philip T. Roundy",
-        "affiliation": "University of Tennessee Chattanooga"
+        "affiliation": "University of Tennessee (Chattanooga)"
       },
       {
         "name": "Erik Stam",
@@ -10648,23 +10718,29 @@
     "associate_editors": [],
     "dates": [
       {
-        "date": "2026-12-14T11:00:00.000Z",
-        "description": "Online information and early-ideas session for scholars interested in contributing to the special issue",
+        "date": "2026-12-14T12:00:00.000Z",
+        "description": "Online information and early-ideas session for scholars interested in contributing",
         "is_full_paper_submission_deadline": false
       },
       {
-        "date": "2027-02-11T11:00:00.000Z",
-        "description": "Paper development workshop within the conference Entrepreneurial Ecosystems in Times of Rapid Transformation in Tallinn, Estonia",
+        "date": "2027-02-11T12:00:00.000Z",
+        "description": "Paper development workshop at Entrepreneurial Ecosystems in Times of Rapid Transformation conference in Tallinn, Estonia",
         "is_full_paper_submission_deadline": false
       },
       {
-        "date": "2027-12-31T11:00:00.000Z",
+        "date": "2027-12-31T12:00:00.000Z",
         "description": "Manuscript submission deadline",
         "is_full_paper_submission_deadline": true
       }
     ],
     "active": true,
-    "pubDate": "2026-09-26T22:23:50.318Z"
+    "pubDate": "2026-09-26T22:23:50.318Z",
+    "controle": {
+      "longueur": 884,
+      "tauxCopie": 0.058823529411764705,
+      "relance": true,
+      "topicsTropLongs": 0
+    }
   },
   {
     "journal": "Journal of Strategic Marketing",
@@ -11193,26 +11269,26 @@
     "url": "https://link.springer.com/collections/jbjfjjjbcb",
     "title": "State Investment and Entrepreneurs in an International Setting",
     "slug": "springer-state-capitalism-and-entrepreneurs-in-an-international-setting",
-    "contentHash": "3672c8c0d712f6b0b5b250048c367e0efcfd61523b9c9bcbb590a4849995c861",
+    "contentHash": "d9ddaab67d45ece9f7bf2f832275503eadf6fa69bd5517889be7bb802269a797",
     "topics": [
       "State investment forms and functions",
-      "Entrepreneurship across countries",
-      "Government participation in business",
+      "Government participation in entrepreneurship",
       "Strategy and entrepreneurship",
-      "Institutional influence on entrepreneurship"
+      "Institutional influences on entrepreneurship",
+      "International entrepreneurship",
+      "Theory development in state-backed entrepreneurship"
     ],
     "description": {
       "paragraphs": [
-        "This special issue seeks papers exploring how different types and roles of state investment affect entrepreneurship internationally. The issue welcomes both theoretical work grounded in established frameworks and innovative new theories, alongside empirical research on strategy and entrepreneurship in contexts where governments and related institutions play more active roles.",
-        "Submissions should provide rigorous analysis of state investment mechanisms and their entrepreneurial implications across different countries and institutional settings."
+        "This special issue seeks papers examining how different types and roles of state investment affect entrepreneurial activity across various countries. The collection welcomes contributions that rigorously engage with existing theoretical frameworks while also proposing new conceptual approaches to understanding entrepreneurship in contexts where government and related institutions play more active roles.",
+        "The special issue invites both theoretical and empirical work addressing the relationship between state investment mechanisms and entrepreneurial outcomes in international settings."
       ]
     },
     "tags": [
-      "state investment",
       "entrepreneurship",
-      "strategy",
+      "state investment",
       "government policy",
-      "asia pacific"
+      "international business"
     ],
     "editors": [
       {
@@ -11243,7 +11319,7 @@
     "active": true,
     "pubDate": "2026-09-21T08:26:56.052Z",
     "controle": {
-      "longueur": 547,
+      "longueur": 587,
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
@@ -13258,7 +13334,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-09-07T13:38:15.604Z"
+    "pubDate": "2026-09-07T13:38:15.604Z",
+    "gracePeriod": "2026-12-23T10:45:09.200Z"
   },
   {
     "journal": "Management & Avenir",
@@ -13313,7 +13390,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-09-07T13:38:15.604Z"
+    "pubDate": "2026-09-07T13:38:15.604Z",
+    "gracePeriod": "2026-12-23T10:45:09.200Z"
   },
   {
     "journal": "RIMHE Revue Interdisciplinaire Management Homme(s) & Entreprise",
@@ -21221,7 +21299,7 @@
     "url": "https://link.springer.com/collections/ccdbbagabe",
     "title": "Entrepreneurship and the Creation of Decent Work for All",
     "slug": "springer-entrepreneurship-and-the-creation-of-decent-work-for-all",
-    "contentHash": "b30a216399b525c498546f208cb30c4deee69532498c79776ba0b1ef4e3f3d9d",
+    "contentHash": "ec0b29d7a726b3eb1163cef188a4f560d0cdeb87c79e18d7ae26e9e10bfe586e",
     "topics": [
       "Equal pay for work of equal value",
       "Gender discrimination in employment",
@@ -21237,15 +21315,14 @@
     ],
     "description": {
       "paragraphs": [
-        "This multi-journal collection addresses the relationship between entrepreneurship and the creation of decent work, aligned with the United Nations Sustainable Development Goal 8. The collection recognizes that societal changes, environmental crises, and economic disruptions significantly impact employment quality and labor market conditions, and that entrepreneurship may serve as a critical mechanism for generating productive employment and fair working conditions.",
-        "The collection seeks to gather diverse scholarly perspectives on how entrepreneurship can contribute to achieving full and productive employment with decent wages, improved labor market access, and better job opportunities. Submissions may be research or review articles and will undergo rigorous peer review according to each participating journal's standards, with accepted articles published in the submitting journal and highlighted in the collection."
+        "This multi-journal collection examines how entrepreneurship can contribute to creating decent work opportunities globally, aligned with UN Sustainable Development Goal 8. The collection responds to how labor markets and employment quality are affected by societal changes, environmental challenges, and crises, with recent events highlighting the vulnerability of employment and workplace conditions.",
+        "The collection seeks research exploring the relationship between entrepreneurship and working conditions, aiming to support policies and initiatives that promote productive employment, fair compensation, improved labor market access, and better job opportunities for all workers across different contexts and sectors."
       ]
     },
     "tags": [
       "entrepreneurship",
       "decent work",
       "employment",
-      "sustainable development",
       "labor markets",
       "sdg 8"
     ],
@@ -21261,7 +21338,7 @@
     "active": true,
     "pubDate": "2026-09-03T17:13:45.779Z",
     "controle": {
-      "longueur": 924,
+      "longueur": 717,
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
@@ -33277,7 +33354,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-18T07:45:36.781Z"
+    "pubDate": "2026-08-18T07:45:36.781Z",
+    "gracePeriod": "2026-12-23T10:45:09.200Z"
   },
   {
     "journal": "Business Ethics Quarterly",
@@ -33365,8 +33443,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-18T07:45:36.781Z"
+    "active": false,
+    "pubDate": "2026-08-18T07:45:36.781Z",
+    "gracePeriod": "2026-12-23T10:45:09.200Z"
   },
   {
     "journal": "Management and Organization Review",
@@ -33523,7 +33602,8 @@
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2026-12-23T10:45:09.200Z"
   },
   {
     "journal": "Human Resource Management Journal",
@@ -35723,29 +35803,30 @@
     "url": "https://link.springer.com/collections/ehfjdjbhdd",
     "title": "Digital and AI Transformation in Insurance",
     "slug": "springer-digital-and-ai-transformation-in-insurance",
-    "contentHash": "727f6842bbc8623641d8776153c7f3abfada7e6ea26d395c74c4973948f09b00",
+    "contentHash": "e19ae65f3d068596f33d82b33c392972f03ad7b5c4de8085a618390174667640",
     "topics": [
-      "Digital technologies and their impact on insurance",
-      "Artificial intelligence applications in insurance",
-      "Data science in risk identification and pricing",
-      "InsurTechs and automation in insurance",
-      "Risk mitigation and transfer in digital contexts",
-      "Insurance regulation in the digital age",
-      "Consumer implications of digital transformation",
-      "Societal impacts of AI in insurance"
+      "Digital technologies in insurance",
+      "Artificial intelligence and machine learning",
+      "Data science applications",
+      "InsurTechs",
+      "Automation in insurance",
+      "Risk identification and pricing",
+      "Risk mitigation and transfer",
+      "Insurance regulation",
+      "Impact on insurers and consumers"
     ],
     "description": {
       "paragraphs": [
-        "Digital technologies, artificial intelligence, data science, InsurTechs, and automation are reshaping how risks are identified, priced, mitigated, transferred, managed, and regulated. These developments raise important questions not only for re/insurers and regulators, but also for the wider research community.",
-        "This special issue welcomes high-quality empirical, experimental, policy-oriented, and practice-based contributions that deepen our understanding of digital and AI transformation in insurance and related risk-transfer markets. We particularly encourage submissions that speak to broad academic debates while offering clear implications for insurance markets, insurers, consumers, regulators, and society."
+        "Digital and AI technologies are fundamentally changing how the insurance industry operates, from risk assessment and pricing to management and regulation. This transformation raises significant questions for insurers, regulators, and the broader research community about how these changes will reshape insurance markets and their stakeholders.",
+        "The special issue seeks high-quality contributions that combine rigorous empirical, experimental, or policy-oriented research with practical relevance. The editors are particularly interested in work that addresses important academic debates while providing actionable insights for insurance industry participants, consumers, regulators, and society at large."
       ]
     },
     "tags": [
+      "insurance",
       "digital transformation",
       "artificial intelligence",
-      "insurance",
       "risk management",
-      "insurtech"
+      "regulation"
     ],
     "editors": [
       {
@@ -35753,24 +35834,30 @@
         "affiliation": "The Geneva Association"
       },
       {
-        "name": "Ruo Jia",
+        "name": "Ruo (Alex) Jia",
         "affiliation": "Peking University"
       },
       {
-        "name": "Zhiyu Quan",
+        "name": "Zhiyu (Frank) Quan",
         "affiliation": "University of Illinois Urbana-Champaign"
       }
     ],
     "associate_editors": [],
     "dates": [
       {
-        "date": "2027-03-31T10:00:00.000Z",
+        "date": "2027-03-31T12:00:00.000Z",
         "description": "Submission deadline",
         "is_full_paper_submission_deadline": true
       }
     ],
     "active": true,
-    "pubDate": "2026-08-16T21:44:37.523Z"
+    "pubDate": "2026-08-16T21:44:37.523Z",
+    "controle": {
+      "longueur": 702,
+      "tauxCopie": 0,
+      "relance": false,
+      "topicsTropLongs": 0
+    }
   },
   {
     "journal": "The Geneva Papers on Risk and Insurance Issues and Practice",
@@ -37840,31 +37927,30 @@
     "url": "https://link.springer.com/collections/hidfebcjgc",
     "title": "Behavioural Environmental Economics & Policy (BEEP): trends and reflections",
     "slug": "springer-by-invitation-only-behavioural-environmental-economics-and-policy-beep-trends-and-reflections",
-    "contentHash": "4b5f78e9062702119f5c5b2c509a7047230f4f4c8051211811b2a7e0d93d2357",
+    "contentHash": "e52f59a7db29478ad12461fee9abd7a3d1885adffd8a6acd8555e8073ca8b5ab",
     "topics": [
-      "Market failures and behavioural failures in environmental settings",
+      "Interactions between market failures and behavioural failures",
       "Policy design combining prices/standards with behavioural tools",
-      "Welfare analysis, ethics, and paternalism in environmental policy",
+      "Welfare analysis and ethics in environmental policy",
       "Empirical identification of behavioural mechanisms",
       "Heterogeneity, equity, and distributional consequences",
       "Replication, meta-analysis, and open-science practices",
       "Choice architecture and environmental outcomes",
       "Climate cognition and communication",
-      "Evaluation and methods"
+      "Green nudges and policy evaluation"
     ],
     "description": {
       "paragraphs": [
-        "Behavioural Environmental Economics & Policy (BEEP) addresses how departures from rational choice assumptions affect environmental policy effectiveness. While traditional approaches rely on regulation and price-based instruments, behavioural research reveals that bounded rationality creates failures that can undermine policy outcomes. This special issue consolidates evidence on how behavioural insights improve environmental policy design, delivery, and evaluation.",
-        "The issue welcomes theoretical, empirical, and policy-oriented contributions that apply behavioural approaches to environmental challenges including climate change, biodiversity loss, and pollution. Contributors should diagnose how market and behavioural failures interact, and design and test policies combining traditional instruments with behavioural tools such as defaults, framing, and commitment devices.",
-        "The collection serves practitioners and researchers by providing evidence-based guidance on implementing behavioural insights in environmental policy, with emphasis on welfare implications, distributional equity, and the effectiveness of green nudges."
+        "This special issue consolidates research on Behavioural Environmental Economics & Policy (BEEP), which applies insights from bounded rationality to environmental policymaking. The field addresses how systematic departures from rational choice assumptions can create behavioural failures that undermine traditional environmental policy instruments, particularly in areas such as environmental valuation, discounting, and utility maximisation.",
+        "The collection seeks theoretical, empirical, and policy-oriented contributions that integrate behavioural insights with environmental problem-solving. Submissions should demonstrate how recognising human behavioural limitations can improve policy design and delivery across pressing challenges including climate change, biodiversity loss, and pollution.",
+        "The issue welcomes diverse methodological approaches—experimental, quasi-experimental, and qualitative research—with a focus on practical guidance for integrating behavioural tools with market-based instruments and standards to create effective and welfare-enhancing environmental policies."
       ]
     },
     "tags": [
       "behavioural economics",
       "environmental policy",
-      "climate change",
-      "nudges",
-      "experimental economics"
+      "bounded rationality",
+      "policy design"
     ],
     "editors": [
       {
@@ -37879,7 +37965,7 @@
     "associate_editors": [],
     "dates": [
       {
-        "date": "2026-11-30T12:00:00.000Z",
+        "date": "2027-01-31T12:00:00.000Z",
         "description": "Submission deadline",
         "is_full_paper_submission_deadline": true
       }
@@ -37887,9 +37973,9 @@
     "active": true,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
-      "longueur": 1129,
+      "longueur": 1084,
       "tauxCopie": 0,
-      "relance": true,
+      "relance": false,
       "topicsTropLongs": 0
     }
   },
@@ -49141,27 +49227,31 @@
     "url": "https://think.taylorandfrancis.com/special_issues/creating-value-for-citizens-in-public-service-ecosystems/",
     "title": "Creating value for citizens in public service ecosystems",
     "slug": "tandf-creating-value-for-citizens-in-public-service-ecosystems",
-    "contentHash": "5bed08f57ad9b4b66ad29c50dd8587d6bd19f0f62cbad62506b3ade40cdb875f",
+    "contentHash": "c1b58ca3887a3066bea0e8c537646e937c20b8a5a6f370f053a5fa8174e81980",
     "topics": [
-      "Examining the implications of the roles and individual characteristics of service users in value co-creation, for example from the perspective of vulnerable service users and family carers",
-      "Addressing the implementation and utilization of technologies from a PSE and value creation perspective",
-      "Widening the empirical focus from private-benefit services to include more public-benefit services such as utility services, transportation, housing, prison management or urban development, emphasizing 'value for citizens' as an outcome",
-      "Exploring the implications of understanding place-based public services from a PSE and value creation perspective",
-      "Addressing the hindering or enabling dynamics and conditions of value creation in and between the individual, organizational and institutional levels of PSEs in particular contexts, for example by utilizing 'conflict' as an analytical tool",
-      "Interrogating and developing Public Service Logic (PSL) as a framework for investigating and evaluating value creation within PSEs"
+      "Value creation in public services",
+      "Public service ecosystems",
+      "Citizen value and co-creation",
+      "Service user roles and characteristics",
+      "Technology implementation in public services",
+      "Public-benefit services",
+      "Place-based public services",
+      "Value creation dynamics across individual, organizational and institutional levels",
+      "Public Service Logic framework",
+      "Vulnerable service users and family carers"
     ],
     "description": {
       "paragraphs": [
-        "This special issue examines how public services can create value for citizens within public service ecosystems (PSEs), moving beyond traditional service-user and organization-centric perspectives to encompass the complex interplay of multiple actors, political contexts, and non-living elements. The PSE framework emphasizes systemic, relational, and context-dependent nature of value creation, recognizing how administrative and political governance shapes what is possible in public service environments.",
-        "The call seeks contributions that explore both societal value for communities and individual value for service users, addressing the dynamics and conditions that enable or hinder value creation across individual, organizational, and institutional levels. Submissions should advance understanding of public administration and management theory and practice, with both theoretical and empirical approaches welcome, including research articles, debate pieces, and new development articles."
+        "This theme issue explores how public services foster value creation for citizens within public service ecosystems, addressing implications for both theory and practice in public administration and management. The ecosystem framework shifts focus from traditional dyadic service provider-user relationships to encompass multiple actors including service users, family members, politicians, managers, professionals, and non-living elements like infrastructure and technology. The special issue emphasizes understanding value as both individual benefit for service users and collective societal value for communities.",
+        "Contributions should examine the conditions enabling or hindering value creation across individual, organizational, and institutional levels of public service ecosystems. The issue welcomes theoretical and empirical research addressing diverse public services beyond traditional healthcare and social care, such as utilities, transportation, housing, and urban development. Research articles should contribute to theory and inform practice or policy, while debate articles and development pieces are also encouraged."
       ]
     },
     "tags": [
       "public services",
       "value creation",
-      "public service ecosystems",
       "public administration",
-      "citizen engagement"
+      "ecosystems",
+      "citizen value"
     ],
     "editors": [
       {
@@ -49184,18 +49274,24 @@
     "associate_editors": [],
     "dates": [
       {
-        "date": "2026-12-01T11:00:00.000Z",
+        "date": "2027-01-15T12:00:00.000Z",
         "description": "Manuscript deadline for research articles and new development pieces",
         "is_full_paper_submission_deadline": true
       },
       {
-        "date": "2027-03-01T11:00:00.000Z",
+        "date": "2027-03-01T12:00:00.000Z",
         "description": "Manuscript deadline for debate pieces",
         "is_full_paper_submission_deadline": false
       }
     ],
     "active": true,
-    "pubDate": "2026-08-11T00:55:16.972Z"
+    "pubDate": "2026-08-11T00:55:16.972Z",
+    "controle": {
+      "longueur": 1130,
+      "tauxCopie": 0.0072992700729927005,
+      "relance": false,
+      "topicsTropLongs": 0
+    }
   },
   {
     "journal": "Innovation",
@@ -52444,8 +52540,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T00:55:16.972Z"
+    "active": false,
+    "pubDate": "2026-08-11T00:55:16.972Z",
+    "gracePeriod": "2026-12-23T10:45:09.200Z"
   },
   {
     "journal": "Behaviour & Information Technology",
@@ -52964,8 +53061,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T00:55:16.972Z"
+    "active": false,
+    "pubDate": "2026-08-11T00:55:16.972Z",
+    "gracePeriod": "2026-12-23T10:45:09.200Z"
   },
   {
     "journal": "International Journal of Production Research",

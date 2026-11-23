@@ -4,7 +4,7 @@
         <title>kerostig | Tag : actuarial science</title>
         <link>https://kerostig.org/tag/actuarial-science/</link>
         <description>Derniers appels à publications avec le tag 'actuarial science'.</description>
-        <lastBuildDate>Sun, 25 Oct 2026 16:31:06 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 23 Nov 2026 10:46:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -15,47 +15,51 @@
         </image>
         <copyright>Notices : kerostig © 2026. Le texte des appels appartient à leurs éditeurs.</copyright>
         <item>
-            <title><![CDATA[Advances in Quantitative Finance and Risk Modeling]]></title>
-            <link>https://kerostig.org/call/springer-advances-in-quantitative-finance-and-risk-modeling/</link>
-            <guid>springer-advances-in-quantitative-finance-and-risk-modeling</guid>
-            <pubDate>Tue, 11 Aug 2026 21:25:02 GMT</pubDate>
+            <title><![CDATA[Risk Sharing]]></title>
+            <link>https://kerostig.org/call/cup-risk-sharing/</link>
+            <guid>cup-risk-sharing</guid>
+            <pubDate>Tue, 18 Aug 2026 07:45:36 GMT</pubDate>
             <content:encoded><![CDATA[
 <div>
     
+        
+        <p><strong>An Chen</strong>, Ulm University</p>
+        
+        <p><strong>Steven Vanduffel</strong>, Vrije Universiteit Brussel</p>
+        
+        <p><strong>Ruodu Wang</strong>, University of Waterloo</p>
+        
     
     
-    <p>This special issue in the Annals of Operations Research invites high-quality research contributions in quantitative finance, insurance, and risk modeling. While connected to the Workshop on Quantitative Finance 2026 held in Bergamo, Italy, submissions are welcome from all researchers in the field, not just workshop participants.</p>
     
-    <p>The issue seeks rigorous methodological work that advances both theoretical understanding and practical applications in quantitative finance. Topics range from risk measurement and portfolio optimization to emerging areas such as machine learning applications, behavioral models, and climate-related financial risks.</p>
+    <p>This special issue addresses risk sharing as a critical contemporary challenge in actuarial science, driven by increasing global complexity, emerging risks such as longevity and climate change, and the demand for sustainable risk management. The editors seek papers on new developments in risk sharing that combine advances in actuarial science with technological and mathematical innovations to create more efficient, equitable, and resilient practices.</p>
+    
+    <p>Submissions should cover fundamental aspects of risk sharing, including economic models grounded in decision, game, and contract theory; novel mathematical and statistical tools; and mechanisms for addressing model uncertainty and behavioral factors in decision-making under uncertain conditions. The issue also welcomes applied contributions on alternative risk transfer mechanisms, parametric insurance, innovative longevity risk-sharing retirement products, and blockchain-enabled solutions that enhance transparency and automation in risk sharing processes.</p>
     
     <p>
-        Appel publié par Annals of Operations Research.
+        Appel publié par Astin Bulletin.
         
-        <a href="https://link.springer.com/collections/jidgdbagai">Voir l'appel sur le site de l'éditeur</a>.
+        <a href="https://www.cambridge.org/core/journals/astin-bulletin-journal-of-the-iaa/announcements/call-for-papers/call-for-papers-special-issue-on-risk-sharing">Voir l'appel sur le site de l'éditeur</a>.
         
-        <a href="https://kerostig.org/call/springer-advances-in-quantitative-finance-and-risk-modeling/">Fiche de l'appel sur kerostig</a>.
+        <a href="https://kerostig.org/call/cup-risk-sharing/">Fiche de l'appel sur kerostig</a>.
     </p>
     
     <h2>Potential topics</h2>
     <ul>
         
-        <li>Advanced risk measures</li>
+        <li>Economics of risk sharing and insurance</li>
         
-        <li>Portfolio optimization and asset allocation under uncertainty</li>
+        <li>Mathematics and data science of risk sharing</li>
         
-        <li>Stochastic control and dynamic portfolio choice</li>
+        <li>Model uncertainty in risk sharing</li>
         
-        <li>Insurance and actuarial modeling</li>
+        <li>Alternative risk transfer</li>
         
-        <li>Machine learning and artificial intelligence in finance</li>
+        <li>Parametric insurance</li>
         
-        <li>Market microstructure</li>
+        <li>Innovative retirement products focusing on longevity risk sharing</li>
         
-        <li>Agent-based and behavioral finance models</li>
-        
-        <li>ESG and climate risk modeling</li>
-        
-        <li>Systemic risk, financial networks, and stability</li>
+        <li>Blockchain technology</li>
         
     </ul>
     
@@ -63,7 +67,9 @@
     <h2>Timeline</h2>
     <ul>
         
-        <li>January 15, 2027: Submission deadline</li>
+        <li>January 1, 2024: Submission window opens</li>
+        
+        <li>November 15, 2024: Submission deadline</li>
         
     </ul>
     
