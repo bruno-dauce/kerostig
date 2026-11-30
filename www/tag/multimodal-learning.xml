@@ -4,7 +4,7 @@
         <title>kerostig | Tag : multimodal learning</title>
         <link>https://kerostig.org/tag/multimodal-learning/</link>
         <description>Derniers appels à publications avec le tag 'multimodal learning'.</description>
-        <lastBuildDate>Mon, 23 Nov 2026 10:46:07 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 11:37:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -72,6 +72,79 @@
     <ul>
         
         <li>March 31, 2027: Submission deadline</li>
+        
+    </ul>
+    
+    
+</div>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Artificial Intelligence, Affective Computing and Video Analytics for Intelligent Information Systems]]></title>
+            <link>https://kerostig.org/call/springer-artificial-intelligence-affective-computing-and-video-analytics-for-intelligent-information-systems/</link>
+            <guid>springer-artificial-intelligence-affective-computing-and-video-analytics-for-intelligent-information-systems</guid>
+            <pubDate>Tue, 11 Aug 2026 21:25:02 GMT</pubDate>
+            <content:encoded><![CDATA[
+<div>
+    
+        
+        <p><strong>Luigi Gallo</strong>, Pegaso University</p>
+        
+        <p><strong>Andrea Generosi</strong>, Pegaso University</p>
+        
+        <p><strong>Valerio De Luca</strong>, Pegaso University</p>
+        
+        <p><strong>Maura Mengoni</strong>, Marche Polytechnic University</p>
+        
+        <p><strong>Lucio Tommaso De Paolis</strong>, University of Salento</p>
+        
+        <p><strong>Josef Spjut</strong>, Nvidia</p>
+        
+    
+    
+    
+    <p>This special issue addresses the intersection of video analytics, affective computing, and intelligent information systems. The explosive growth in video data has enabled new possibilities for understanding visual content through advanced deep learning. The call seeks research combining computer vision with emotional and social signal analysis to create human-centered systems for decision-making.</p>
+    
+    <p>The issue emphasizes multimodal approaches integrating visual, auditory, and textual information to detect emotional and engagement cues in real time. Research demonstrates how techniques like convolutional neural networks and large language models can extract affective signals from video content. The goal is developing intelligent systems that are effective, explainable, fair, and aligned with human values.</p>
+    
+    <p>Submissions should address scalable video analysis, real-time processing architectures, domain adaptation, and applications in healthcare, finance, education, and smart environments. Extended versions of papers from related conferences are welcomed if they contain at least 40% new content and substantial revisions beyond the originals.</p>
+    
+    <p>
+        Appel publié par Information Systems Frontiers.
+        
+        <a href="https://link.springer.com/collections/hfgbffihjb">Voir l'appel sur le site de l'éditeur</a>.
+        
+        <a href="https://kerostig.org/call/springer-artificial-intelligence-affective-computing-and-video-analytics-for-intelligent-information-systems/">Fiche de l'appel sur kerostig</a>.
+    </p>
+    
+    <h2>Potential topics</h2>
+    <ul>
+        
+        <li>Scalable video understanding</li>
+        
+        <li>Emotion and sentiment analysis</li>
+        
+        <li>Multimodal fusion</li>
+        
+        <li>Streaming-native AI and MLOps</li>
+        
+        <li>Video-language models for streaming</li>
+        
+        <li>Real-time and distributed architectures</li>
+        
+        <li>Explainability, fairness and compliance</li>
+        
+        <li>Adaptive learning</li>
+        
+        <li>Case studies and applications</li>
+        
+    </ul>
+    
+    
+    <h2>Timeline</h2>
+    <ul>
+        
+        <li>December 30, 2026: Submission deadline</li>
         
     </ul>
     

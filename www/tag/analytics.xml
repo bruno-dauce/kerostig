@@ -4,7 +4,7 @@
         <title>kerostig | Tag : analytics</title>
         <link>https://kerostig.org/tag/analytics/</link>
         <description>Derniers appels à publications avec le tag 'analytics'.</description>
-        <lastBuildDate>Mon, 23 Nov 2026 10:46:08 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 11:37:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -34,9 +34,7 @@
     
     
     
-    <p>This special section seeks papers that combine theory and practice in data science and predictive analytics, with emphasis on practical applications that generate organizational value. While data science techniques are published elsewhere, submissions should demonstrate how innovations can be implemented effectively in real-world settings, potentially requiring organizational change to realize their benefits.</p>
-    
-    <p>The section bridges operations research and analytics as complementary disciplines. It invites scholars and practitioners to address critical areas including ethical data use and algorithmic transparency, the application of OR methods to large and distributed datasets, organizational barriers to analytics adoption, data quality assurance, and the integration of visualization and soft OR techniques with analytics projects.</p>
+    <p>This special section seeks papers advancing both theoretical foundations and practical applications of data science and predictive analytics. The focus is on demonstrating how new analytical techniques create measurable organizational value and may necessitate organizational change to be effective. The section bridges operations research and analytics by exploring how OR methods and innovations from the analytics movement can be integrated together.</p>
     
     <p>
         Appel publié par Annals of Operations Research.
@@ -53,31 +51,17 @@
         
         <li>Big data and analytics</li>
         
-        <li>Optimization techniques for large datasets</li>
+        <li>Organizational issues in analytics adoption</li>
         
-        <li>Distributed systems and OR methods</li>
+        <li>Data quality and analytics</li>
         
-        <li>Large-scale simulation models</li>
+        <li>Analytics and decision support</li>
         
-        <li>Sentiment mining</li>
+        <li>OR techniques and applications</li>
         
-        <li>Organizational analytics adoption</li>
+        <li>Predictive analytics</li>
         
-        <li>Real-time OR applications</li>
-        
-        <li>Data quality and hypothesis testing</li>
-        
-        <li>Unstructured data in OR models</li>
-        
-        <li>Multi-methodology in business analytics</li>
-        
-        <li>Open data</li>
-        
-        <li>Data visualization in OR</li>
-        
-        <li>Problem structuring techniques</li>
-        
-        <li>Soft OR techniques in analytics</li>
+        <li>Data visualization</li>
         
     </ul>
     

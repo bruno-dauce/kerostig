@@ -4,7 +4,7 @@
         <title>kerostig</title>
         <link>https://kerostig.org/</link>
         <description>le hub des appels à publications en sciences de gestion et management</description>
-        <lastBuildDate>Mon, 23 Nov 2026 10:46:07 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 11:37:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -7623,81 +7623,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Agentic AI in Education: Artificial Agency and the Social-Cognitive Dynamics of Learning]]></title>
-            <link>https://kerostig.org/call/wiley-agentic-ai-in-education-artificial-agency-and-the-social-cognitive-dynamics-of-learning/</link>
-            <guid>wiley-agentic-ai-in-education-artificial-agency-and-the-social-cognitive-dynamics-of-learning</guid>
-            <pubDate>Sun, 27 Sep 2026 11:46:29 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Lixiang Yan</strong>, Tsinghua University</p>
-        
-        <p><strong>Yizhou Fan</strong>, Peking University</p>
-        
-        <p><strong>Yueqiao Jin</strong>, Monash University</p>
-        
-        <p><strong>Nancy Law</strong>, University of Hong Kong</p>
-        
-        <p><strong>Yu Zhang</strong>, Tsinghua University</p>
-        
-        <p><strong>Xibin Han</strong>, Tsinghua University</p>
-        
-    
-    
-    
-    <p>This special section examines agentic AI in education, defined as computational systems exhibiting interactivity, bounded autonomy, and adaptability within human-defined objectives. Unlike reactive AI tutoring systems or prompt-based generative AI tools, agentic AI initiates action, sustains participation, and maintains functional roles through persistent memory and task decomposition. The shift toward such systems reconfigures how epistemic labour and coordination are distributed within learning communities, affecting learners&#39; perceptions of agency, shared regulation, and collaborative reasoning.</p>
-    
-    <p>The section welcomes empirical and conceptually grounded studies exploring how agentic AI reshapes learner perceptions, teacher roles, epistemic labour, and social-cognitive dynamics. Particular emphasis is placed on understanding when artificial agency supports productive learning versus constraining learner autonomy, examining this across diverse educational contexts, learner populations, and cultural settings. Contributions addressing governance, responsibility, equity, and methodological innovation are encouraged.</p>
-    
-    <p>
-        Appel publié par British Journal of Educational Technology.
-        
-        <a href="https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/homepage/call-for-papers/si-2026-000285">Lire l'appel complet sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-agentic-ai-in-education-artificial-agency-and-the-social-cognitive-dynamics-of-learning/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Conceptualising Agentic AI as Artificial Agency in Education: Frameworks and models that define agentic AI explicitly in terms of interactivity, bounded autonomy, and adaptability, and that clarify boundaries between agentic AI, generative AI assistants, and reactive AIED systems.</li>
-        
-        <li>Learner and Teacher Perceptions of Artificial Agency: Empirical investigations of how learners and educators interpret AI initiative, persistence, and role adoption, and how these perceptions shape trust, attribution of intent, responsibility, and participation in learning activities.</li>
-        
-        <li>Epistemic Labour and Initiative Redistribution: Studies examining how agentic AI redistributes epistemic labour within individual or collaborative learning, including effects on problem framing, task coordination, evaluation, and decision-making when AI initiates actions rather than responding to prompts.</li>
-        
-        <li>Regulation, Coordination, and Social-Cognitive Dynamics: Analyses of how agentic AI influences self-regulation, co-regulation, and shared regulation, particularly in group settings where AI adopts persistent roles that shape interactional norms, turn-taking, and closure of inquiry.</li>
-        
-        <li>Temporal Persistence and Path Dependence in Learning Processes: Research that captures how agentic AI&#39;s sustained participation and memory create path-dependent learning trajectories, including benefits for coherence and risks of early framing effects or cascading errors.</li>
-        
-        <li>Identity Inference, Social Presence, and Responsibility: Empirical work on how proactive AI behaviour affects identity inference and social presence in cue-lean environments, and how responsibility and accountability are negotiated when learning actions originate from artificial agents.</li>
-        
-        <li>Methodological Approaches for Studying Artificial Agency: Methodological contributions that advance the measurement of artificial agency and its effects, including multimodal analyses, process-level modelling, and designs that distinguish agentic participation from tool-based assistance.</li>
-        
-        <li>Governance and Educational Implications of Agentic AI: Analyses addressing accountability, transparency, and institutional responsibility when agentic AI functions as a collaborator, coordinator, or evaluator in educational settings.</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>August 1, 2026: Abstract submission deadline</li>
-        
-        <li>October 28, 2026: Full manuscript submission deadline</li>
-        
-        <li>March 15, 2027: Final manuscript acceptances</li>
-        
-        <li>May 1, 2027: Issue publication online</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Annual Review and Conceptual Development Issue (ARCDI) 2026]]></title>
             <link>https://kerostig.org/call/wiley-call-for-proposals-annual-review-and-conceptual-development-issue-arcdi-2026/</link>
             <guid>wiley-call-for-proposals-annual-review-and-conceptual-development-issue-arcdi-2026</guid>
@@ -10671,7 +10596,7 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[AI-enabled Digital Transformation for Small and Medium‑sized Enterprises (SMEs)]]></title>
+            <title><![CDATA[AI-enabled Digital Transformation for Small and Medium-sized Enterprises (SMEs)]]></title>
             <link>https://kerostig.org/call/springer-topical-collection-ai-enabled-digital-transformation-for-small-and-mediumsized-enterprises-smes/</link>
             <guid>springer-topical-collection-ai-enabled-digital-transformation-for-small-and-mediumsized-enterprises-smes</guid>
             <pubDate>Mon, 21 Sep 2026 08:26:56 GMT</pubDate>
@@ -10692,11 +10617,9 @@
     
     
     
-    <p>Small and medium-sized enterprises face significant barriers to adopting artificial intelligence-enabled technologies and digital transformation, including limited financial resources, technological access, data infrastructure, and skilled workforce capacity. This gap threatens to widen the digital divide between large organizations and SMEs, with implications for economic competitiveness, equity, and sustainability across regions and sectors.</p>
+    <p>While large organizations are advancing with AI-enabled operations, small and medium-sized enterprises struggle with adoption due to financial constraints, limited technology access, insufficient data infrastructure, and skill shortages. This widening digital divide threatens economic competitiveness and societal equity. The collection seeks research addressing how SMEs can effectively adopt and benefit from AI technologies.</p>
     
-    <p>This topical collection seeks research contributions addressing how SMEs can effectively adopt, implement, and benefit from AI technologies. The collection welcomes theoretical, empirical, design-oriented, and interdisciplinary research exploring opportunities, challenges, strategies, and outcomes of AI-enabled transformation in the SME context, including case studies and best practices that can guide organizational development and policy.</p>
-    
-    <p>All submissions must fit the scope of Electronic Markets, a leading journal in information management and information systems. Both quantitative and qualitative research are welcome, with double-blind peer review applied to all contributions.</p>
+    <p>The collection invites theoretical, empirical, and design-oriented research on AI-enabled transformation in SMEs, with particular emphasis on how this transformation relates to interactions among multiple economic actors within business networks and ecosystems. Studies should address opportunities, challenges, strategies, and outcomes of AI adoption in the SME context, including workforce development, ethical considerations, governance, and business model innovation.</p>
     
     <p>
         Appel publié par Electronic Markets.
@@ -10731,7 +10654,7 @@
         
         <li>AI governance frameworks for SMEs</li>
         
-        <li>AI-driven shifts in SME strategies</li>
+        <li>AI-driven shifts in SME strategies for competition and co-creation</li>
         
         <li>Development and management of AI ecosystems for SMEs</li>
         
@@ -10743,7 +10666,7 @@
         
         <li>September 15, 2026: Open for submissions</li>
         
-        <li>March 15, 2027: Submission Deadline</li>
+        <li>March 15, 2027: Submission deadline</li>
         
     </ul>
     
@@ -12303,130 +12226,6 @@
     <ul>
         
         <li>August 1, 2027: Submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[L'entreprise familiale : un modèle organisationnel dans un contexte de crises et de transitions ?]]></title>
-            <link>https://kerostig.org/call/mav-lentreprise-familiale-un-modele-organisationnel-dans-un-contexte-de-crises-et-de-transitions/</link>
-            <guid>mav-lentreprise-familiale-un-modele-organisationnel-dans-un-contexte-de-crises-et-de-transitions</guid>
-            <pubDate>Mon, 07 Sep 2026 13:38:15 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Sami Basly</strong>, Université des Antilles</p>
-        
-        <p><strong>Vincent Calvez</strong>, ESSCA</p>
-        
-    
-    
-    
-    <p>Les entreprises familiales combinent logique économique et dimensions émotionnelles, poursuivant simultanément des objectifs financiers et sociaux. Représentant 83% des entreprises en France et constituant une part significative des grands groupes et entreprises de taille intermédiaire, elles se caractérisent par l&#39;influence décisive d&#39;une ou plusieurs familles sur leur gouvernance, management et culture organisationnelle. Ce numéro spécial explore comment le modèle hybride des entreprises familiales peut éclairer la résilience organisationnelle et servir de référence pour d&#39;autres types d&#39;organisations.</p>
-    
-    <p>
-        Appel publié par Management &amp; Avenir.
-        
-        <a href="https://managementetavenir.fr/appel-a-contributions-rma-sante-et-environnement-n12/">Lire l'appel complet sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/mav-lentreprise-familiale-un-modele-organisationnel-dans-un-contexte-de-crises-et-de-transitions/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Fondements du modèle familial : une rationalité hybride combinant raison et émotion dans les processus décisionnels, la gouvernance et la stratégie</li>
-        
-        <li>Gouvernance affective : confiance, professionnalisation et transparence dans les entreprises familiales et non-familiales</li>
-        
-        <li>Résilience organisationnelle : vision à long terme, mémoire organisationnelle et engagement collectif comme sources de robustesse</li>
-        
-        <li>Gestion des conflits émotionnels : rivalités fraternelles, tensions intergénérationnelles et leur impact sur l&#39;apprentissage organisationnel</li>
-        
-        <li>Conciliation entre tradition et innovation : mobilisation des valeurs fondatrices pour développer une innovation responsable et durable</li>
-        
-        <li>Application du modèle familial aux organisations marchandes, associatives, coopératives et non gouvernementales</li>
-        
-        <li>Capacité d&#39;adaptation et de résilience des entreprises familiales face aux crises sanitaires, économiques, sociales et géopolitiques</li>
-        
-        <li>Richesse socio-émotionnelle : liens émotionnels, sentiment d&#39;appartenance et engagement des employés</li>
-        
-        <li>Gestion des défis propres aux entreprises familiales : népotisme, succession, manque de professionnalisme et concentration du pouvoir</li>
-        
-        <li>Stratégies de réponse aux problématiques financières, relationnelles, humaines et stratégiques en période de crises et de transitions</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>Invalid DateTime: Publication du cahier spécial</li>
-        
-        <li>March 31, 2026: Date limite de soumission des articles</li>
-        
-        <li>May 31, 2026: Avis du comité scientifique</li>
-        
-        <li>July 31, 2026: Réception des textes définitifs</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Quel marketing à l'ère de la transition écologique et sociale ?]]></title>
-            <link>https://kerostig.org/call/mav-quel-marketing-a-lere-de-la-transition-ecologique-et-sociale/</link>
-            <guid>mav-quel-marketing-a-lere-de-la-transition-ecologique-et-sociale</guid>
-            <pubDate>Mon, 07 Sep 2026 13:38:15 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Sihem Dekhili</strong>, ESSCA School of Management</p>
-        
-    
-    
-    
-    <p>Face aux limites planétaires et aux dégâts environnementaux et sociaux, le marketing doit abandonner son approche traditionnelle centrée sur la croissance économique et les désirs éphémères pour contribuer activement à la transition écologique et sociale. Le champ du marketing durable émerge comme une discipline capable de créer de la valeur de manière systématique pour l&#39;environnement, la société, les consommateurs et les entreprises, en s&#39;inscrivant dans une logique macro-marketing qui élargit le périmètre du marché à l&#39;ensemble des enjeux sociétaux.</p>
-    
-    <p>Ce cahier spécial appelle des recherches transformatrices qui revisitent profondément les modèles de production et de consommation ainsi que les modes de vie. Les contributions attendues peuvent être conceptuelles ou empiriques et pourront explorer comment réorienter la consommation, encourager des pratiques durables à impact significatif au-delà du niveau individuel, transformer les engagements et pratiques marketing des entreprises, et adapter ces approches aux spécificités culturelles et contextes locaux.</p>
-    
-    <p>
-        Appel publié par Management &amp; Avenir.
-        
-        <a href="https://managementetavenir.fr/appel-a-publications-rma-cahier-special/">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/mav-quel-marketing-a-lere-de-la-transition-ecologique-et-sociale/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Interroger la consommation elle-même : transformer les modèles de consommation, questionner les besoins authentiques versus artificiels, promouvoir la sobriété et le ralentissement</li>
-        
-        <li>Encourager des pratiques durables ayant un impact significatif au-delà du niveau individuel : secteurs à fort impact environnemental et social, actions collectives, rôle des gouvernements et régulations, influence des technologies et innovations</li>
-        
-        <li>Explorer les engagements des entreprises et accompagner l&#39;évolution des pratiques marketing : modèles d&#39;affaires durables, circularité, défis de mise en place, tensions vécues par les marketeurs, indicateurs de performance</li>
-        
-        <li>Prendre en compte les spécificités culturelles et les complexités locales : engagements des consommateurs dans les pays en développement, sensibilisation à la durabilité, mouvements collectifs selon les contextes culturels</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>Invalid DateTime: Publication du cahier spécial</li>
-        
-        <li>September 8, 2025: Diffusion de l&#39;appel à contributions</li>
-        
-        <li>March 10, 2026: Date limite des soumissions</li>
         
     </ul>
     
@@ -16489,38 +16288,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Bridging the Gap: Twenty-five Years of the Sport Marketing Association]]></title>
-            <link>https://kerostig.org/call/sage-bridging-the-gap-twenty-five-years-of-the-sport-marketing-association/</link>
-            <guid>sage-bridging-the-gap-twenty-five-years-of-the-sport-marketing-association</guid>
-            <pubDate>Sun, 06 Sep 2026 09:51:06 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>This special issue celebrates a quarter-century of the Sport Marketing Association, examining its evolution and impact on the field of sport marketing over the past 25 years.</p>
-    
-    <p>
-        Appel publié par Sport Marketing Quarterly.
-        
-        <a href="https://journals.sagepub.com/page/qsm/callforpapers">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/sage-bridging-the-gap-twenty-five-years-of-the-sport-marketing-association/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 1, 2026: Submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Making Space: Creative and Inclusive Research Methods for Management Learning]]></title>
             <link>https://kerostig.org/call/sage-management-learning-invites-submissions-for-a-making-space-creative-and-inclusive-research-methods-for-management-learning/</link>
             <guid>sage-management-learning-invites-submissions-for-a-making-space-creative-and-inclusive-research-methods-for-management-learning</guid>
@@ -18994,7 +18761,7 @@
         
         <p><strong>Darren Jubb</strong>, University of Dundee</p>
         
-        <p><strong>Lee Roberts</strong>, University of Dundee</p>
+        <p><strong>Lee Roberts</strong>, Dublin City University</p>
         
         <p><strong>Julie Bertz</strong>, Dublin City University</p>
         
@@ -19003,12 +18770,14 @@
     
     
     
-    <p>This special issue explores how accounting and accountability can support the achievement of Sustainable Development Goal 11 on sustainable cities and communities. While SDG 11 addresses urban sustainability broadly, existing implementation has been criticised for its top-down orientation, often overlooking the capacity of local communities to inform behaviour change, generate local knowledge, and create participatory spaces. The special issue seeks to understand how accounting and accountability mechanisms can mobilise local capacities to advance a just transition toward SDG 11 that prioritises community voices and participation.</p>
+    <p>This special issue examines how accounting and accountability mechanisms can support Sustainable Development Goal 11 on sustainable cities and communities. While SDG 11 has traditionally taken a top-down approach, the special issue emphasizes centering community voices and mobilizing local capacities for just urban transitions. It addresses gaps in accounting research regarding local knowledge, participatory governance, and inclusive decision-making in urban sustainability.</p>
+    
+    <p>The special issue explores accounting and accountability&#39;s relationship with innovative urban concepts such as doughnut cities, smart cities, and circular cities, as well as participatory initiatives like community budgeting. It welcomes investigation of how accounting tools such as counter accounting, emancipatory accounting, and dialogic approaches can address urban sustainability challenges including power imbalances, marginalization, and conflicts among stakeholders.</p>
     
     <p>
         Appel publié par Social and Environmental Accountability Journal.
         
-        <a href="https://think.taylorandfrancis.com/special_issues/accounting-in-sustainable-cities-and-communities/">Lire l'appel complet sur le site de l'éditeur</a>.
+        <a href="https://think.taylorandfrancis.com/special_issues/accounting-in-sustainable-cities-and-communities/">Voir l'appel sur le site de l'éditeur</a>.
         
         <a href="https://kerostig.org/call/tandf-the-potential-of-accounting-and-accountability-in-advancing-sustainable-cities-and-communities/">Fiche de l'appel sur kerostig</a>.
     </p>
@@ -19016,15 +18785,23 @@
     <h2>Potential topics</h2>
     <ul>
         
-        <li>How diverse theoretical, methodological, and empirical approaches can enrich understanding of accounting and accountability&#39;s role in advancing sustainable cities and communities</li>
+        <li>Accounting and accountability in sustainable urban development</li>
         
-        <li>What accounting and accountability mechanisms are mobilised in cities to adapt SDG implementation to unique local contexts and ensure sustainable outcomes for diverse communities</li>
+        <li>SDG 11 implementation and localization</li>
         
-        <li>The role of accounting and accountability in co-productive and participative spaces which enhance community involvement in achieving sustainable outcomes</li>
+        <li>Community participation and co-productive spaces</li>
         
-        <li>The extent to which emancipatory accounting and accountability approaches can shift power from city elites to marginalised communities in pursuit of sustainable cities and communities</li>
+        <li>Emancipatory and counter accounting approaches</li>
         
-        <li>How conflicts within cities impede sustainability goals achievement and whether accounting and accountability mechanisms can intervene to mediate or resolve such conflicts</li>
+        <li>Participatory budgeting and local governance</li>
+        
+        <li>Smart cities and circular cities</li>
+        
+        <li>Power dynamics and marginalized communities in urban sustainability</li>
+        
+        <li>Conflict resolution through accounting mechanisms</li>
+        
+        <li>Theoretical and methodological approaches to urban accountability</li>
         
     </ul>
     
@@ -19569,105 +19346,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Amplifying Early Career Researchers' Voices for Gender and Inclusive Equality]]></title>
-            <link>https://kerostig.org/call/wiley-academia-in-crisis-amplifying-early-career-researchers-voices-for-gender-and-inclusive-equality/</link>
-            <guid>wiley-academia-in-crisis-amplifying-early-career-researchers-voices-for-gender-and-inclusive-equality</guid>
-            <pubDate>Sat, 29 Aug 2026 11:29:31 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Anne-Sophie Godfroy</strong>, Université Paris-Est Créteil</p>
-        
-        <p><strong>Victoria Showunmi</strong>, University College London</p>
-        
-        <p><strong>Ama Lawani</strong>, University of Stirling</p>
-        
-        <p><strong>Peliwe Mnguni</strong>, UNISA Graduate School of Business Leadership</p>
-        
-        <p><strong>Afifa Knanam</strong>, Lahore College for Women University</p>
-        
-    
-    
-    
-    <p>Early Career Researchers face increasingly precarious employment conditions, with these challenges shaped significantly by gender. While women comprise nearly half of doctoral graduates in Europe, they remain underrepresented in certain fields and disproportionately occupy insecure positions. Beyond gender, intersecting factors like race, disability, and socioeconomic status create multiple barriers to career progression.</p>
-    
-    <p>This special issue amplifies ECRs&#39; voices by examining their experiences through gendered and intersectional lenses. It highlights structural inequalities in academia, challenges traditional research career concepts, and proposes institutional changes to address sexism. The issue invites research on gender equality initiatives, academic mobility, inclusive leadership, and frameworks for evaluating gender equality policies.</p>
-    
-    <p>The call welcomes diverse contributions from ECRs and underrepresented researchers, including empirical studies, case studies, policy analyses, and personal reflections addressing the key thematic areas, with emphasis on improving working conditions and career prospects in academic institutions.</p>
-    
-    <p>
-        Appel publié par Gender Work and Organization.
-        
-        <a href="https://onlinelibrary.wiley.com/page/journal/14680432/call-for-papers/si-2026-000737">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-academia-in-crisis-amplifying-early-career-researchers-voices-for-gender-and-inclusive-equality/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Gender Equality in Career Prospects and Working Conditions at Early Career Stages</li>
-        
-        <li>The Gendered Impact of Mobility and Migration</li>
-        
-        <li>Integrating ECRs into Decision-Making Processes</li>
-        
-        <li>Intersectional Analysis of Inequalities</li>
-        
-        <li>Monitoring and Evaluating Gender Equality Policies</li>
-        
-        <li>Critical reflections on gender equity and its contemporary resistance in organizational settings and media ecosystems</li>
-        
-        <li>How leaders and organizations engage with gender issues through activism, partnerships, internal policies, and public critique</li>
-        
-        <li>Intersectional perspectives on gender, race, class, and sexuality and the dynamics of progress and regression</li>
-        
-        <li>How gender biases are addressed and produced in the realms of innovation, tech, and entrepreneurship</li>
-        
-        <li>Analyzing gender inequality and its stagnation in workforce participation, compensation, and promotion opportunities</li>
-        
-        <li>Gender fluidity and non-binary representations in the corporate world and organizational practices</li>
-        
-        <li>Examining ethical and sustainable practices through a gender lens to address inclusivity in environmental and social initiatives</li>
-        
-        <li>Empirical studies addressing gender and equality in academia, with particular attention to gender, mobility, and precarious employment conditions</li>
-        
-        <li>Case studies highlighting gender equality initiatives in academic and research institutions</li>
-        
-        <li>Policy recommendations and critical analysis of gender-sensitive recruitment, evaluation, and career development practices in academia</li>
-        
-        <li>Innovative solutions aimed at reducing gender-based violence and fostering safer, more inclusive environments for women and marginalized groups within academic settings</li>
-        
-        <li>Methodologies for monitoring and evaluating the impact of gender equality measures</li>
-        
-        <li>Theoretical interventions exploring concepts of gender, equality, and academic structures</li>
-        
-        <li>Autoethnographies reflecting on personal experiences related to gender and academic life</li>
-        
-        <li>Practitioner reflections offering insights from those actively engaged in promoting gender equality in academic contexts</li>
-        
-        <li>Interdisciplinary dialogue fostering collaboration and knowledge exchange across fields to advance gender equality in research and academia</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>May 15, 2026: Deadline for optional 250-word abstract submission via email to receive initial feedback</li>
-        
-        <li>July 1, 2026: Online developmental webinar to provide feedback on abstracts</li>
-        
-        <li>October 31, 2026: Full paper submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[AI and the Future of Work]]></title>
             <link>https://kerostig.org/call/wiley-ai-and-the-future-of-work/</link>
             <guid>wiley-ai-and-the-future-of-work</guid>
@@ -19878,79 +19556,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[All About En-During Crisis? "Other Stories" of Women Entrepreneurs]]></title>
-            <link>https://kerostig.org/call/wiley-all-about-en-during-crisis-other-stories-of-women-entrepreneurs/</link>
-            <guid>wiley-all-about-en-during-crisis-other-stories-of-women-entrepreneurs</guid>
-            <pubDate>Sat, 29 Aug 2026 11:29:31 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Jasmine Jaim</strong>, Jahangirnagar University</p>
-        
-        <p><strong>Huriye Yeröz</strong>, De Montfort University</p>
-        
-        <p><strong>Bronwyn Wood</strong>, United Arab Emirates University</p>
-        
-    
-    
-    
-    <p>This special issue seeks to move beyond traditional narratives that portray women entrepreneurs primarily as victims of crisis. Instead, it invites research that recognizes women as active agents driving change across multiple societal levels. The call welcomes investigations of both positive and negative dimensions of entrepreneurship during and around crises, whether examining immediate crisis periods or their longer-term effects.</p>
-    
-    <p>The collection aims to deepen understanding of how gender, entrepreneurship, and crisis intersect, with particular interest in how women entrepreneurs shape opportunities, identities, and societal outcomes. Topics range from peacebuilding and regeneration after crises to power dynamics, ecosystem development, and feminist theoretical approaches to entrepreneurship in crisis contexts.</p>
-    
-    <p>
-        Appel publié par Gender Work and Organization.
-        
-        <a href="https://onlinelibrary.wiley.com/page/journal/14680432/homepage/call-for-papers/si-2025-001503">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-all-about-en-during-crisis-other-stories-of-women-entrepreneurs/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Crisis and entrepreneurial or societal opportunities</li>
-        
-        <li>Crisis and women entrepreneurs&#39; identities, strengths and strategies</li>
-        
-        <li>Crisis and women entrepreneurs&#39; contributions to society</li>
-        
-        <li>Crisis and gender equity through women&#39;s entrepreneurship</li>
-        
-        <li>Post-Crisis peacebuilding and regeneration</li>
-        
-        <li>Post-Crisis resilience impact</li>
-        
-        <li>Post-Crisis work-life balance and wellbeing</li>
-        
-        <li>Crises, women&#39;s entrepreneurship and power relations</li>
-        
-        <li>Dark sides of women&#39;s entrepreneurship</li>
-        
-        <li>Women&#39;s entrepreneurship and entrepreneurial ecosystems</li>
-        
-        <li>Women&#39;s entrepreneurship and other-than-humans</li>
-        
-        <li>Women&#39;s entrepreneurship and entrepreneurial education</li>
-        
-        <li>Women&#39;s entrepreneurship and feminist perspectives</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 30, 2026: Submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Past Accomplishments and Future Challenges within Supply Chain Management Research]]></title>
             <link>https://kerostig.org/call/wiley-annual-review-issue-past-accomplishments-and-future-challenges-within-supply-chain-management-research/</link>
             <guid>wiley-annual-review-issue-past-accomplishments-and-future-challenges-within-supply-chain-management-research</guid>
@@ -20065,77 +19670,6 @@
     <ul>
         
         <li>December 15, 2026: Submission Deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Audits Beyond Public Companies]]></title>
-            <link>https://kerostig.org/call/wiley-audits-beyond-public-companies/</link>
-            <guid>wiley-audits-beyond-public-companies</guid>
-            <pubDate>Sat, 29 Aug 2026 11:29:31 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Ann Vanstraelen</strong>, Maastricht University</p>
-        
-        <p><strong>Pietro A. Bianchi</strong>, Bocconi University</p>
-        
-        <p><strong>Like Jiang</strong>, University of Melbourne</p>
-        
-        <p><strong>Miguel Minutti-Meza</strong>, University of Miami</p>
-        
-    
-    
-    
-    <p>This special issue expands auditing research beyond public companies to examine the broader market where most audit engagements occur. The issue invites submissions from both client and auditor perspectives, exploring how private firm audits add value, audit regulation design for non-listed entities, and alternative assurance services.</p>
-    
-    <p>The issue emphasizes understanding auditor characteristics, team dynamics, and individual judgment, particularly among smaller firms. Submissions addressing multifaceted auditor-client relationships in private contexts are welcome, including advisory services in areas like internal controls, tax planning, and sustainability. This broader service provision raises important questions about auditor independence and service coordination.</p>
-    
-    <p>The editors welcome empirical research using various methodologies, as well as theoretical and conceptual contributions offering novel insights or challenging established assumptions.</p>
-    
-    <p>
-        Appel publié par International Journal of Auditing.
-        
-        <a href="https://onlinelibrary.wiley.com/page/journal/10991123/homepage/call-for-papers/audits-beyond-public-companies">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-audits-beyond-public-companies/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Audit practices and quality in private companies</li>
-        
-        <li>Regulation and audit design for private firms</li>
-        
-        <li>Alternative assurance services for non-listed clients</li>
-        
-        <li>Auditor characteristics, experience, and judgment in non-public company contexts</li>
-        
-        <li>Smaller audit firms and individual auditors</li>
-        
-        <li>Audit team dynamics and resource allocation</li>
-        
-        <li>Interactions between public and private company audits</li>
-        
-        <li>Auditor-client relationships and multifaceted service provision</li>
-        
-        <li>Independence and role conflict in audit-advisory service blending</li>
-        
-        <li>Sustainability reporting and assurance in private firm contexts</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 31, 2026: Manuscript submission deadline</li>
         
     </ul>
     
@@ -20434,83 +19968,6 @@
         <li>February 1, 2027: Submission window opens</li>
         
         <li>April 30, 2027: Full manuscript submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Change Meets Resistance: Re(shaping) Gender Dynamics in an Era of Backlash]]></title>
-            <link>https://kerostig.org/call/wiley-change-meets-resistance-reshaping-gender-dynamics-in-an-era-of-backlash/</link>
-            <guid>wiley-change-meets-resistance-reshaping-gender-dynamics-in-an-era-of-backlash</guid>
-            <pubDate>Sat, 29 Aug 2026 11:29:31 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Elena Cedrola</strong>, Macerata University</p>
-        
-        <p><strong>Cinzia Colapinto</strong>, Venice School of Management</p>
-        
-        <p><strong>Lauren Gurrieri</strong>, RMIT University</p>
-        
-        <p><strong>Stefania Masè</strong>, IPAG Business School</p>
-        
-        <p><strong>Alisa Minina Jeunemaître</strong>, Emlyon Business School</p>
-        
-        <p><strong>Shumaila Yousafzai</strong>, Nazarbayev University</p>
-        
-    
-    
-    
-    <p>While some countries have advanced gender equality, many now experience significant backlash undermining this progress. Recent developments include government policy shifts limiting gender recognition, major corporations scaling back diversity initiatives, and the rise of online movements promoting traditional gender roles alongside broader polarization around diversity and inclusion policies.</p>
-    
-    <p>This special issue examines how gender issues are negotiated and contested across organizations, markets, and society. It brings together fragmented research on intersections of gender with leadership, labor, media, and consumer experiences, exploring how corporate engagement with gender equity generates support and backlash while raising questions about authenticity and performativity.</p>
-    
-    <p>
-        Appel publié par Gender Work and Organization.
-        
-        <a href="https://onlinelibrary.wiley.com/page/journal/14680432/call-for-papers/si-2026-000612">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-change-meets-resistance-reshaping-gender-dynamics-in-an-era-of-backlash/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Critical reflections on gender equity and its contemporary resistance in organizational settings and media ecosystems</li>
-        
-        <li>How leaders and organizations engage with gender issues (and associated backlash) through activism, partnerships, internal policies, and public critique</li>
-        
-        <li>Intersectional perspectives on gender, race, class, and sexuality and the dynamics of progress and regression</li>
-        
-        <li>How gender biases are (re)addressed and (re)produced in the realms of innovation, tech, and entrepreneurship</li>
-        
-        <li>Analyzing gender inequality and its stagnation in workforce participation, compensation, and promotion opportunities</li>
-        
-        <li>Gender fluidity and non-binary representations in the corporate world and organizational practices, and the implications of their political reception</li>
-        
-        <li>Examining ethical and sustainable practices through a gender lens to address inclusivity in environmental and social initiatives</li>
-        
-        <li>Exploring non-western perspectives and representations of diversity, equity and inclusion and backlash</li>
-        
-        <li>How gender identities (feminine, masculine, non-binary, and trans) are constructed, challenged, or reinforced across media, advertising, and popular culture</li>
-        
-        <li>How stereotypical gender roles are being reimagined, revived, or resisted in contemporary branding, media, and organizational discourse</li>
-        
-        <li>What social, cultural, or emotional forces shape the renewed appeal of stereotypical femininities and masculinities in contemporary consumer and organizational life</li>
-        
-        <li>What narratives, rituals, or aesthetic strategies are used to communicate shifting gender dynamics, and how are they received across different cultural and generational contexts</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 31, 2026: Submission Deadline</li>
         
     </ul>
     
@@ -21699,65 +21156,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Moral Adaptation, Business Strategy, and Innovation]]></title>
-            <link>https://kerostig.org/call/wiley-moral-adaptation-business-strategy-and-innovation/</link>
-            <guid>wiley-moral-adaptation-business-strategy-and-innovation</guid>
-            <pubDate>Sat, 29 Aug 2026 11:29:31 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Shanyong Wang</strong>, University of Science and Technology of China</p>
-        
-        <p><strong>Liang Wan</strong>, University of Science and Technology of China</p>
-        
-        <p><strong>Jun Li</strong>, Hefei University of Technology</p>
-        
-    
-    
-    
-    <p>The COVID-19 pandemic and climate disasters have revealed the limitations of market-based institutions and governments in managing systemic crises. This has prompted increased attention to corporate moral motivation and business ethics as essential for sustainable development. The special issue examines how moral adaptation, business strategy, and innovation interconnect in addressing global challenges.</p>
-    
-    <p>The relationship between these dimensions is complex. Moral evolution and environmental justice reshape corporate strategy, yet traditional economic theory struggles to reconcile justice with efficiency and ethics with innovation. Simultaneously, businesses play an increasingly vital role in developing solutions to major societal problems, including climate change, through strategic adaptation that affects both their operations and their broader ecosystems.</p>
-    
-    <p>The special issue calls for research reconsidering business ethics in light of contemporary environmental and social concerns. It welcomes global submissions exploring how ethics, institutional frameworks, and innovation interact to support sustainable business practices and address grand challenges.</p>
-    
-    <p>
-        Appel publié par Managerial and Decision Economics.
-        
-        <a href="https://onlinelibrary.wiley.com/page/journal/10991468/homepage/call-for-papers/si-2025-001511">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-moral-adaptation-business-strategy-and-innovation/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>History, ethical evolution, and innovation</li>
-        
-        <li>Neuro-economic foundation of ethics and the future development in business ethics</li>
-        
-        <li>Ethics, culture/institutions, and sustainable development</li>
-        
-        <li>Ethics, culture/institutions, and innovation</li>
-        
-        <li>Ethics and public good investments, and innovation</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 30, 2026: Submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Phygital Leadership for Human-Centric Business Models and Enhanced Innovation, and Operational Delivery]]></title>
             <link>https://kerostig.org/call/wiley-phygital-leadership-for-human-centric-business-models-and-enhanced-innovation-and-operational-delivery/</link>
             <guid>wiley-phygital-leadership-for-human-centric-business-models-and-enhanced-innovation-and-operational-delivery</guid>
@@ -21940,65 +21338,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Reconfiguring the Global Politics of Care: Actors, Transformations and Policy Alternatives]]></title>
-            <link>https://kerostig.org/call/wiley-reconfiguring-the-global-politics-of-care-actors-transformations-and-policy-alternatives/</link>
-            <guid>wiley-reconfiguring-the-global-politics-of-care-actors-transformations-and-policy-alternatives</guid>
-            <pubDate>Sat, 29 Aug 2026 11:29:31 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Elifcan Celebi</strong>, University of Oxford</p>
-        
-        <p><strong>Rossella Ciccia</strong>, </p>
-        
-        <p><strong>Ayşe Dursun</strong>, University of Vienna</p>
-        
-        <p><strong>David Palomera</strong>, University of Southern Denmark</p>
-        
-    
-    
-    
-    <p>The global care sector faces intensifying challenges from demographic changes, the pandemic, and fiscal constraints, resulting in overburdened systems and widening inequalities. Market-based and government responses have increasingly transformed care through commodification, financialisation, digitalization, and platformisation, with varied consequences across different regions and economies.</p>
-    
-    <p>This special issue seeks empirical research exploring how care governance is being reshaped by economic, social, and technological changes, and how new political movements are mobilizing around care issues. The editors welcome studies using diverse methodologies and approaches—including feminist, intersectional, and postcolonial perspectives—that examine actors driving these transformations, institutional alternatives emerging across geographies, and policy innovations that might address the care crisis.</p>
-    
-    <p>
-        Appel publié par Gender Work and Organization.
-        
-        <a href="https://onlinelibrary.wiley.com/page/journal/14680432/homepage/call-for-papers/si-2026-000404">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-reconfiguring-the-global-politics-of-care-actors-transformations-and-policy-alternatives/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>How do ongoing processes of commodification, financialisation, digitalization and (in)formalisation transform care? What roles do markets and financial actors, as well as international organizations, governments, feminist movements, labour organisations, play?</li>
-        
-        <li>How are new and old actors (such as care workers, social movements, care platforms, cooperatives, financial organisations, or public–private and public-communitarian partnerships) reshaping care infrastructures, practices, and labour across the Global North and Global South?</li>
-        
-        <li>How are emerging social, economic and technological processes reconfiguring the relationship between states, markets, families, and communities in different contexts? How do gender, race, care, labour, and migration regimes become entangled in new or altered ways at global, national and local scales? And how do these processes affect gender, class, race, nation hierarchies and intersecting inequalities across caregivers and care receivers?</li>
-        
-        <li>What kind of policy innovations offer promising alternatives to the structural crisis of care? Which proposals in diverse geographies (e.g., communitarian services, caring cities or care commons) from social movements, international organizations, experts, or local initiatives show promise to offer a pathway to a more caring society?</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>April 1, 2026: Submissions open</li>
-        
-        <li>October 30, 2026: Submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Reimagining spaces for innovation in an era of co-creation]]></title>
             <link>https://kerostig.org/call/wiley-reimagining-spaces-for-innovation-in-an-era-of-co-creation/</link>
             <guid>wiley-reimagining-spaces-for-innovation-in-an-era-of-co-creation</guid>
@@ -22080,81 +21419,6 @@
         <li><strong>Gerda Gemser</strong>, University of Melbourne</li>
         
     </ul>
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Research with Reach: Translating Evidence into Action for People and Work]]></title>
-            <link>https://kerostig.org/call/wiley-research-with-reach-translating-evidence-into-action-for-people-and-work/</link>
-            <guid>wiley-research-with-reach-translating-evidence-into-action-for-people-and-work</guid>
-            <pubDate>Sat, 29 Aug 2026 11:29:31 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Tara S. Behrend</strong>, Michigan State University</p>
-        
-        <p><strong>Michael T. Braun</strong>, DePaul University</p>
-        
-        <p><strong>Nick Turner</strong>, University of Calgary</p>
-        
-        <p><strong>Chia-Huei Wu</strong>, King&#39;s College London</p>
-        
-    
-    
-    
-    <p>This special issue seeks empirical research demonstrating how evidence from industrial-organizational psychology translates into actionable improvements for individuals, organizations, and society. Submissions must provide clear pathways showing how findings inform decisions, policies, or interventions that stakeholders can implement, rather than simply identifying important workplace phenomena.</p>
-    
-    <p>The issue prioritizes use-inspired research emerging from organizational challenges or practitioner collaborations, employing rigorous methods and articulating tangible impacts. Manuscripts should be contextualized within specific occupations or sectors, include applied deliverables such as implementation frameworks, and demonstrate broader societal contributions such as improvements in wellbeing, equity, or workforce development.</p>
-    
-    <p>Submissions must articulate the problem addressed, research-based solution, and observed outcomes from implementation. Conceptual papers, reviews, and meta-analyses are unsuitable. Well-executed field-based work that meets the translational aims is welcome.</p>
-    
-    <p>
-        Appel publié par Personnel Psychology.
-        
-        <a href="https://onlinelibrary.wiley.com/page/journal/17446570/call-for-papers/research-with-reach">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-research-with-reach-translating-evidence-into-action-for-people-and-work/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Culture and Behavior Change</li>
-        
-        <li>Employee Well-Being and Societal Outcomes</li>
-        
-        <li>Resilience and Recovery at Work</li>
-        
-        <li>Psychological Recovery and Sustainable Performance</li>
-        
-        <li>Work and Non-Work Integration</li>
-        
-        <li>Evaluation of Advanced Testing Technologies</li>
-        
-        <li>Algorithmic Decision-Making in HR</li>
-        
-        <li>Human-Automation Teaming</li>
-        
-        <li>AI and Work</li>
-        
-        <li>Economic and Employment Transitions</li>
-        
-        <li>Sustainable Work and Environmental Psychology</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 1, 2026: Submission window opens</li>
-        
-        <li>October 31, 2026: Submission deadline (8:00 p.m. U.S. Eastern Time)</li>
-        
-    </ul>
-    
     
 </div>
 ]]></content:encoded>
@@ -22768,67 +22032,6 @@
         <li>December 1, 2027: Final reviews completed</li>
         
         <li>March 1, 2028: Final publication of all articles</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[The Economics of Privacy and Platform Competition]]></title>
-            <link>https://kerostig.org/call/wiley-the-economics-of-privacy-and-platform-competition/</link>
-            <guid>wiley-the-economics-of-privacy-and-platform-competition</guid>
-            <pubDate>Sat, 29 Aug 2026 11:29:31 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Joanna Poyago-Theotoky</strong>, University of Salento</p>
-        
-        <p><strong>Bipasa Datta</strong>, University of York</p>
-        
-    
-    
-    
-    <p>This special issue focuses on the economic dimensions of privacy and data protection in digital markets, particularly those shaped by online platforms. The editors invite theoretical, experimental, and empirical research examining how personal data is valued, protected, and exploited in contemporary digital economies. The collection seeks to advance understanding of the economic mechanisms through which privacy concerns intersect with market competition and consumer behavior.</p>
-    
-    <p>
-        Appel publié par Managerial and Decision Economics.
-        
-        <a href="https://onlinelibrary.wiley.com/page/journal/10991468/homepage/call-for-papers/si-2026-000131">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-the-economics-of-privacy-and-platform-competition/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Valuation of personal data</li>
-        
-        <li>Online search</li>
-        
-        <li>Data security</li>
-        
-        <li>Information aggregation</li>
-        
-        <li>Targeted advertising</li>
-        
-        <li>Price discrimination</li>
-        
-        <li>Data mining</li>
-        
-        <li>Data sales</li>
-        
-        <li>Behavioral effects in digital markets</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 31, 2026: Submission deadline</li>
         
     </ul>
     
@@ -24811,36 +24014,6 @@
         <a href="https://kerostig.org/call/sage-for-jit-special-issue-calls-for-papers-and-published-special-issues-follow-this-link/">Fiche de l'appel sur kerostig</a>.
     </p>
     
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Global Endorsers in Marketing]]></title>
-            <link>https://kerostig.org/call/sage-global-endorsers-in-marketing/</link>
-            <guid>sage-global-endorsers-in-marketing</guid>
-            <pubDate>Tue, 18 Aug 2026 17:57:56 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>
-        Appel publié par Journal of International Marketing.
-        
-        <a href="https://www.ama.org/2025/08/18/call-for-papers-journal-of-international-marketing-global-endorsers-in-marketing/">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/sage-global-endorsers-in-marketing/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 31, 2026: Manuscript submission deadline</li>
-        
-    </ul>
     
     
 </div>
@@ -27883,65 +27056,30 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Engagement et épreuves : l'expérience du travail dans les réformes en santé]]></title>
-            <link>https://kerostig.org/call/riir-engagement-et-epreuves-lexperience-du-travail-dans-les-reformes-en-sante/</link>
-            <guid>riir-engagement-et-epreuves-lexperience-du-travail-dans-les-reformes-en-sante</guid>
-            <pubDate>Wed, 12 Aug 2026 21:55:46 GMT</pubDate>
+            <title><![CDATA[Pratiques Contemporaines de l'Audit]]></title>
+            <link>https://kerostig.org/call/afc-appel-a-communication-conference-ccaaac-6-fevrier-2026-concordia-montreal/</link>
+            <guid>afc-appel-a-communication-conference-ccaaac-6-fevrier-2026-concordia-montreal</guid>
+            <pubDate>Wed, 12 Aug 2026 21:57:58 GMT</pubDate>
             <content:encoded><![CDATA[
 <div>
     
-        
-        <p><strong>Nancy Côté</strong>, Université Laval</p>
-        
-        <p><strong>Jean-Louis Denis</strong>, University of Toronto</p>
-        
-        <p><strong>Henri Bergeron</strong>, Sciences Po</p>
-        
-        <p><strong>Tracey L. Adams</strong>, University of Western Ontario</p>
-        
     
     
-    
-    <p>Ce numéro spécial examine comment concilier la nécessité de réformer les systèmes de santé et de services sociaux avec les enjeux d&#39;engagement et de mobilisation des travailleurs que ces transformations soulèvent. L&#39;appel propose une analyse critique qui dépasse la simple motivation individuelle pour considérer la mobilisation et l&#39;engagement comme des phénomènes sociaux situés à l&#39;intersection des dynamiques sociétales et du monde du travail.</p>
-    
-    <p>L&#39;objectif est de contribuer à des politiques et des modes de gestion des ressources humaines plus innovants et attentifs aux besoins des personnes au travail. Le numéro explore les dimensions de justice organisationnelle, les conditions de travail, la voix des salariés dans les relations avec les gestionnaires, ainsi que les contextes et environnements sociaux qui façonnent les expériences et aspirations professionnelles.</p>
+    <p>La 5e conférence de la revue CCA se tiendra à Concordia (Montréal) le 6 février 2026.</p>
     
     <p>
-        Appel publié par Relations industrielles.
+        Appel publié par Comptabilité - Contrôle - Audit.
         
-        <a href="https://www.riir.ulaval.ca/numeros-thematiques/appel-de-textes-en-cours#Engagement%20et%20%C3%A9preuves%20%3A%20l%E2%80%99exp%C3%A9rience%20du%20travail%20dans%20les%20r%C3%A9formes%20en%20sant%C3%A9">Voir l'appel sur le site de l'éditeur</a>.
+        <a href="https://www.afc-cca.com/pages/revue-cca#Appel%20%C3%A0%20communication%20-%20Conf%C3%A9rence%20CCA%2FAAC%20-%206%20f%C3%A9vrier%202026%20-%20Concordia%2C%20Montr%C3%A9al">Voir l'appel sur le site de l'éditeur</a>.
         
-        <a href="https://kerostig.org/call/riir-engagement-et-epreuves-lexperience-du-travail-dans-les-reformes-en-sante/">Fiche de l'appel sur kerostig</a>.
+        <a href="https://kerostig.org/call/afc-appel-a-communication-conference-ccaaac-6-fevrier-2026-concordia-montreal/">Fiche de l'appel sur kerostig</a>.
     </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Mobilisation et engagement au travail</li>
-        
-        <li>Réformes des systèmes de santé</li>
-        
-        <li>Performance et bien-être au travail</li>
-        
-        <li>Justice organisationnelle</li>
-        
-        <li>Conditions de travail</li>
-        
-        <li>Voix des salariés</li>
-        
-        <li>Relations avec les gestionnaires</li>
-        
-        <li>Contextes de travail</li>
-        
-        <li>Environnements sociaux et aspirations professionnelles</li>
-        
-    </ul>
     
     
     <h2>Timeline</h2>
     <ul>
         
-        <li>October 26, 2026: Date limite d&#39;envoi des soumissions</li>
+        <li>September 1, 2025: Date limite de soumission</li>
         
     </ul>
     
@@ -28763,11 +27901,11 @@
     
     
     
-    <p>This special issue addresses the intersection of video analytics and affective computing in intelligent information systems. As video data expands across surveillance, social media, retail, and healthcare, advanced AI systems can extract emotional and social signals from visual content, enabling real-time understanding of user sentiment and intent.</p>
+    <p>This special issue addresses the intersection of video analytics, affective computing, and intelligent information systems. The explosive growth in video data has enabled new possibilities for understanding visual content through advanced deep learning. The call seeks research combining computer vision with emotional and social signal analysis to create human-centered systems for decision-making.</p>
     
-    <p>The issue seeks research bridging computer vision and affective models to create human-centered systems for decision-making. Topics include multimodal approaches fusing visual, auditory, and textual data for emotion detection; scalable video processing architectures; streaming MLOps; and explainability techniques that address ethical and regulatory challenges in deploying affective video AI.</p>
+    <p>The issue emphasizes multimodal approaches integrating visual, auditory, and textual information to detect emotional and engagement cues in real time. Research demonstrates how techniques like convolutional neural networks and large language models can extract affective signals from video content. The goal is developing intelligent systems that are effective, explainable, fair, and aligned with human values.</p>
     
-    <p>Submissions include original research and extended versions of papers from related conferences (CSEDU 2026, XR Salento 2026). All submissions are peer-reviewed according to Information Systems Frontiers standards.</p>
+    <p>Submissions should address scalable video analysis, real-time processing architectures, domain adaptation, and applications in healthcare, finance, education, and smart environments. Extended versions of papers from related conferences are welcomed if they contain at least 40% new content and substantial revisions beyond the originals.</p>
     
     <p>
         Appel publié par Information Systems Frontiers.
@@ -29323,9 +28461,9 @@
     
     
     
-    <p>This special issue seeks contributions on data-driven and intelligent approaches to reliability modeling for industrial engineering systems, including manufacturing, supply chains, logistics, energy, transportation, and service operations. The growing availability of operational and condition-monitoring data has created opportunities to complement traditional probabilistic and stochastic reliability methods with machine learning and statistical learning techniques.</p>
+    <p>This special issue addresses the integration of data-driven methodologies with reliability modeling for industrial engineering systems such as manufacturing, supply chains, energy systems, and transportation networks. Industrial systems require reliable operation to maintain efficiency, safety, and robustness amid uncertainty and disruptions. While classical probabilistic and stochastic approaches remain important, advances in sensing technologies and industrial data collection have created opportunities to enhance reliability analysis through machine learning and statistical learning techniques.</p>
     
-    <p>The issue emphasizes the integration of reliability modeling with decision support frameworks, enabling practitioners to move beyond reliability assessment toward actionable, reliability-informed decisions under uncertainty. Both theoretical developments and practical applications are welcome, with particular interest in papers demonstrating methodological rigor and real-world industrial relevance.</p>
+    <p>The special issue invites research combining operations research, industrial engineering, and data-driven methods for both reliability assessment and decision support. Papers should demonstrate how data-driven reliability analysis can inform practical decisions about maintenance planning, resource allocation, system design, and operational optimization, with emphasis on methodological rigor and real-world applicability.</p>
     
     <p>
         Appel publié par Annals of Operations Research.
@@ -29400,9 +28538,7 @@
     
     
     
-    <p>This special section seeks papers that combine theory and practice in data science and predictive analytics, with emphasis on practical applications that generate organizational value. While data science techniques are published elsewhere, submissions should demonstrate how innovations can be implemented effectively in real-world settings, potentially requiring organizational change to realize their benefits.</p>
-    
-    <p>The section bridges operations research and analytics as complementary disciplines. It invites scholars and practitioners to address critical areas including ethical data use and algorithmic transparency, the application of OR methods to large and distributed datasets, organizational barriers to analytics adoption, data quality assurance, and the integration of visualization and soft OR techniques with analytics projects.</p>
+    <p>This special section seeks papers advancing both theoretical foundations and practical applications of data science and predictive analytics. The focus is on demonstrating how new analytical techniques create measurable organizational value and may necessitate organizational change to be effective. The section bridges operations research and analytics by exploring how OR methods and innovations from the analytics movement can be integrated together.</p>
     
     <p>
         Appel publié par Annals of Operations Research.
@@ -29419,31 +28555,17 @@
         
         <li>Big data and analytics</li>
         
-        <li>Optimization techniques for large datasets</li>
+        <li>Organizational issues in analytics adoption</li>
         
-        <li>Distributed systems and OR methods</li>
+        <li>Data quality and analytics</li>
         
-        <li>Large-scale simulation models</li>
+        <li>Analytics and decision support</li>
         
-        <li>Sentiment mining</li>
+        <li>OR techniques and applications</li>
         
-        <li>Organizational analytics adoption</li>
+        <li>Predictive analytics</li>
         
-        <li>Real-time OR applications</li>
-        
-        <li>Data quality and hypothesis testing</li>
-        
-        <li>Unstructured data in OR models</li>
-        
-        <li>Multi-methodology in business analytics</li>
-        
-        <li>Open data</li>
-        
-        <li>Data visualization in OR</li>
-        
-        <li>Problem structuring techniques</li>
-        
-        <li>Soft OR techniques in analytics</li>
+        <li>Data visualization</li>
         
     </ul>
     
@@ -29475,9 +28597,9 @@
     
     
     
-    <p>This special collection introduces the Limb Injury Measurement Battery for Quality of Life (LIMB-QOL), a comprehensive patient-reported outcome system designed to assess multiple dimensions of health and functioning for individuals with limb loss and severe extremity injuries. The LIMB-QOL was developed through a large collaborative initiative funded by the U.S. Department of Defense and led by the University of Delaware.</p>
+    <p>The LIMB-QOL is a comprehensive patient-reported outcome system designed to assess multiple dimensions of health and functioning for individuals with limb loss or major extremity injuries. Developed through a collaborative initiative funded by the U.S. Department of Defense and managed by the University of Delaware, this measurement system addresses physical, emotional, and social domains relevant to this population.</p>
     
-    <p>The collection presents foundational manuscripts that describe the development, implementation, and validation of the LIMB-QOL measurement system, intended for researchers and clinicians working with patients who have sustained major extremity injuries.</p>
+    <p>This special collection brings together foundational papers introducing the LIMB-QOL measurement system to researchers and clinicians. It features manuscripts on the system&#39;s development, psychometric validation, implementation approaches, and applications in measuring satisfaction with assistive devices and other quality of life outcomes for people with major extremity injuries.</p>
     
     <p>
         Appel publié par Quality of Life Research.
@@ -29490,9 +28612,7 @@
     <h2>Potential topics</h2>
     <ul>
         
-        <li>Limb loss</li>
-        
-        <li>Extremity trauma</li>
+        <li>Limb loss and extremity trauma</li>
         
         <li>Patient-reported outcomes</li>
         
@@ -29504,7 +28624,9 @@
         
         <li>Social health</li>
         
-        <li>LIMB-QOL system</li>
+        <li>Orthotic and prosthetic device satisfaction</li>
+        
+        <li>Body image and weight satisfaction</li>
         
     </ul>
     
@@ -29618,14 +28740,16 @@
 <div>
     
         
-        <p><strong>Brittany Lapin</strong>, Cleveland Clinic</p>
+        <p><strong>Brittany Lapin</strong>, Cleveland Clinic Lerner College of Medicine</p>
         
-        <p><strong>Jessica Roydhouse</strong>, University of Tasmania</p>
+        <p><strong>Jessica Roydhouse</strong>, Menzies Institute for Medical Research, University of Tasmania</p>
         
     
     
     
-    <p>The EQ-DAPHNIE project, funded by the EuroQol Research Foundation, conducted a comprehensive population health assessment across 15 countries, collecting demographic data, social determinants of health, and multiple generic and symptom-specific patient-reported outcome measures. This special collection brings together research arising from this landmark initiative to address various aspects of health measurement and population comparison.</p>
+    <p>The EQ-DAPHNIE project is a comprehensive population health assessment initiative funded by the EuroQol Research Foundation that gathered health data and various patient-reported outcome measures from 15 countries. This special collection invites papers examining the data collected across the project&#39;s scope.</p>
+    
+    <p>The collection welcomes research addressing multiple aspects of population health measurement, including establishing normative values for different health outcome instruments, analyzing differences in health outcomes between countries, investigating disparities in health across populations, evaluating how well different instruments perform within individual countries and across multiple countries, and conducting focused investigations on health self-assessment and instrument effectiveness specifically among older adults.</p>
     
     <p>
         Appel publié par Quality of Life Research.
@@ -30351,14 +29475,14 @@
     
     
     
-    <p>This special collection seeks research on technology transfer that emerges from collaborative partnerships between academic researchers and non-academic stakeholders such as practitioners, policymakers, and industry professionals. The collection recognizes that such boundary-spanning collaborations provide unique access to emerging phenomena and data that can advance scholarship in the field.</p>
+    <p>This special collection seeks research examining technology transfer, entrepreneurship, and innovation emerging from collaborations between academic researchers and non-academic stakeholders such as policymakers, practitioners, and industry professionals. The collection recognizes that rigorous scholarship benefits from close interaction across academic and professional boundaries, enabling access to emerging phenomena and generating insights unavailable through conventional methods alone.</p>
     
-    <p>The editors particularly welcome papers co-authored by academics and non-academic actors, including technology transfer professionals, entrepreneurs, investors, and innovation intermediaries. Submissions should demonstrate rigorous methodology while offering meaningful implications for policy and practice, combining novel theoretical contributions with empirical credibility and practical relevance.</p>
+    <p>The collection particularly welcomes papers co-authored by academics and non-academic actors including technology transfer professionals, policymakers, entrepreneurs, investors, and innovation intermediaries. Such collaborative work provides unique insights into policy and practice environments, improves empirical data access, and addresses fundamental questions through diverse perspectives. Submissions should demonstrate methodological rigor combined with practical relevance and novel contributions to technology transfer scholarship.</p>
     
     <p>
         Appel publié par The Journal of Technology Transfer.
         
-        <a href="https://link.springer.com/collections/jegcacjfea">Voir l'appel sur le site de l'éditeur</a>.
+        <a href="https://link.springer.com/collections/jegcacjfea">Lire l'appel complet sur le site de l'éditeur</a>.
         
         <a href="https://kerostig.org/call/springer-technology-transfer-through-collaboration-bridging-academia-policy-and-practice/">Fiche de l'appel sur kerostig</a>.
     </p>
@@ -30374,21 +29498,17 @@
         
         <li>Academic-non-academic collaboration</li>
         
-        <li>Policy and practice implications</li>
+        <li>Boundary-spanning collaboration</li>
         
-        <li>Technology transfer professionals</li>
+        <li>Academic spin-offs</li>
         
-        <li>Policymakers</li>
+        <li>Technology transfer mechanisms</li>
         
-        <li>Entrepreneurs</li>
+        <li>Policy implications</li>
         
-        <li>Innovators</li>
+        <li>Practice-relevant research</li>
         
-        <li>Industry experts</li>
-        
-        <li>R&amp;D managers</li>
-        
-        <li>Innovation intermediaries</li>
+        <li>Collaborative data access</li>
         
     </ul>
     
@@ -31039,38 +30159,6 @@
     <ul>
         
         <li>January 1, 2027: Submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Advances in Open Source Forecasting Software]]></title>
-            <link>https://kerostig.org/call/elsevier-advances-in-open-source-forecasting-software/</link>
-            <guid>elsevier-advances-in-open-source-forecasting-software</guid>
-            <pubDate>Tue, 11 Aug 2026 10:27:21 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>This special issue of the International Journal of Forecasting focuses on advances and applications of open source software tools for forecasting. The issue seeks contributions that demonstrate how open source forecasting software is being developed, improved, and utilized across various domains and research contexts.</p>
-    
-    <p>
-        Appel publié par International Journal of Forecasting.
-        
-        <a href="https://www.sciencedirect.com/special-issue/331062/advances-in-open-source-forecasting-software">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-advances-in-open-source-forecasting-software/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 31, 2026: Submission deadline</li>
         
     </ul>
     
@@ -31977,66 +31065,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Circular economy in project management]]></title>
-            <link>https://kerostig.org/call/elsevier-circular-economy-in-project-management/</link>
-            <guid>elsevier-circular-economy-in-project-management</guid>
-            <pubDate>Tue, 11 Aug 2026 10:27:21 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>
-        Appel publié par International Journal of Project Management.
-        
-        <a href="https://www.sciencedirect.com/special-issue/328386/circular-economy-in-project-management">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-circular-economy-in-project-management/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 30, 2026: Submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Climate Resilient and Low Carbon Health Systems]]></title>
-            <link>https://kerostig.org/call/elsevier-climate-resilient-and-low-carbon-health-systems/</link>
-            <guid>elsevier-climate-resilient-and-low-carbon-health-systems</guid>
-            <pubDate>Tue, 11 Aug 2026 10:27:21 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>
-        Appel publié par Health Policy.
-        
-        <a href="https://www.sciencedirect.com/special-issue/328919/climate-resilient-and-low-carbon-health-systems">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-climate-resilient-and-low-carbon-health-systems/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 30, 2026: Submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Climate, Weather and Geopolitical Risk: International Financial Spillovers, Systemic Risk and Policy Responses]]></title>
             <link>https://kerostig.org/call/elsevier-climate-weather-and-geopolitical-risk-international-financial-spillovers-systemic-risk-and-policy-responses/</link>
             <guid>elsevier-climate-weather-and-geopolitical-risk-international-financial-spillovers-systemic-risk-and-policy-responses</guid>
@@ -32915,38 +31943,6 @@
     <ul>
         
         <li>November 30, 2026: Full paper submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Forensic Finance: Litigation, Misconduct, and Enforcement]]></title>
-            <link>https://kerostig.org/call/elsevier-forensic-finance-litigation-misconduct-and-enforcement/</link>
-            <guid>elsevier-forensic-finance-litigation-misconduct-and-enforcement</guid>
-            <pubDate>Tue, 11 Aug 2026 10:27:21 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>This special issue focuses on forensic finance research related to litigation, misconduct, and enforcement. The issue welcomes empirical and theoretical research that examines financial fraud, corporate misconduct, regulatory enforcement actions, and related legal proceedings.</p>
-    
-    <p>
-        Appel publié par Pacific-Basin Finance Journal.
-        
-        <a href="https://www.sciencedirect.com/special-issue/330136/special-issue-on-forensic-finance-litigation-misconduct-and-enforcement">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-forensic-finance-litigation-misconduct-and-enforcement/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 31, 2026: Submission deadline</li>
         
     </ul>
     
@@ -33899,36 +32895,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Manufacturing and Service Digital Ecosystems: Data driven Platform Governance, Value Co creation, and Ecosystem Optimization]]></title>
-            <link>https://kerostig.org/call/elsevier-manufacturing-and-service-digital-ecosystems-data-driven-platform-governance-value-co-creation-and-ecosystem-optimization/</link>
-            <guid>elsevier-manufacturing-and-service-digital-ecosystems-data-driven-platform-governance-value-co-creation-and-ecosystem-optimization</guid>
-            <pubDate>Tue, 11 Aug 2026 10:27:21 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>
-        Appel publié par Computers &amp; Industrial Engineering.
-        
-        <a href="https://www.sciencedirect.com/special-issue/331741/manufacturing-and-service-digital-ecosystems-data-driven-platform-governance-value-co-creation-and-ecosystem-optimization">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-manufacturing-and-service-digital-ecosystems-data-driven-platform-governance-value-co-creation-and-ecosystem-optimization/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 31, 2026: Full paper submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Mathematical Foundations for Trustworthy AI Applications in Transportation Systems]]></title>
             <link>https://kerostig.org/call/elsevier-mathematical-foundations-for-trustworthy-ai-applications-in-transportation-systems-2/</link>
             <guid>elsevier-mathematical-foundations-for-trustworthy-ai-applications-in-transportation-systems-2</guid>
@@ -34539,36 +33505,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Reframing & Advancing Hospitality and Tourism Workforce Research: Toward a More Human-Centered, Inclusive and Positive Future]]></title>
-            <link>https://kerostig.org/call/elsevier-reframing-and-advancing-hospitality-and-tourism-workforce-research-toward-a-more-human-centered-inclusive-and-positive-future/</link>
-            <guid>elsevier-reframing-and-advancing-hospitality-and-tourism-workforce-research-toward-a-more-human-centered-inclusive-and-positive-future</guid>
-            <pubDate>Tue, 11 Aug 2026 10:27:21 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>
-        Appel publié par Journal of Hospitality and Tourism Management.
-        
-        <a href="https://www.sciencedirect.com/special-issue/329007/reframing-advancing-hospitality-and-tourism-workforce-research-toward-a-more-human-centered-inclusive-and-positive-future">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-reframing-and-advancing-hospitality-and-tourism-workforce-research-toward-a-more-human-centered-inclusive-and-positive-future/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 31, 2026: Full paper submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Regional Industrial Marketing Management: Baltic States Summit]]></title>
             <link>https://kerostig.org/call/elsevier-regional-industrial-marketing-management-baltic-states-summit/</link>
             <guid>elsevier-regional-industrial-marketing-management-baltic-states-summit</guid>
@@ -34661,49 +33597,6 @@
     <ul>
         
         <li>February 28, 2027: Full paper submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Rethinking Transit-Oriented Development: Territorial restructuring, intermodality and governance]]></title>
-            <link>https://kerostig.org/call/elsevier-rethinking-transit-oriented-development-territorial-restructuring-intermodality-and-governance/</link>
-            <guid>elsevier-rethinking-transit-oriented-development-territorial-restructuring-intermodality-and-governance</guid>
-            <pubDate>Tue, 11 Aug 2026 10:27:21 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>This special issue examines transit-oriented development through the lens of territorial restructuring, intermodality, and governance. The collection seeks to advance understanding of how transit-oriented development reshapes territorial organization and urban structure, the role of integrated multimodal transportation systems in contemporary urban planning, and the governance frameworks that enable or constrain effective transit-oriented development strategies.</p>
-    
-    <p>
-        Appel publié par Journal of Transport Geography.
-        
-        <a href="https://www.sciencedirect.com/special-issue/328329/rethinking-transit-oriented-development-territorial-restructuring-intermodality-and-governance">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-rethinking-transit-oriented-development-territorial-restructuring-intermodality-and-governance/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Territorial restructuring</li>
-        
-        <li>Intermodality</li>
-        
-        <li>Governance</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 31, 2026: Submission deadline</li>
         
     </ul>
     
@@ -40013,89 +38906,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Thirty Years of Affective Events Theory: New Directions in the Knowledge Era]]></title>
-            <link>https://kerostig.org/call/tandf-thirty-years-of-affective-events-theory-new-directions-in-the-knowledge-era/</link>
-            <guid>tandf-thirty-years-of-affective-events-theory-new-directions-in-the-knowledge-era</guid>
-            <pubDate>Tue, 11 Aug 2026 00:55:16 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Rita Rueff-Lopes</strong>, Esade, Universitat Ramon Llull</p>
-        
-        <p><strong>Russell Cropanzano</strong>, Leeds School of Business, University of Colorado</p>
-        
-        <p><strong>José Navarro</strong>, Universitat de Barcelona</p>
-        
-        <p><strong>Ana Junça-Silva</strong>, ISCTE—Lisbon University Institute</p>
-        
-    
-    
-    
-    <p>This special issue revisits Affective Events Theory three decades after its original formulation, examining how it applies to contemporary work environments characterized by digitalization, datafication, and AI-mediated interactions. The issue seeks to extend AET&#39;s core propositions to explain how employees experience and respond to affective micro-events in modern organizational contexts, incorporating theoretical advancements and methodological innovations developed over the past 30 years.</p>
-    
-    <p>The special issue welcomes original empirical research, theoretical contributions, and review articles that advance AET&#39;s boundaries across diverse contexts. Contributions should engage with emerging themes such as digital and hybrid work, multilevel dynamics of emotions, knowledge-intensive work environments, cross-cultural perspectives, and novel methodological approaches including experience sampling and emotion sensing technologies. Scholars are encouraged to challenge AET&#39;s assumptions, extend its mechanisms, and explore how affective processes operate within complex socio-technical work landscapes.</p>
-    
-    <p>
-        Appel publié par European Journal of Work and Organizational Psychology.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/thirty-years-of-affective-events-theory-new-directions-in-the-knowledge-era/">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-thirty-years-of-affective-events-theory-new-directions-in-the-knowledge-era/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Revisiting the structure and boundaries of AET in digital, hybrid, and AI-augmented work contexts</li>
-        
-        <li>Temporal, multilevel, and dynamic modeling of affective events in teams and organizations</li>
-        
-        <li>Affective events in knowledge-intensive work, professional services, and virtual collaboration</li>
-        
-        <li>Cross-cultural and individual differences in affective experience</li>
-        
-        <li>Methodological advances such as experience sampling, multimodal emotion sensing, and computational text or voice analysis</li>
-        
-        <li>Links between affective events and creativity, performance, well-being, and sustainability</li>
-        
-        <li>Integrations with adjacent theories including emotion regulation, relational energy, job crafting, and affective climate</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>May 31, 2026: Abstract submission deadline</li>
-        
-        <li>June 30, 2026: Decision on abstracts</li>
-        
-        <li>October 31, 2026: Full paper submission deadline</li>
-        
-        <li>January 31, 2027: Review Round 1 completed</li>
-        
-        <li>February 15, 2027: First decision communicated</li>
-        
-        <li>May 31, 2027: First revision due</li>
-        
-        <li>July 31, 2027: Review Round 2 completed</li>
-        
-        <li>September 15, 2027: Second decision communicated</li>
-        
-        <li>November 30, 2027: Second revision due</li>
-        
-        <li>December 31, 2027: Final decision communicated</li>
-        
-        <li>February 1, 2028: Publication of special issue</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Reform to Renewal: Succession, Socioemotional Wealth, and the Future of Chinese Family Businesses]]></title>
             <link>https://kerostig.org/call/tandf-tofe-china-succession-socioemotional-wealth-and-the-future-of-chinese-family-businesses/</link>
             <guid>tandf-tofe-china-succession-socioemotional-wealth-and-the-future-of-chinese-family-businesses</guid>
@@ -41274,75 +40084,6 @@
         <li>January 6, 2027: Opening date for manuscripts submissions</li>
         
         <li>August 31, 2027: Closing date for manuscripts submission</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Multinational enterprises, sustainability and innovation in the digital age: Global, regional and local perspectives]]></title>
-            <link>https://kerostig.org/call/emerald-multinational-enterprises-sustainability-and-innovation-in-the-digital-age-global-regional-and-local-perspectives/</link>
-            <guid>emerald-multinational-enterprises-sustainability-and-innovation-in-the-digital-age-global-regional-and-local-perspectives</guid>
-            <pubDate>Mon, 10 Aug 2026 23:47:12 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>Achieving net-zero targets poses significant challenges for economies, governments, and societies worldwide. Multinational enterprises (MNEs) are central actors in this transition, both as developers and adopters of renewable energy and low-carbon technologies. As primary boundary spanners, they manage global value chains and partnerships across diverse institutional contexts and consumer markets. MNEs increasingly navigate a complex landscape of incentives, sanctions, and regulatory barriers that vary by sector, technology platform, country, and region. Politically motivated disruptions—including shifting tariff and non-tariff barriers and uneven low-carbon policies—compound these challenges, placing premium value on managerial capabilities.</p>
-    
-    <p>Two emerging developments motivate this Special Issue. First, digital technologies offer new potential to enhance firm-level capabilities for coordinating and adapting cross-border networks, while reshaping competitive dynamics between incumbents, startups, and scale-ups. Second, China&#39;s ascendancy as both innovator and regulator—particularly in new energy technologies—and its growing geopolitical influence demand renewed scholarly attention.</p>
-    
-    <p>
-        Appel publié par Multinational Business Review.
-        
-        <a href="https://www.emerald.com/mbr/calls-for-submissions/1806/Multinational-enterprises-sustainability-and?searchresult=1">Lire l'appel complet sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/emerald-multinational-enterprises-sustainability-and-innovation-in-the-digital-age-global-regional-and-local-perspectives/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Multinational enterprises</li>
-        
-        <li>Sustainability</li>
-        
-        <li>Circular economy</li>
-        
-        <li>Global value chains</li>
-        
-        <li>Digitalization</li>
-        
-        <li>Geopolitics</li>
-        
-        <li>Institutions</li>
-        
-        <li>China</li>
-        
-        <li>Emerging industries</li>
-        
-        <li>How do MNEs navigate and shape the complex policy and stakeholder landscape accelerating net-zero goals?</li>
-        
-        <li>What roles do digital technologies play in advancing sustainability and circularity, and what new complexities do they introduce?</li>
-        
-        <li>How do governance differences and regulatory regimes affect firms, sectors, and stakeholders differently?</li>
-        
-        <li>Are international innovation races helpful or harmful, and to what extent are they regionally demarcated?</li>
-        
-        <li>Do MNEs customize practices locally or transfer superior practices across regions, and with what strategic implications?</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>January 7, 2026: Opening date for manuscripts submissions</li>
-        
-        <li>October 20, 2026: Closing date for manuscripts submission</li>
         
     </ul>
     

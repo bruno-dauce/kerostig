@@ -2968,8 +2968,9 @@
       "relance": false,
       "topicsTropLongs": 0
     },
-    "active": true,
-    "pubDate": "2026-11-02T09:26:51.424Z"
+    "active": false,
+    "pubDate": "2026-11-02T09:26:51.424Z",
+    "gracePeriod": "2026-12-30T11:36:10.808Z"
   },
   {
     "journal": "International Journal of Tourism Cities",
@@ -8219,7 +8220,7 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-09-27T11:46:29.819Z"
   },
   {
@@ -11331,9 +11332,9 @@
     "issn": "1422-8890",
     "metaTitle": "Topical Collection: AI-enabled Digital Transformation for Small and Medium‑sized Enterprises (SMEs)",
     "url": "https://link.springer.com/collections/gfdeicijae",
-    "title": "AI-enabled Digital Transformation for Small and Medium‑sized Enterprises (SMEs)",
+    "title": "AI-enabled Digital Transformation for Small and Medium-sized Enterprises (SMEs)",
     "slug": "springer-topical-collection-ai-enabled-digital-transformation-for-small-and-mediumsized-enterprises-smes",
-    "contentHash": "3b25a34e82b6b761d296b4512fc6936368f3d8aab14868b9459458d13ec857e8",
+    "contentHash": "ac280535af6fb663c34e5070bc440d628b533191b33f0ca66c92ac07f4c9f5db",
     "topics": [
       "AI adoption drivers, strategies, and readiness models for SMEs",
       "AI barriers, challenges, and failures for SMEs",
@@ -11346,20 +11347,20 @@
       "Human-centered AI for SMEs",
       "AI-enabled business model innovation in SMEs",
       "AI governance frameworks for SMEs",
-      "AI-driven shifts in SME strategies",
+      "AI-driven shifts in SME strategies for competition and co-creation",
       "Development and management of AI ecosystems for SMEs"
     ],
     "description": {
       "paragraphs": [
-        "Small and medium-sized enterprises face significant barriers to adopting artificial intelligence-enabled technologies and digital transformation, including limited financial resources, technological access, data infrastructure, and skilled workforce capacity. This gap threatens to widen the digital divide between large organizations and SMEs, with implications for economic competitiveness, equity, and sustainability across regions and sectors.",
-        "This topical collection seeks research contributions addressing how SMEs can effectively adopt, implement, and benefit from AI technologies. The collection welcomes theoretical, empirical, design-oriented, and interdisciplinary research exploring opportunities, challenges, strategies, and outcomes of AI-enabled transformation in the SME context, including case studies and best practices that can guide organizational development and policy.",
-        "All submissions must fit the scope of Electronic Markets, a leading journal in information management and information systems. Both quantitative and qualitative research are welcome, with double-blind peer review applied to all contributions."
+        "While large organizations are advancing with AI-enabled operations, small and medium-sized enterprises struggle with adoption due to financial constraints, limited technology access, insufficient data infrastructure, and skill shortages. This widening digital divide threatens economic competitiveness and societal equity. The collection seeks research addressing how SMEs can effectively adopt and benefit from AI technologies.",
+        "The collection invites theoretical, empirical, and design-oriented research on AI-enabled transformation in SMEs, with particular emphasis on how this transformation relates to interactions among multiple economic actors within business networks and ecosystems. Studies should address opportunities, challenges, strategies, and outcomes of AI adoption in the SME context, including workforce development, ethical considerations, governance, and business model innovation."
       ]
     },
     "tags": [
-      "ai adoption",
-      "smes",
+      "artificial intelligence",
+      "small and medium-sized enterprises",
       "digital transformation",
+      "sme adoption",
       "business ecosystems"
     ],
     "editors": [
@@ -11393,14 +11394,14 @@
       },
       {
         "date": "2027-03-15T12:00:00.000Z",
-        "description": "Submission Deadline",
+        "description": "Submission deadline",
         "is_full_paper_submission_deadline": true
       }
     ],
     "active": true,
     "pubDate": "2026-09-21T08:26:56.052Z",
     "controle": {
-      "longueur": 1132,
+      "longueur": 899,
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
@@ -13334,8 +13335,7 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-09-07T13:38:15.604Z",
-    "gracePeriod": "2026-12-23T10:45:09.200Z"
+    "pubDate": "2026-09-07T13:38:15.604Z"
   },
   {
     "journal": "Management & Avenir",
@@ -13390,8 +13390,7 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-09-07T13:38:15.604Z",
-    "gracePeriod": "2026-12-23T10:45:09.200Z"
+    "pubDate": "2026-09-07T13:38:15.604Z"
   },
   {
     "journal": "RIMHE Revue Interdisciplinaire Management Homme(s) & Entreprise",
@@ -19038,8 +19037,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-09-06T09:51:06.483Z"
+    "active": false,
+    "pubDate": "2026-09-06T09:51:06.483Z",
+    "gracePeriod": "2026-12-30T11:36:10.808Z"
   },
   {
     "journal": "Journal of Interactive Advertising",
@@ -20944,27 +20944,31 @@
     "url": "https://think.taylorandfrancis.com/special_issues/accounting-in-sustainable-cities-and-communities/",
     "title": "The Potential of Accounting and Accountability in Advancing Sustainable Cities and Communities",
     "slug": "tandf-the-potential-of-accounting-and-accountability-in-advancing-sustainable-cities-and-communities",
-    "contentHash": "773bc7d4e3f0c8175eabe4427a2d07dced571b44a1a09231369801b91f1c034b",
+    "contentHash": "f3d62afef84d3b2f8b6f3aaf095fe5f3841edff384cfdff43ddd40b8cf4d45ad",
     "topics": [
-      "How diverse theoretical, methodological, and empirical approaches can enrich understanding of accounting and accountability's role in advancing sustainable cities and communities",
-      "What accounting and accountability mechanisms are mobilised in cities to adapt SDG implementation to unique local contexts and ensure sustainable outcomes for diverse communities",
-      "The role of accounting and accountability in co-productive and participative spaces which enhance community involvement in achieving sustainable outcomes",
-      "The extent to which emancipatory accounting and accountability approaches can shift power from city elites to marginalised communities in pursuit of sustainable cities and communities",
-      "How conflicts within cities impede sustainability goals achievement and whether accounting and accountability mechanisms can intervene to mediate or resolve such conflicts"
+      "Accounting and accountability in sustainable urban development",
+      "SDG 11 implementation and localization",
+      "Community participation and co-productive spaces",
+      "Emancipatory and counter accounting approaches",
+      "Participatory budgeting and local governance",
+      "Smart cities and circular cities",
+      "Power dynamics and marginalized communities in urban sustainability",
+      "Conflict resolution through accounting mechanisms",
+      "Theoretical and methodological approaches to urban accountability"
     ],
     "description": {
       "paragraphs": [
-        "This special issue explores how accounting and accountability can support the achievement of Sustainable Development Goal 11 on sustainable cities and communities. While SDG 11 addresses urban sustainability broadly, existing implementation has been criticised for its top-down orientation, often overlooking the capacity of local communities to inform behaviour change, generate local knowledge, and create participatory spaces. The special issue seeks to understand how accounting and accountability mechanisms can mobilise local capacities to advance a just transition toward SDG 11 that prioritises community voices and participation.",
-        "Accounting research has demonstrated potential to contribute to the SDGs, and scholars have examined its role in city governance and various urban initiatives such as participatory budgeting and circular cities. However, cities face significant challenges including conflicts between diverse actors, limited representation for marginalised groups, and insufficient community accountability. The special issue invites critical investigation into how accounting and accountability tools—including counter accounting, emancipatory accounting, and dialogic accounting approaches—can address these challenges and support sustainable urban development that benefits all communities."
+        "This special issue examines how accounting and accountability mechanisms can support Sustainable Development Goal 11 on sustainable cities and communities. While SDG 11 has traditionally taken a top-down approach, the special issue emphasizes centering community voices and mobilizing local capacities for just urban transitions. It addresses gaps in accounting research regarding local knowledge, participatory governance, and inclusive decision-making in urban sustainability.",
+        "The special issue explores accounting and accountability's relationship with innovative urban concepts such as doughnut cities, smart cities, and circular cities, as well as participatory initiatives like community budgeting. It welcomes investigation of how accounting tools such as counter accounting, emancipatory accounting, and dialogic approaches can address urban sustainability challenges including power imbalances, marginalization, and conflicts among stakeholders."
       ]
     },
     "tags": [
-      "accounting",
-      "sustainability",
       "sustainable cities",
-      "sdg 11",
+      "accounting",
       "accountability",
-      "communities"
+      "sdg 11",
+      "participatory governance",
+      "emancipatory approaches"
     ],
     "editors": [
       {
@@ -20977,7 +20981,7 @@
       },
       {
         "name": "Lee Roberts",
-        "affiliation": "University of Dundee"
+        "affiliation": "Dublin City University"
       },
       {
         "name": "Julie Bertz",
@@ -20991,13 +20995,19 @@
     "associate_editors": [],
     "dates": [
       {
-        "date": "2026-12-31T11:00:00.000Z",
+        "date": "2026-12-31T12:00:00.000Z",
         "description": "Manuscript deadline",
         "is_full_paper_submission_deadline": true
       }
     ],
     "active": true,
-    "pubDate": "2026-09-06T09:51:06.483Z"
+    "pubDate": "2026-09-06T09:51:06.483Z",
+    "controle": {
+      "longueur": 953,
+      "tauxCopie": 0.017391304347826087,
+      "relance": true,
+      "topicsTropLongs": 0
+    }
   },
   {
     "journal": "The International Review of Retail, Distribution and Consumer Research",
@@ -21930,7 +21940,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-29T11:29:31.659Z"
   },
   {
@@ -22364,7 +22374,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-29T11:29:31.659Z",
     "controle": {
       "longueur": 822,
@@ -22563,7 +22573,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-29T11:29:31.659Z"
   },
   {
@@ -23275,7 +23285,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-29T11:29:31.659Z"
   },
   {
@@ -25458,7 +25468,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-29T11:29:31.659Z"
   },
   {
@@ -26189,7 +26199,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-29T11:29:31.659Z"
   },
   {
@@ -26373,7 +26383,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-29T11:29:31.659Z"
   },
   {
@@ -27583,7 +27593,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-29T11:29:31.659Z"
   },
   {
@@ -30993,7 +31003,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-18T17:57:56.114Z"
   },
   {
@@ -36435,7 +36445,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-12T21:57:58.158Z"
+    "pubDate": "2026-08-12T21:57:58.158Z",
+    "gracePeriod": "2026-12-30T11:36:10.808Z"
   },
   {
     "journal": "Relations industrielles",
@@ -36496,7 +36507,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-12T21:55:46.317Z",
     "controle": {
       "longueur": 873,
@@ -37593,14 +37604,15 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
       "longueur": 565,
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2026-12-30T11:36:10.808Z"
   },
   {
     "journal": "Annals of Operations Research",
@@ -37716,14 +37728,15 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
       "longueur": 1197,
       "tauxCopie": 0.007142857142857143,
       "relance": false,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2026-12-30T11:36:10.808Z"
   },
   {
     "journal": "Information Systems Frontiers",
@@ -37733,7 +37746,7 @@
     "url": "https://link.springer.com/collections/hfgbffihjb",
     "title": "Artificial Intelligence, Affective Computing and Video Analytics for Intelligent Information Systems",
     "slug": "springer-artificial-intelligence-affective-computing-and-video-analytics-for-intelligent-information-systems",
-    "contentHash": "05ca1822ce1f874738f2fbb7f2dce748fdcc8fde36ce125e9452c10c237c5418",
+    "contentHash": "a19cf302024c259a2683d2e42bf5dde96f9827782266912a8406b1251ef7dc59",
     "topics": [
       "Scalable video understanding",
       "Emotion and sentiment analysis",
@@ -37747,17 +37760,17 @@
     ],
     "description": {
       "paragraphs": [
-        "This special issue addresses the intersection of video analytics and affective computing in intelligent information systems. As video data expands across surveillance, social media, retail, and healthcare, advanced AI systems can extract emotional and social signals from visual content, enabling real-time understanding of user sentiment and intent.",
-        "The issue seeks research bridging computer vision and affective models to create human-centered systems for decision-making. Topics include multimodal approaches fusing visual, auditory, and textual data for emotion detection; scalable video processing architectures; streaming MLOps; and explainability techniques that address ethical and regulatory challenges in deploying affective video AI.",
-        "Submissions include original research and extended versions of papers from related conferences (CSEDU 2026, XR Salento 2026). All submissions are peer-reviewed according to Information Systems Frontiers standards."
+        "This special issue addresses the intersection of video analytics, affective computing, and intelligent information systems. The explosive growth in video data has enabled new possibilities for understanding visual content through advanced deep learning. The call seeks research combining computer vision with emotional and social signal analysis to create human-centered systems for decision-making.",
+        "The issue emphasizes multimodal approaches integrating visual, auditory, and textual information to detect emotional and engagement cues in real time. Research demonstrates how techniques like convolutional neural networks and large language models can extract affective signals from video content. The goal is developing intelligent systems that are effective, explainable, fair, and aligned with human values.",
+        "Submissions should address scalable video analysis, real-time processing architectures, domain adaptation, and applications in healthcare, finance, education, and smart environments. Extended versions of papers from related conferences are welcomed if they contain at least 40% new content and substantial revisions beyond the originals."
       ]
     },
     "tags": [
       "video analytics",
       "affective computing",
-      "deep learning",
-      "emotion recognition",
-      "intelligent systems"
+      "artificial intelligence",
+      "emotion detection",
+      "multimodal learning"
     ],
     "editors": [
       {
@@ -37796,8 +37809,8 @@
     "active": true,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
-      "longueur": 957,
-      "tauxCopie": 0.008333333333333333,
+      "longueur": 1147,
+      "tauxCopie": 0.0136986301369863,
       "relance": true,
       "topicsTropLongs": 0
     }
@@ -38502,7 +38515,7 @@
     "url": "https://link.springer.com/collections/igdgfheeeh",
     "title": "Data-Driven Reliability Modeling and Decision Support in Industrial Engineering Systems",
     "slug": "springer-data-driven-reliability-modeling-and-decision-support-in-industrial-engineering-systems",
-    "contentHash": "45976f51ea7664657215a01abd8d3fa09347e71adbfa3ac5e6b8386225064dce",
+    "contentHash": "a549b1072283cdd1d93a00ad4440bf5a9dac6782e31695ef9412d5d0a5cdd1ec",
     "topics": [
       "Data-driven reliability modeling and parameter estimation using operational data",
       "Reliability analysis using statistical learning and machine learning methods",
@@ -38521,8 +38534,8 @@
     ],
     "description": {
       "paragraphs": [
-        "This special issue seeks contributions on data-driven and intelligent approaches to reliability modeling for industrial engineering systems, including manufacturing, supply chains, logistics, energy, transportation, and service operations. The growing availability of operational and condition-monitoring data has created opportunities to complement traditional probabilistic and stochastic reliability methods with machine learning and statistical learning techniques.",
-        "The issue emphasizes the integration of reliability modeling with decision support frameworks, enabling practitioners to move beyond reliability assessment toward actionable, reliability-informed decisions under uncertainty. Both theoretical developments and practical applications are welcome, with particular interest in papers demonstrating methodological rigor and real-world industrial relevance."
+        "This special issue addresses the integration of data-driven methodologies with reliability modeling for industrial engineering systems such as manufacturing, supply chains, energy systems, and transportation networks. Industrial systems require reliable operation to maintain efficiency, safety, and robustness amid uncertainty and disruptions. While classical probabilistic and stochastic approaches remain important, advances in sensing technologies and industrial data collection have created opportunities to enhance reliability analysis through machine learning and statistical learning techniques.",
+        "The special issue invites research combining operations research, industrial engineering, and data-driven methods for both reliability assessment and decision support. Papers should demonstrate how data-driven reliability analysis can inform practical decisions about maintenance planning, resource allocation, system design, and operational optimization, with emphasis on methodological rigor and real-world applicability."
       ]
     },
     "tags": [
@@ -38550,8 +38563,8 @@
     "active": true,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
-      "longueur": 870,
-      "tauxCopie": 0.06315789473684211,
+      "longueur": 1026,
+      "tauxCopie": 0.017094017094017096,
       "relance": false,
       "topicsTropLongs": 0
     }
@@ -38564,36 +38577,27 @@
     "url": "https://link.springer.com/collections/egaahfecfe",
     "title": "Data Science",
     "slug": "springer-data-science",
-    "contentHash": "00a8e1f736048efe90ecb5b88b93cb1d2b6142062c5904b98a715799f0e59d25",
+    "contentHash": "7cb2eccc88772c26a1c191bf7e0b99f764827f167ced96a85059bf6bd01f01fa",
     "topics": [
       "Ethics and governance in analytics",
       "Big data and analytics",
-      "Optimization techniques for large datasets",
-      "Distributed systems and OR methods",
-      "Large-scale simulation models",
-      "Sentiment mining",
-      "Organizational analytics adoption",
-      "Real-time OR applications",
-      "Data quality and hypothesis testing",
-      "Unstructured data in OR models",
-      "Multi-methodology in business analytics",
-      "Open data",
-      "Data visualization in OR",
-      "Problem structuring techniques",
-      "Soft OR techniques in analytics"
+      "Organizational issues in analytics adoption",
+      "Data quality and analytics",
+      "Analytics and decision support",
+      "OR techniques and applications",
+      "Predictive analytics",
+      "Data visualization"
     ],
     "description": {
       "paragraphs": [
-        "This special section seeks papers that combine theory and practice in data science and predictive analytics, with emphasis on practical applications that generate organizational value. While data science techniques are published elsewhere, submissions should demonstrate how innovations can be implemented effectively in real-world settings, potentially requiring organizational change to realize their benefits.",
-        "The section bridges operations research and analytics as complementary disciplines. It invites scholars and practitioners to address critical areas including ethical data use and algorithmic transparency, the application of OR methods to large and distributed datasets, organizational barriers to analytics adoption, data quality assurance, and the integration of visualization and soft OR techniques with analytics projects."
+        "This special section seeks papers advancing both theoretical foundations and practical applications of data science and predictive analytics. The focus is on demonstrating how new analytical techniques create measurable organizational value and may necessitate organizational change to be effective. The section bridges operations research and analytics by exploring how OR methods and innovations from the analytics movement can be integrated together."
       ]
     },
     "tags": [
       "data science",
       "analytics",
       "operations research",
-      "predictive analytics",
-      "organizational change"
+      "predictive analytics"
     ],
     "editors": [
       {
@@ -38624,7 +38628,7 @@
     "active": true,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
-      "longueur": 837,
+      "longueur": 453,
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
@@ -38638,29 +38642,29 @@
     "url": "https://link.springer.com/collections/iaadcbigjb",
     "title": "Development of the LIMB-QOL measurement system",
     "slug": "springer-development-of-the-limb-qol-measurement-system",
-    "contentHash": "32f7021d4a32ca61f2ab892ae86291c7d054996778a8aea2dcf47d22e8f59b5d",
+    "contentHash": "f587f14ecfcc3d777ec0f9f8389978e97a33b33db5cdc2b271e003268d7095e6",
     "topics": [
-      "Limb loss",
-      "Extremity trauma",
+      "Limb loss and extremity trauma",
       "Patient-reported outcomes",
       "Quality of life measurement",
       "Physical functioning",
       "Emotional health",
       "Social health",
-      "LIMB-QOL system"
+      "Orthotic and prosthetic device satisfaction",
+      "Body image and weight satisfaction"
     ],
     "description": {
       "paragraphs": [
-        "This special collection introduces the Limb Injury Measurement Battery for Quality of Life (LIMB-QOL), a comprehensive patient-reported outcome system designed to assess multiple dimensions of health and functioning for individuals with limb loss and severe extremity injuries. The LIMB-QOL was developed through a large collaborative initiative funded by the U.S. Department of Defense and led by the University of Delaware.",
-        "The collection presents foundational manuscripts that describe the development, implementation, and validation of the LIMB-QOL measurement system, intended for researchers and clinicians working with patients who have sustained major extremity injuries."
+        "The LIMB-QOL is a comprehensive patient-reported outcome system designed to assess multiple dimensions of health and functioning for individuals with limb loss or major extremity injuries. Developed through a collaborative initiative funded by the U.S. Department of Defense and managed by the University of Delaware, this measurement system addresses physical, emotional, and social domains relevant to this population.",
+        "This special collection brings together foundational papers introducing the LIMB-QOL measurement system to researchers and clinicians. It features manuscripts on the system's development, psychometric validation, implementation approaches, and applications in measuring satisfaction with assistive devices and other quality of life outcomes for people with major extremity injuries."
       ]
     },
     "tags": [
       "patient-reported outcomes",
       "quality of life",
-      "extremity trauma",
       "limb loss",
-      "measurement system"
+      "extremity trauma",
+      "measurement development"
     ],
     "editors": [
       {
@@ -38677,14 +38681,14 @@
       {
         "date": null,
         "description": "Submission deadline",
-        "is_full_paper_submission_deadline": false
+        "is_full_paper_submission_deadline": true
       }
     ],
     "active": true,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
-      "longueur": 678,
-      "tauxCopie": 0.0449438202247191,
+      "longueur": 802,
+      "tauxCopie": 0.019417475728155338,
       "relance": false,
       "topicsTropLongs": 0
     }
@@ -38830,7 +38834,7 @@
     "url": "https://link.springer.com/collections/bhhfgeaggi",
     "title": "Enhancing Population Health Assessment: Key Papers from the EQ-DAPHNIE Project",
     "slug": "springer-enhancing-population-health-assessment-key-papers-from-the-eq-daphnie-project",
-    "contentHash": "5b343b1060d9c5a15c8d5471384540c7d9c2d4ba9999fe8beaf9137e72d45e19",
+    "contentHash": "15c599c7aa708516612de06343ce8a3bf9875465500b39f2df33a7b5515fcf95",
     "topics": [
       "Population health assessment",
       "Patient-reported outcome measures (PROMs)",
@@ -38843,24 +38847,25 @@
     ],
     "description": {
       "paragraphs": [
-        "The EQ-DAPHNIE project, funded by the EuroQol Research Foundation, conducted a comprehensive population health assessment across 15 countries, collecting demographic data, social determinants of health, and multiple generic and symptom-specific patient-reported outcome measures. This special collection brings together research arising from this landmark initiative to address various aspects of health measurement and population comparison."
+        "The EQ-DAPHNIE project is a comprehensive population health assessment initiative funded by the EuroQol Research Foundation that gathered health data and various patient-reported outcome measures from 15 countries. This special collection invites papers examining the data collected across the project's scope.",
+        "The collection welcomes research addressing multiple aspects of population health measurement, including establishing normative values for different health outcome instruments, analyzing differences in health outcomes between countries, investigating disparities in health across populations, evaluating how well different instruments perform within individual countries and across multiple countries, and conducting focused investigations on health self-assessment and instrument effectiveness specifically among older adults."
       ]
     },
     "tags": [
       "health assessment",
       "patient-reported outcomes",
+      "quality of life",
       "population health",
-      "instrument evaluation",
-      "cross-country research"
+      "instrument validation"
     ],
     "editors": [
       {
         "name": "Brittany Lapin",
-        "affiliation": "Cleveland Clinic"
+        "affiliation": "Cleveland Clinic Lerner College of Medicine"
       },
       {
         "name": "Jessica Roydhouse",
-        "affiliation": "University of Tasmania"
+        "affiliation": "Menzies Institute for Medical Research, University of Tasmania"
       }
     ],
     "associate_editors": [],
@@ -38868,14 +38873,14 @@
       {
         "date": null,
         "description": "Submission deadline",
-        "is_full_paper_submission_deadline": false
+        "is_full_paper_submission_deadline": true
       }
     ],
     "active": true,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
-      "longueur": 442,
-      "tauxCopie": 0.02,
+      "longueur": 837,
+      "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
     }
@@ -39597,14 +39602,15 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
       "longueur": 1064,
       "tauxCopie": 0,
       "relance": true,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2026-12-30T11:36:10.808Z"
   },
   {
     "journal": "Annals of Operations Research",
@@ -40011,25 +40017,24 @@
     "url": "https://link.springer.com/collections/jegcacjfea",
     "title": "Technology Transfer through Collaboration: Bridging Academia, Policy, and Practice",
     "slug": "springer-technology-transfer-through-collaboration-bridging-academia-policy-and-practice",
-    "contentHash": "caaf4fda80968489e4073a96cf1a045ef16ed3ed56f2c4cc0ebde26eb6610263",
+    "contentHash": "5c9cf36aca041b8e3e7d0e40deacecfde78814e65458bc9084e9bc9b3cdc2a30",
     "topics": [
       "Technology transfer",
       "Entrepreneurship",
       "Innovation",
       "Academic-non-academic collaboration",
-      "Policy and practice implications",
-      "Technology transfer professionals",
-      "Policymakers",
-      "Entrepreneurs",
-      "Innovators",
-      "Industry experts",
-      "R&D managers",
-      "Innovation intermediaries"
+      "Boundary-spanning collaboration",
+      "Academic spin-offs",
+      "Technology transfer mechanisms",
+      "Policy implications",
+      "Practice-relevant research",
+      "Collaborative data access"
     ],
     "description": {
       "paragraphs": [
-        "This special collection seeks research on technology transfer that emerges from collaborative partnerships between academic researchers and non-academic stakeholders such as practitioners, policymakers, and industry professionals. The collection recognizes that such boundary-spanning collaborations provide unique access to emerging phenomena and data that can advance scholarship in the field.",
-        "The editors particularly welcome papers co-authored by academics and non-academic actors, including technology transfer professionals, entrepreneurs, investors, and innovation intermediaries. Submissions should demonstrate rigorous methodology while offering meaningful implications for policy and practice, combining novel theoretical contributions with empirical credibility and practical relevance."
+        "This special collection seeks research examining technology transfer, entrepreneurship, and innovation emerging from collaborations between academic researchers and non-academic stakeholders such as policymakers, practitioners, and industry professionals. The collection recognizes that rigorous scholarship benefits from close interaction across academic and professional boundaries, enabling access to emerging phenomena and generating insights unavailable through conventional methods alone.",
+        "The collection particularly welcomes papers co-authored by academics and non-academic actors including technology transfer professionals, policymakers, entrepreneurs, investors, and innovation intermediaries. Such collaborative work provides unique insights into policy and practice environments, improves empirical data access, and addresses fundamental questions through diverse perspectives. Submissions should demonstrate methodological rigor combined with practical relevance and novel contributions to technology transfer scholarship.",
+        "Papers will be reviewed and published on an ongoing basis without a fixed deadline. The journal maintains rigorous peer review standards while broadening the range of relevant questions, data sources, contexts, and perspectives informing technology transfer research."
       ]
     },
     "tags": [
@@ -40065,15 +40070,15 @@
       {
         "date": null,
         "description": "Submission deadline",
-        "is_full_paper_submission_deadline": true
+        "is_full_paper_submission_deadline": false
       }
     ],
     "active": true,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
-      "longueur": 796,
-      "tauxCopie": 0.03409090909090909,
-      "relance": false,
+      "longueur": 1301,
+      "tauxCopie": 0.04081632653061224,
+      "relance": true,
       "topicsTropLongs": 0
     }
   },
@@ -40942,7 +40947,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T10:27:21.121Z"
   },
   {
@@ -42090,7 +42095,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T10:27:21.121Z"
   },
   {
@@ -42150,7 +42155,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T10:27:21.121Z"
   },
   {
@@ -43144,7 +43149,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T10:27:21.121Z"
   },
   {
@@ -44503,7 +44508,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T10:27:21.121Z"
   },
   {
@@ -45426,7 +45431,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T10:27:21.121Z"
   },
   {
@@ -45643,7 +45648,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T10:27:21.121Z",
     "controle": {
       "longueur": 466,
@@ -54001,7 +54006,7 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T00:55:16.972Z"
   },
   {

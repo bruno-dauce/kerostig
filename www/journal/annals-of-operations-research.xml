@@ -4,7 +4,7 @@
         <title>kerostig | Annals of Operations Research</title>
         <link>https://kerostig.org/journal/annals-of-operations-research/</link>
         <description>Derniers appels à publications pour Annals of Operations Research.</description>
-        <lastBuildDate>Mon, 23 Nov 2026 10:46:07 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 11:37:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -476,9 +476,9 @@
     
     
     
-    <p>This special issue seeks contributions on data-driven and intelligent approaches to reliability modeling for industrial engineering systems, including manufacturing, supply chains, logistics, energy, transportation, and service operations. The growing availability of operational and condition-monitoring data has created opportunities to complement traditional probabilistic and stochastic reliability methods with machine learning and statistical learning techniques.</p>
+    <p>This special issue addresses the integration of data-driven methodologies with reliability modeling for industrial engineering systems such as manufacturing, supply chains, energy systems, and transportation networks. Industrial systems require reliable operation to maintain efficiency, safety, and robustness amid uncertainty and disruptions. While classical probabilistic and stochastic approaches remain important, advances in sensing technologies and industrial data collection have created opportunities to enhance reliability analysis through machine learning and statistical learning techniques.</p>
     
-    <p>The issue emphasizes the integration of reliability modeling with decision support frameworks, enabling practitioners to move beyond reliability assessment toward actionable, reliability-informed decisions under uncertainty. Both theoretical developments and practical applications are welcome, with particular interest in papers demonstrating methodological rigor and real-world industrial relevance.</p>
+    <p>The special issue invites research combining operations research, industrial engineering, and data-driven methods for both reliability assessment and decision support. Papers should demonstrate how data-driven reliability analysis can inform practical decisions about maintenance planning, resource allocation, system design, and operational optimization, with emphasis on methodological rigor and real-world applicability.</p>
     
     <p>
         Appel publié par Annals of Operations Research.
@@ -553,9 +553,7 @@
     
     
     
-    <p>This special section seeks papers that combine theory and practice in data science and predictive analytics, with emphasis on practical applications that generate organizational value. While data science techniques are published elsewhere, submissions should demonstrate how innovations can be implemented effectively in real-world settings, potentially requiring organizational change to realize their benefits.</p>
-    
-    <p>The section bridges operations research and analytics as complementary disciplines. It invites scholars and practitioners to address critical areas including ethical data use and algorithmic transparency, the application of OR methods to large and distributed datasets, organizational barriers to analytics adoption, data quality assurance, and the integration of visualization and soft OR techniques with analytics projects.</p>
+    <p>This special section seeks papers advancing both theoretical foundations and practical applications of data science and predictive analytics. The focus is on demonstrating how new analytical techniques create measurable organizational value and may necessitate organizational change to be effective. The section bridges operations research and analytics by exploring how OR methods and innovations from the analytics movement can be integrated together.</p>
     
     <p>
         Appel publié par Annals of Operations Research.
@@ -572,31 +570,17 @@
         
         <li>Big data and analytics</li>
         
-        <li>Optimization techniques for large datasets</li>
+        <li>Organizational issues in analytics adoption</li>
         
-        <li>Distributed systems and OR methods</li>
+        <li>Data quality and analytics</li>
         
-        <li>Large-scale simulation models</li>
+        <li>Analytics and decision support</li>
         
-        <li>Sentiment mining</li>
+        <li>OR techniques and applications</li>
         
-        <li>Organizational analytics adoption</li>
+        <li>Predictive analytics</li>
         
-        <li>Real-time OR applications</li>
-        
-        <li>Data quality and hypothesis testing</li>
-        
-        <li>Unstructured data in OR models</li>
-        
-        <li>Multi-methodology in business analytics</li>
-        
-        <li>Open data</li>
-        
-        <li>Data visualization in OR</li>
-        
-        <li>Problem structuring techniques</li>
-        
-        <li>Soft OR techniques in analytics</li>
+        <li>Data visualization</li>
         
     </ul>
     
