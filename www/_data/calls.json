@@ -1,5 +1,266 @@
 [
   {
+    "journal": "Journal of Business Ethics",
+    "abbreviation": "springer",
+    "issn": "1573-0697",
+    "metaTitle": "Call for Papers - Business, Human Rights Abuses, and the Climate Crisis: Towards Integrated Responses",
+    "url": "https://link.springer.com/collections/beigcgbiga",
+    "title": "Business, Human Rights Abuses, and the Climate Crisis: Towards Integrated Responses",
+    "slug": "springer-call-for-papers-business-human-rights-abuses-and-the-climate-crisis-towards-integrated-responses",
+    "contentHash": "658db71e12be638fbf2fb3aeaa4b1012ea55b47d232b89e9dfbb7ed4f4a6a828",
+    "topics": [
+      "Human rights abuses and climate change nexus",
+      "Modern slavery and labour exploitation",
+      "Environmental destruction and greenhouse gas emissions",
+      "Climate-induced displacement and human trafficking",
+      "Vicious cycles between climate change and human rights abuses",
+      "Multi-directional complex feedback loops in value chains",
+      "Compounding injustices and social-ecological harms",
+      "Corporate responsibility and human rights frameworks",
+      "Respect, Protect, Remedy framework limitations",
+      "Diffused and temporally extended corporate responsibility",
+      "Just Transition pathways and labour rights",
+      "Due diligence and disclosure frameworks",
+      "Collective action and intergenerational duties",
+      "Rights-based approaches to nature",
+      "Trade-offs in mitigation and adaptation pathways",
+      "Renewable energy and critical mineral extraction harms",
+      "Worker and community voices in transition planning",
+      "Business ethics at human rights-climate nexus",
+      "Concepts of complicity and culpable ignorance",
+      "Shared but differentiated responsibilities",
+      "Prevention, mitigation and remedy allocation",
+      "Multi-stakeholder governance and fragmentation"
+    ],
+    "description": {
+      "paragraphs": [
+        "This special issue addresses the interconnected crises of human rights abuses and climate change, recognizing that environmental destruction and labour exploitation form mutually reinforcing cycles through global value chains. Existing normative frameworks—whether rooted in human rights theory or climate ethics—inadequately capture the complexity of these entangled harms and their implications for business responsibility.",
+        "The special issue invites scholars from diverse disciplines to develop conceptual insights and practical guidance at this nexus. It welcomes papers that challenge existing frameworks, develop new ethical concepts tailored to these crises, and centre affected communities' experiences. Submissions may examine how corporations should respect human rights when harms emerge cumulatively, how responsibility should be allocated across actors, and what trade-offs in transition pathways are ethically permissible.",
+        "The issue particularly encourages work explaining why current frameworks are insufficient and demonstrating how theoretical advances can inform context-sensitive solutions. Submissions may also critically examine emerging regulatory approaches and integrate insights from strategic litigation, civil society campaigns, and multi-stakeholder initiatives."
+      ]
+    },
+    "tags": [
+      "business ethics",
+      "human rights",
+      "climate change",
+      "labour rights",
+      "corporate responsibility",
+      "supply chain governance",
+      "just transition",
+      "environmental justice"
+    ],
+    "editors": [
+      {
+        "name": "Martijn Boersma",
+        "affiliation": "University of Sydney"
+      },
+      {
+        "name": "Andrew Crane",
+        "affiliation": "University of Bath"
+      },
+      {
+        "name": "Surya Deva",
+        "affiliation": "Macquarie University"
+      },
+      {
+        "name": "Bethany Jackson",
+        "affiliation": "University of Nottingham"
+      }
+    ],
+    "associate_editors": [],
+    "dates": [
+      {
+        "date": "2026-05-20T12:00:00.000Z",
+        "description": "Special Issue Information Session",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2026-08-01T12:00:00.000Z",
+        "description": "Short paper submission deadline for development workshops",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2026-09-22T12:00:00.000Z",
+        "description": "Paper development workshop for Europe, Africa, and Americas time zones",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2026-09-25T12:00:00.000Z",
+        "description": "Paper development workshop for Asia-Pacific time zones",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2027-02-01T12:00:00.000Z",
+        "description": "Full paper submission deadline",
+        "is_full_paper_submission_deadline": true
+      }
+    ],
+    "controle": {
+      "longueur": 1287,
+      "tauxCopie": 0.0189873417721519,
+      "relance": true,
+      "topicsTropLongs": 0
+    },
+    "active": true,
+    "pubDate": "2026-12-07T11:30:40.131Z"
+  },
+  {
+    "journal": "Journal of Business Ethics",
+    "abbreviation": "springer",
+    "issn": "1573-0697",
+    "metaTitle": "Call for Papers - To Right a Wrong: Theorizing and Guiding the Practice of Moral Repair",
+    "url": "https://link.springer.com/collections/diafadeeeg",
+    "title": "To Right a Wrong: Theorizing and Guiding the Practice of Moral Repair",
+    "slug": "springer-call-for-papers-to-right-a-wrong-theorizing-and-guiding-the-practice-of-moral-repair",
+    "contentHash": "d9962b6b924eac64bad549bca1cc319f722e80834bc314dcf7fec7508c332072",
+    "topics": [
+      "Scope and limits of corporate moral repair",
+      "Moral repair procedures and approaches",
+      "Conceptualization of wrongdoing, responsibility, and victimhood",
+      "Relationship between moral repair and legal reparations",
+      "Corporate acknowledgment of responsibility and legal risks",
+      "Selection and sequencing of amends",
+      "Contextual factors in moral repair evaluation",
+      "Symbolic forms of moral repair",
+      "Spiritual and religious traditions in moral repair",
+      "Third-party mediation in moral repair",
+      "Moral repair and existing business responsibility frameworks",
+      "Moral repair and systemic capitalist harm"
+    ],
+    "description": {
+      "paragraphs": [
+        "Firms increasingly acknowledge past wrongdoings and attempt to repair damaged relationships with affected stakeholders through various remedial efforts. Despite growing practical initiatives by companies like Boeing and mining corporations addressing the consequences of their actions, moral repair remains theoretically fragmented and empirically understudied. The concept is often discussed under different labels, and guidance for practice remains uncertain and context-dependent.",
+        "This special issue aims to consolidate disparate scholarly conversations about moral repair by advancing theoretical understanding, strengthening empirical analysis, and providing practical guidance. The issue seeks contributions examining the nature of corporate moral repair, its ethical foundations, the dilemmas arising in practice, and how firms can navigate the complex task of satisfying victims' needs while maintaining equity across different stakeholders. The collection welcomes multidisciplinary and methodologically diverse submissions addressing the concept's boundaries, philosophical underpinnings, relationships to legal compliance, and contextual influences."
+      ]
+    },
+    "tags": [
+      "moral repair",
+      "business ethics",
+      "corporate responsibility",
+      "stakeholder relations",
+      "restorative justice"
+    ],
+    "editors": [
+      {
+        "name": "Jordi Vives-Gabriel",
+        "affiliation": "Universitat Autònoma de Barcelona"
+      },
+      {
+        "name": "Wim Van Lent",
+        "affiliation": "IESEG School of Management"
+      },
+      {
+        "name": "Tricia Olsen",
+        "affiliation": "University of Minnesota"
+      },
+      {
+        "name": "Laura Bernal",
+        "affiliation": "Pontificia Universidad Javeriana"
+      },
+      {
+        "name": "Harry Van Buren III",
+        "affiliation": "University of Tennessee at Chattanooga"
+      }
+    ],
+    "associate_editors": [],
+    "dates": [
+      {
+        "date": "2026-06-11T12:00:00.000Z",
+        "description": "Virtual workshop for paper development",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2027-01-31T12:00:00.000Z",
+        "description": "Submission deadline",
+        "is_full_paper_submission_deadline": true
+      }
+    ],
+    "controle": {
+      "longueur": 1159,
+      "tauxCopie": 0,
+      "relance": false,
+      "topicsTropLongs": 0
+    },
+    "active": true,
+    "pubDate": "2026-12-07T11:30:40.131Z"
+  },
+  {
+    "journal": "Small Business Economics",
+    "abbreviation": "springer",
+    "issn": "1573-0913",
+    "metaTitle": "Entrepreneurship in the MENA Region",
+    "url": "https://link.springer.com/collections/agfgediacj",
+    "title": "Entrepreneurship in the MENA Region",
+    "slug": "springer-entrepreneurship-in-the-mena-region",
+    "contentHash": "9b41a857cc654e9db6a0f1db844c87f757228a918a2dd3f6a122d0b06025be6d",
+    "topics": [
+      "Role of government in entrepreneurship",
+      "Informal networks",
+      "Religious and cultural norms",
+      "Hybrid governance",
+      "Gender dynamics in entrepreneurship",
+      "Refugees and entrepreneurship",
+      "Military and political conflict",
+      "Micro-level entrepreneurial behaviors",
+      "Meso-level ecosystem dynamics",
+      "Macro-institutional influences"
+    ],
+    "description": {
+      "paragraphs": [
+        "This special issue examines entrepreneurship within the distinct institutional, cultural, and economic contexts of the Middle East and North Africa region. Rather than applying universal models, the collection seeks research that explores how MENA-specific factors shape entrepreneurial processes and outcomes, including government policies, informal networks, cultural and religious influences, gender roles, displacement, and geopolitical instability.",
+        "The issue welcomes contributions across different analytical levels and methodological approaches, from individual-level studies to ecosystem analysis and institutional investigations. The goal is to develop theories grounded in the region's complexity that advance global entrepreneurship scholarship while providing insights relevant to regional practice and policymaking."
+      ]
+    },
+    "tags": [
+      "entrepreneurship",
+      "mena",
+      "institutional context",
+      "business ecosystems"
+    ],
+    "editors": [
+      {
+        "name": "David Audretsch",
+        "affiliation": "Indiana University"
+      },
+      {
+        "name": "Garry Bruton",
+        "affiliation": "Texas Christian University"
+      },
+      {
+        "name": "Adnan Maalaoui",
+        "affiliation": "Prince Mohammed Bin Salman College for Business and Entrepreneurship"
+      },
+      {
+        "name": "Ahmed Sewaid",
+        "affiliation": "Prince Mohammed Bin Salman College for Business and Entrepreneurship"
+      },
+      {
+        "name": "Christina Theodoraki",
+        "affiliation": "IAE Aix-Marseille Graduate School of Management"
+      },
+      {
+        "name": "Shaker Zahra",
+        "affiliation": "University of Minnesota"
+      }
+    ],
+    "associate_editors": [],
+    "dates": [
+      {
+        "date": "2026-12-31T12:00:00.000Z",
+        "description": "Submission deadline",
+        "is_full_paper_submission_deadline": true
+      }
+    ],
+    "controle": {
+      "longueur": 827,
+      "tauxCopie": 0,
+      "relance": false,
+      "topicsTropLongs": 0
+    },
+    "active": true,
+    "pubDate": "2026-12-07T11:30:40.131Z"
+  },
+  {
     "journal": "Finance Contrôle Stratégie",
     "abbreviation": "ojsfr",
     "issn": "2261-5512",
@@ -2917,24 +3178,24 @@
     "url": "https://link.springer.com/collections/cadfcdhfff",
     "title": "13th Triennial Invitational Choice Symposium",
     "slug": "springer-13th-triennial-invitational-choice-symposium",
-    "contentHash": "779bf6a21a8deb0bdfc4d51080395800fe0fe6d39d405f0d0d10b0a6e044109d",
+    "contentHash": "a20272b76b67020164ec3e8900c502fa8077eefa26bc73d462721248de574d33",
     "topics": [
       "Individual choice behavior",
       "Decision making",
-      "Interdisciplinary perspectives on choice",
+      "Interdisciplinary research on choice",
       "Marketing theory and practice"
     ],
     "description": {
       "paragraphs": [
-        "This special collection invites submissions from the 13th Triennial Invitational Choice Symposium to be published in Marketing Letters. The collection seeks high-quality research that synthesizes workshop discussions and insights on choice behavior and decision making, drawing from multiple academic disciplines.",
-        "Submissions should advance understanding of how individuals make choices and decisions, with potential to stimulate disruptive future research. Papers will be evaluated on their quality, originality, and relevance to both marketing scholarship and practice."
+        "Marketing Letters will publish a special collection of papers from the 13th Triennial Invitational Choice Symposium, continuing the journal's traditional role in disseminating symposium proceedings. The collection welcomes manuscripts that synthesize workshop discussions and insights to reach a broader research audience and influence future research directions.",
+        "The special collection seeks high-quality research that advances understanding of individual choice behavior and decision-making through interdisciplinary perspectives. Papers will be evaluated on their capacity to generate important and potentially transformative future research, as well as their relevance to both marketing theory and practice."
       ]
     },
     "tags": [
-      "choice behavior",
+      "choice",
       "decision making",
       "marketing",
-      "special collection"
+      "interdisciplinary research"
     ],
     "editors": [
       {
@@ -2963,14 +3224,13 @@
       }
     ],
     "controle": {
-      "longueur": 570,
-      "tauxCopie": 0,
+      "longueur": 710,
+      "tauxCopie": 0.03488372093023256,
       "relance": false,
       "topicsTropLongs": 0
     },
-    "active": false,
-    "pubDate": "2026-11-02T09:26:51.424Z",
-    "gracePeriod": "2026-12-30T11:36:10.808Z"
+    "active": true,
+    "pubDate": "2026-11-02T09:26:51.424Z"
   },
   {
     "journal": "International Journal of Tourism Cities",
@@ -13502,8 +13762,9 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
-    "pubDate": "2026-09-06T09:51:06.483Z"
+    "active": false,
+    "pubDate": "2026-09-06T09:51:06.483Z",
+    "gracePeriod": "2027-01-06T11:30:40.131Z"
   },
   {
     "journal": "Cities",
@@ -14373,7 +14634,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-09-06T09:51:06.483Z"
   },
   {
@@ -31659,7 +31920,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-18T17:57:56.114Z"
   },
   {
@@ -33544,7 +33805,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-18T07:45:36.781Z"
   },
   {
@@ -36027,8 +36288,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-16T21:44:37.523Z"
+    "active": false,
+    "pubDate": "2026-08-16T21:44:37.523Z",
+    "gracePeriod": "2027-01-06T11:30:40.131Z"
   },
   {
     "journal": "The Geneva Risk and Insurance Review",
@@ -36614,7 +36876,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-12T16:46:36.302Z",
     "controle": {
       "longueur": 366,
@@ -36938,7 +37200,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-12T16:45:57.264Z"
   },
   {
@@ -37604,15 +37866,14 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": false,
+    "active": true,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
       "longueur": 565,
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
-    },
-    "gracePeriod": "2026-12-30T11:36:10.808Z"
+    }
   },
   {
     "journal": "Annals of Operations Research",
@@ -37728,15 +37989,14 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": false,
+    "active": true,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
       "longueur": 1197,
       "tauxCopie": 0.007142857142857143,
       "relance": false,
       "topicsTropLongs": 0
-    },
-    "gracePeriod": "2026-12-30T11:36:10.808Z"
+    }
   },
   {
     "journal": "Information Systems Frontiers",
@@ -38047,14 +38307,15 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
       "longueur": 1030,
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2027-01-06T11:30:40.131Z"
   },
   {
     "journal": "Journal of Business Ethics",
@@ -39602,15 +39863,14 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": false,
+    "active": true,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
       "longueur": 1064,
       "tauxCopie": 0,
       "relance": true,
       "topicsTropLongs": 0
-    },
-    "gracePeriod": "2026-12-30T11:36:10.808Z"
+    }
   },
   {
     "journal": "Annals of Operations Research",
@@ -40145,14 +40405,15 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
       "longueur": 840,
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2027-01-06T11:30:40.131Z"
   },
   {
     "journal": "Electronic Markets",
@@ -43479,7 +43740,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T10:27:21.121Z",
     "controle": {
       "longueur": 301,
@@ -43691,7 +43952,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T10:27:21.121Z"
   },
   {
@@ -46924,7 +47185,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T10:27:21.121Z"
   },
   {
@@ -47867,7 +48128,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T01:40:43.907Z"
   },
   {
