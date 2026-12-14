@@ -4,7 +4,7 @@
         <title>kerostig</title>
         <link>https://kerostig.org/</link>
         <description>le hub des appels à publications en sciences de gestion et management</description>
-        <lastBuildDate>Mon, 07 Dec 2026 11:31:24 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 17:19:47 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -14,6 +14,146 @@
             <link>https://kerostig.org/</link>
         </image>
         <copyright>Notices : kerostig © 2026. Le texte des appels appartient à leurs éditeurs.</copyright>
+        <item>
+            <title><![CDATA[Artificial Intelligence Adoption, Governance and Innovation for Responsible Futures]]></title>
+            <link>https://kerostig.org/call/springer-artificial-intelligence-adoption-governance-and-innovation-for-responsible-futures/</link>
+            <guid>springer-artificial-intelligence-adoption-governance-and-innovation-for-responsible-futures</guid>
+            <pubDate>Mon, 14 Dec 2026 17:19:10 GMT</pubDate>
+            <content:encoded><![CDATA[
+<div>
+    
+        
+        <p><strong>Bishal Dey Sarkar</strong>, Indian Institute of Management Bodh Gaya</p>
+        
+        <p><strong>Arpan Kumar Kar</strong>, Indian Institute of Technology Delhi</p>
+        
+        <p><strong>Vinita S. Sahay</strong>, Indian Institute of Management Bodh Gaya</p>
+        
+        <p><strong>Amit Deokar</strong>, University of Massachusetts Lowell</p>
+        
+    
+    
+    
+    <p>Artificial Intelligence is transforming organizations and societies, but implementation faces challenges including algorithmic bias, transparency, privacy, security, and accountability issues. These challenges are particularly acute in emerging economies with limited digital infrastructure and institutional capacity. The special issue seeks Information Systems research examining AI as a socio-technical phenomenon within specific organizational and institutional contexts.</p>
+    
+    <p>The issue focuses on understanding how AI governance influences adoption, how adoption translates into innovation and value, and how these outcomes differ across contexts. It welcomes theoretically grounded and empirically rigorous research using diverse methodologies. The issue particularly emphasizes emerging economies and encourages papers that challenge existing assumptions, explore underexamined areas, and avoid purely technical contributions without organizational or societal relevance.</p>
+    
+    <p>
+        Appel publié par Information Systems Frontiers.
+        
+        <a href="https://link.springer.com/collections/hjgffajabd">Voir l'appel sur le site de l'éditeur</a>.
+        
+        <a href="https://kerostig.org/call/springer-artificial-intelligence-adoption-governance-and-innovation-for-responsible-futures/">Fiche de l'appel sur kerostig</a>.
+    </p>
+    
+    <h2>Potential topics</h2>
+    <ul>
+        
+        <li>AI Governance and Responsible AI</li>
+        
+        <li>Governance frameworks and regulatory policies</li>
+        
+        <li>Transparency, fairness, and explainability</li>
+        
+        <li>Privacy and data diplomacy</li>
+        
+        <li>Accountability and ethical principles</li>
+        
+        <li>AI Adoption and Organizational Transformation</li>
+        
+        <li>Organizational readiness and technology assimilation</li>
+        
+        <li>Implementation strategies and cultural change</li>
+        
+        <li>Workforce adaptation and upskilling</li>
+        
+        <li>AI impacts on Business Operations</li>
+        
+        <li>Network effects and team interactions</li>
+        
+        <li>Efficiency and effectiveness in operations</li>
+        
+        <li>Generative and Agentic AI in Organizations</li>
+        
+        <li>GenAI adoption and appropriation</li>
+        
+        <li>Autonomous intelligent systems</li>
+        
+        <li>Augmentation and substitution in decision-making</li>
+        
+        <li>AI-Driven Innovation for Business Transformation</li>
+        
+        <li>Business model innovation and entrepreneurship</li>
+        
+        <li>Strategic decision-making and competitive advantage</li>
+        
+        <li>Value creation and network effects</li>
+        
+        <li>Human-AI Interaction and Future of Work</li>
+        
+        <li>Human-AI collaboration and trust</li>
+        
+        <li>Augmented decision-making and employee behavior</li>
+        
+        <li>Evolving work practices</li>
+        
+        <li>AI Appropriation across Industries</li>
+        
+        <li>AI in healthcare, education, and agriculture</li>
+        
+        <li>AI in finance, manufacturing, and logistics</li>
+        
+        <li>AI in public services</li>
+        
+        <li>AI for Sustainability and Inclusive Development</li>
+        
+        <li>AI for environmental management and climate resilience</li>
+        
+        <li>Digital inclusion and sustainable development</li>
+        
+        <li>Resource efficiency</li>
+        
+        <li>AI in Emerging Economies</li>
+        
+        <li>Adoption challenges and institutional capabilities</li>
+        
+        <li>Digital infrastructure constraints</li>
+        
+        <li>Public value creation</li>
+        
+        <li>Context-specific innovation opportunities</li>
+        
+    </ul>
+    
+    
+    <h2>Timeline</h2>
+    <ul>
+        
+        <li>August 15, 2027: Full paper submission deadline</li>
+        
+        <li>December 15, 2027: Notification of first-round reviews</li>
+        
+        <li>April 15, 2028: Revised manuscripts due</li>
+        
+        <li>July 15, 2028: Notification of second-round reviews</li>
+        
+        <li>September 15, 2028: Final versions due</li>
+        
+        <li>December 15, 2028: Expected publication</li>
+        
+    </ul>
+    
+    
+    <h2>Associate editors</h2>
+    <ul>
+        
+        <li><strong>Rajiv Sabherwal</strong>, University of Arkansas</li>
+        
+    </ul>
+    
+</div>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Business, Human Rights Abuses, and the Climate Crisis: Towards Integrated Responses]]></title>
             <link>https://kerostig.org/call/springer-call-for-papers-business-human-rights-abuses-and-the-climate-crisis-towards-integrated-responses/</link>
@@ -3133,81 +3273,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Organizational Outcomes Through Event Leverage: A New Research Agenda for Sport Organizations]]></title>
-            <link>https://kerostig.org/call/tandf-organizational-outcomes-through-event-leverage-a-new-research-agenda-for-sport-organizations/</link>
-            <guid>tandf-organizational-outcomes-through-event-leverage-a-new-research-agenda-for-sport-organizations</guid>
-            <pubDate>Mon, 02 Nov 2026 09:26:51 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Marijke Taks</strong>, University of Ottawa</p>
-        
-        <p><strong>Paul Hover</strong>, Mulier Institute</p>
-        
-        <p><strong>Koen Breedveld</strong>, The Hague University of Applied Sciences</p>
-        
-    
-    
-    
-    <p>Event leverage research has traditionally focused on economic and social impacts, but organizational outcomes within sport organizations remain understudied. This special issue establishes organizational outcomes—sustainable changes resulting from strategic event leveraging—as a distinct research domain, encompassing effectiveness, governance, partnerships, volunteer systems, learning, innovation, and financial sustainability.</p>
-    
-    <p>The special issue shifts focus to sport organizations as primary units of analysis within the sport ecosystem. Rather than treating organizational benefits as incidental byproducts, the call positions them as explicit strategic objectives. This responds to demands from governments and funding agencies for evidence that publicly funded events generate meaningful, sustained public value.</p>
-    
-    <p>Contributions should advance conceptual and methodological foundations by integrating organizational capacity and institutional theory frameworks. The special issue seeks empirical, theoretical, and conceptual papers using innovative methods such as longitudinal designs and mixed methods to improve measurement of organizational outcomes across different contexts.</p>
-    
-    <p>
-        Appel publié par European Sport Management Quarterly.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/organizational-outcomes-through-event-leverage-a-new-research-agenda-for-sport-organizations/">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-organizational-outcomes-through-event-leverage-a-new-research-agenda-for-sport-organizations/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Organizational outcomes in sport events</li>
-        
-        <li>Event leverage theory</li>
-        
-        <li>Organizational effectiveness and efficiency</li>
-        
-        <li>Strategic partnerships in sport</li>
-        
-        <li>Volunteer recruitment and retention</li>
-        
-        <li>Organizational learning and innovation</li>
-        
-        <li>Organizational capacity development</li>
-        
-        <li>Financial sustainability of sport organizations</li>
-        
-        <li>Governance in sport organizations</li>
-        
-        <li>Sport ecosystem and stakeholder networks</li>
-        
-        <li>Methodological approaches to measuring organizational change</li>
-        
-        <li>Sport event legacy and impact evaluation</li>
-        
-        <li>Policy implications of organizational outcomes</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>March 15, 2027: Full manuscript submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Academic Search and Learning with GenAI: New Agency, New Behavior, and New Ecology]]></title>
             <link>https://kerostig.org/call/elsevier-academic-search-and-learning-with-genai-new-agency-new-behavior-and-new-ecology/</link>
             <guid>elsevier-academic-search-and-learning-with-genai-new-agency-new-behavior-and-new-ecology</guid>
@@ -3908,97 +3973,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Beyond What Meets the Eyes: The Power of Visuals in Advertising Research]]></title>
-            <link>https://kerostig.org/call/tandf-beyond-what-meets-the-eyes-the-power-of-visuals-in-advertising-research/</link>
-            <guid>tandf-beyond-what-meets-the-eyes-the-power-of-visuals-in-advertising-research</guid>
-            <pubDate>Mon, 26 Oct 2026 07:51:06 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Cristel Antonia Russell</strong>, Pepperdine University</p>
-        
-        <p><strong>Dina Rasolofoarison</strong>, Université Paris-Dauphine</p>
-        
-    
-    
-    
-    <p>This special issue examines how visual materials, technologies, and representations shape advertising research. Visual media now pervade communication, and scholars must engage with visuals as research subjects, analytical instruments, and knowledge outputs. The issue seeks systematic examination of how advertising researchers can more rigorously apply visual approaches to their work.</p>
-    
-    <p>Submissions are welcomed across three dimensions: visuals as data sources (advertising imagery, social media content, visual forms); visuals as analytical tools (eye-tracking, data visualization, computational methods); and visuals as research communication (conceptual diagrams, visual arguments). Contributions should demonstrate how visual methods provide unique insights, draw on methodologies from visual sociology, art history, and related disciplines, or provide practical guidance for researchers new to visual approaches.</p>
-    
-    <p>
-        Appel publié par Journal of Advertising.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/the-power-of-visuals-in-advertising-research/">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-beyond-what-meets-the-eyes-the-power-of-visuals-in-advertising-research/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Visual theory</li>
-        
-        <li>Graphic design principles</li>
-        
-        <li>Semiotics</li>
-        
-        <li>Eye movement research</li>
-        
-        <li>Vision and perception</li>
-        
-        <li>Visual attention</li>
-        
-        <li>Visual narrativity</li>
-        
-        <li>Classic advertising stimuli</li>
-        
-        <li>Social media stimuli</li>
-        
-        <li>Photographs, videos, films</li>
-        
-        <li>Warning labels and logos</li>
-        
-        <li>Creating visual stimuli for experimental designs</li>
-        
-        <li>Visual content analysis</li>
-        
-        <li>Network analysis</li>
-        
-        <li>Visualizing psychophysiology</li>
-        
-        <li>Data visualization</li>
-        
-        <li>Computational advertising research</li>
-        
-        <li>Visual representations and gender</li>
-        
-        <li>Visual metaphors</li>
-        
-        <li>Societal consequences of visual messages</li>
-        
-        <li>Transformative Advertising Research framework</li>
-        
-        <li>Reproduction of beauty norms</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>April 1, 2027: Manuscript deadline</li>
-        
-        <li>April 1, 2028: Anticipated publication date</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Financial Market Design for Sustainable and Inclusive Growth]]></title>
             <link>https://kerostig.org/call/elsevier-financial-market-design-for-sustainable-and-inclusive-growth/</link>
             <guid>elsevier-financial-market-design-for-sustainable-and-inclusive-growth</guid>
@@ -4478,73 +4452,6 @@
     <ul>
         
         <li>June 30, 2027: Manuscript submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Responsible AI in Interactive Advertising: Transparency, Consumer Protection, and Policy]]></title>
-            <link>https://kerostig.org/call/tandf-responsible-ai-in-interactive-advertising-transparency-consumer-protection-and-policy/</link>
-            <guid>tandf-responsible-ai-in-interactive-advertising-transparency-consumer-protection-and-policy</guid>
-            <pubDate>Mon, 19 Oct 2026 07:46:49 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Laura Bright</strong>, University of Texas at Austin</p>
-        
-        <p><strong>Pooja Iyer</strong>, University of Colorado at Boulder</p>
-        
-        <p><strong>Won-ki Moon</strong>, University of Florida</p>
-        
-        <p><strong>Kristen Leah Sussman</strong>, Texas State University</p>
-        
-    
-    
-    
-    <p>This special issue addresses the rapid integration of AI and generative AI into advertising, which raises urgent questions about transparency, consumer protection, authenticity, and policy. While AI has transformed advertising practices from campaign design to customer interaction, important gaps remain in understanding how AI-enabled advertising operates across media environments and affects consumer welfare, trust, autonomy, and fairness.</p>
-    
-    <p>The call seeks interdisciplinary research examining opportunities, risks, and responsibilities of AI in interactive advertising. Studies should demonstrate clear connections to responsible AI use, consumer protection, governance, or policy implications, with particular interest in transparency, accountability, and broader societal impact across advertising practices and media contexts.</p>
-    
-    <p>
-        Appel publié par Journal of Interactive Advertising.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/responsible-ai-in-interactive-advertising/">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-responsible-ai-in-interactive-advertising-transparency-consumer-protection-and-policy/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>AI Transparency and Disclosure</li>
-        
-        <li>Consumer Judgments of Responsible AI Use</li>
-        
-        <li>Consumer Autonomy, Vulnerability, and Protection</li>
-        
-        <li>Responsible AI Practices in Agencies</li>
-        
-        <li>Organizational Governance of AI Adoption</li>
-        
-        <li>AI Risk Mitigation and Brand Integrity</li>
-        
-        <li>AI and Public Policy, Regulation, and Consumer Redress</li>
-        
-        <li>Media-Specific Risks and Responsibilities in AI-Mediated Advertising</li>
-        
-        <li>Sustainable and Responsible AI in Emerging and Agentic Advertising Environments</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 15, 2027: Manuscript submission deadline</li>
         
     </ul>
     
@@ -11567,77 +11474,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Computer Applications Frontiers: Opportunities, Challenges, Technologies and Applications]]></title>
-            <link>https://kerostig.org/call/wiley-computer-applications-frontiers-opportunities-challenges-technologies-and-applications/</link>
-            <guid>wiley-computer-applications-frontiers-opportunities-challenges-technologies-and-applications</guid>
-            <pubDate>Sun, 13 Sep 2026 16:20:55 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Xiaoou Ding</strong>, Harbin Institute of Technology</p>
-        
-        <p><strong>Kaiyu Li</strong>, Wilfrid Laurier University</p>
-        
-    
-    
-    
-    <p>This special issue focuses on advanced computer application technologies such as AI, Big Data, Large Models, Blockchain, IoT, Cloud Computing, 5G, and Digital Twins, and their integration across various industries. A key challenge is building efficient, secure, and intelligent systems that enable interoperability between industrial equipment, information systems, business processes, and enterprise services.</p>
-    
-    <p>The issue seeks original research and review papers that address technical challenges and explore how intelligent methods and self-adaptive models can provide solutions relevant to dynamic engineering environments, particularly in fields like transportation and environmental engineering where conditions change rapidly.</p>
-    
-    <p>The special issue aims to assess the current state of the art in using advanced computer applications to tackle complex interoperability challenges, identify knowledge gaps, and propose future research directions for both academia and industry.</p>
-    
-    <p>
-        Appel publié par Expert Systems.
-        
-        <a href="https://onlinelibrary.wiley.com/page/journal/14680394/homepage/call-for-papers/si-2026-000838">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-computer-applications-frontiers-opportunities-challenges-technologies-and-applications/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Frontier Technology Applications of intelligent systems, including intelligent Energy, Manufacturing, Transportation, Finance, etc.</li>
-        
-        <li>Artificial intelligence technologies, including Large Models, Deep Learning, Feature Extraction and Selection</li>
-        
-        <li>Pervasive Computing and Environmental Intelligence</li>
-        
-        <li>Robotics and Intelligent Systems, including Virtual Reality, Augmented Reality, and Biometric Recognition</li>
-        
-        <li>Brain-Computer Interfaces</li>
-        
-        <li>Data Science and Big Data Technologies, including System Frameworks, Data Preprocessing, Visualization, Mining, and Privacy</li>
-        
-        <li>Cybersecurity Technologies including Future Grid Architectures, Distributed Computing, Cybersecurity, Mobile Communications</li>
-        
-        <li>Internet of Things and Sensor Networks</li>
-        
-        <li>Cloud Computing and Service Computing</li>
-        
-        <li>Smart Healthcare and Agriculture</li>
-        
-        <li>AI and Machine Learning for the Design, Optimization, and Modeling of RF, Microwave, Millimeter-Wave Circuits, Components, and Antennas</li>
-        
-        <li>Intelligent Design and Engineering of Reconfigurable RF Devices, Smart Antennas, and Next-Generation Wireless Communication Systems</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>August 20, 2026: Submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Forecasting for a Sustainable Future: Energy Systems, Climate Risks, Environmental Governance, Financial Markets and Societal Resilience]]></title>
             <link>https://kerostig.org/call/wiley-forecasting-for-a-sustainable-future-energy-systems-climate-risks-environmental-governance-financial-markets-and-societal-resilience/</link>
             <guid>wiley-forecasting-for-a-sustainable-future-energy-systems-climate-risks-environmental-governance-financial-markets-and-societal-resilience</guid>
@@ -11776,75 +11612,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Human-Robot Interaction (HRI) and Social Robots]]></title>
-            <link>https://kerostig.org/call/wiley-human-robot-interaction-hri-and-social-robots/</link>
-            <guid>wiley-human-robot-interaction-hri-and-social-robots</guid>
-            <pubDate>Sun, 13 Sep 2026 16:20:55 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Patrick C. K Hung</strong>, Ontario Tech University</p>
-        
-        <p><strong>Sangseok You</strong>, Sungkyunkwan University (SKKU)</p>
-        
-    
-    
-    
-    <p>This special issue addresses social robots and human-robot interaction (HRI), exploring how physical robots integrated with network infrastructure and cloud services interact with humans. The collection examines how concepts like the Uncanny Valley theory influence robot design, particularly regarding anthropomorphic and zoomorphic features that help robots gain user trust through emotional expression, gesture, and speech recognition.</p>
-    
-    <p>The issue emphasizes the critical role of artificial intelligence technologies, including generative AI and machine learning, in enabling advanced social robot capabilities. It seeks interdisciplinary contributions spanning social science, computer science, decision science, and information systems, with emphasis on practical applications in healthcare, education, entertainment, and other domains.</p>
-    
-    <p>
-        Appel publié par Expert Systems.
-        
-        <a href="https://onlinelibrary.wiley.com/page/journal/14680394/homepage/call-for-papers/si-2025-000262">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-human-robot-interaction-hri-and-social-robots/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Social Technical Issues</li>
-        
-        <li>Human Behavior Study</li>
-        
-        <li>Human-Robot Interaction</li>
-        
-        <li>Business Models</li>
-        
-        <li>Conceptual and Technical Architecture</li>
-        
-        <li>Visualization Technologies</li>
-        
-        <li>Modeling and Implementation</li>
-        
-        <li>Security, Privacy, and Trust</li>
-        
-        <li>Industry Standards and Solution Stacks</li>
-        
-        <li>Provenance Tracking Frameworks and Tools</li>
-        
-        <li>Accountability, ethics, and transparency</li>
-        
-        <li>Case Studies (e.g., healthcare, education, entertainment, etc.)</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>May 31, 2025: Submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[LLMs and Agentic AI in Healthcare]]></title>
             <link>https://kerostig.org/call/wiley-llms-and-agentic-ai-in-healthcare/</link>
             <guid>wiley-llms-and-agentic-ai-in-healthcare</guid>
@@ -11906,65 +11673,6 @@
     <ul>
         
         <li>January 31, 2027: Submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Open Innovations in Image and Signal Processing Approaches for Emerging Business Markets]]></title>
-            <link>https://kerostig.org/call/wiley-open-innovations-in-image-and-signal-processing-approaches-for-emerging-business-markets/</link>
-            <guid>wiley-open-innovations-in-image-and-signal-processing-approaches-for-emerging-business-markets</guid>
-            <pubDate>Sun, 13 Sep 2026 16:20:55 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Aceng Sambas</strong>, Universitas Muhammadiyah Tasikmalaya Indonesia</p>
-        
-        <p><strong>Sundarapandian Vaidyanathan</strong>, Vel Tech University India</p>
-        
-        <p><strong>Irene Moroz</strong>, University of Oxford</p>
-        
-    
-    
-    
-    <p>This special issue focuses on the role of image and signal processing in advancing technology for emerging business markets. As businesses face rapid transformation due to increased competition and technological evolution, image and signal processing have become essential tools for innovation. The issue seeks to explore how these technologies can extend product innovation capabilities and address the opportunities and challenges they present in this changing landscape.</p>
-    
-    <p>
-        Appel publié par Expert Systems.
-        
-        <a href="https://onlinelibrary.wiley.com/page/journal/14680394/homepage/call-for-papers/si-2022-010994">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-open-innovations-in-image-and-signal-processing-approaches-for-emerging-business-markets/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Signal Processing</li>
-        
-        <li>Business Markets</li>
-        
-        <li>Real-Time Image Processing</li>
-        
-        <li>Image processing techniques</li>
-        
-        <li>Unsupervised Visual Information</li>
-        
-        <li>Imaging and Computer Vision</li>
-        
-        <li>Image Segmentation Technologies</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>March 2, 2023: Submission deadline</li>
         
     </ul>
     
@@ -12286,25 +11994,25 @@
 <div>
     
         
-        <p><strong>Sophia Belghiti-Mahut</strong>, RIMHE</p>
+        <p><strong>Sophia Belghiti-Mahut</strong>, :null</p>
         
-        <p><strong>Anne-Françoise Bender</strong>, RIMHE</p>
+        <p><strong>Anne-Françoise Bender</strong>, :null</p>
         
-        <p><strong>Sana Henda</strong>, RIMHE</p>
+        <p><strong>Sana Henda</strong>, :null</p>
         
-        <p><strong>Christine Naschberger</strong>, RIMHE</p>
+        <p><strong>Christine Naschberger</strong>, :null</p>
         
     
     
     
-    <p>La RIMHE lance un numéro spécial consacré à l&#39;intersectionnalité et à la gestion des ressources humaines, en réponse à l&#39;introduction de la notion de discrimination intersectionnelle dans la directive européenne 2023/970 sur la transparence des rémunérations. Le dossier vise à explorer ce défi majeur auquel font face les organisations contemporaines.</p>
+    <p>La RIMHE lance un numéro spécial explorant l&#39;intersectionnalité dans la gestion des ressources humaines, en réponse à l&#39;introduction de la notion de discrimination intersectionnelle par la directive européenne 2023/970 sur la transparence des rémunérations. L&#39;objectif est d&#39;examiner de manière critique comment ce concept, originaire du droit et de la sociologie, peut être appliqué aux sciences de gestion et à la GRH.</p>
     
-    <p>L&#39;objectif du numéro spécial est d&#39;établir un bilan critique des apports et des limites du concept d&#39;intersectionnalité, emprunté au droit et à la sociologie, pour l&#39;analyse en sciences de gestion et en GRH. La revue accueille des articles de nature conceptuelle, empirique ou méthodologique sur ces thématiques.</p>
+    <p>Le numéro spécial accueille des articles conceptuels, empiriques ou méthodologiques provenant de chercheurs intéressés par ces enjeux contemporains des organisations.</p>
     
     <p>
         Appel publié par RIMHE Revue Interdisciplinaire Management Homme(s) &amp; Entreprise.
         
-        <a href="https://rimhe.com/uploaded/appel-a-publication-numero-special-intersectionnalite-et-grh.pdf">Voir l'appel sur le site de l'éditeur</a>.
+        <a href="https://rimhe.com/uploaded/appel-a-publication-numero-special-intersectionnalite-et-grh(1).pdf">Voir l'appel sur le site de l'éditeur</a>.
         
         <a href="https://kerostig.org/call/rimhe-intersectionnalite-et-grh/">Fiche de l'appel sur kerostig</a>.
     </p>
@@ -12312,13 +12020,13 @@
     <h2>Potential topics</h2>
     <ul>
         
-        <li>Intersectionnalité et discrimination dans les organisations</li>
+        <li>Discrimination intersectionnelle</li>
         
-        <li>Apports et limites du concept d&#39;intersectionnalité pour les sciences de gestion et la GRH</li>
+        <li>Intersectionnalité en gestion des ressources humaines</li>
         
-        <li>Discrimination intersectionnelle et transparence des rémunérations</li>
+        <li>Transparence des rémunérations</li>
         
-        <li>Enjeux des organisations modernes face à l&#39;intersectionnalité</li>
+        <li>Concept intersectionnel en sciences de gestion</li>
         
     </ul>
     
@@ -12326,11 +12034,11 @@
     <h2>Timeline</h2>
     <ul>
         
-        <li>Invalid DateTime: Envoi de la 1ère version des textes complets</li>
-        
         <li>Invalid DateTime: Envoi de la 2ème version après relecture</li>
         
         <li>Invalid DateTime: Acceptation finale</li>
+        
+        <li>January 31, 2027: Envoi de la 1ère version des textes complets</li>
         
     </ul>
     
@@ -16859,71 +16567,6 @@
     <ul>
         
         <li>May 30, 2027: Manuscript deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Leadership and Change in M&As]]></title>
-            <link>https://kerostig.org/call/tandf-leadership-and-change-in-mandas/</link>
-            <guid>tandf-leadership-and-change-in-mandas</guid>
-            <pubDate>Sun, 06 Sep 2026 09:51:06 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>David Kroon</strong>, Vrije Universiteit Amsterdam</p>
-        
-        <p><strong>Olimpia Meglio</strong>, University of Naples &quot;Federico II&quot;</p>
-        
-        <p><strong>Nicola Mirc</strong>, Toulouse School of Management</p>
-        
-        <p><strong>Audrey Rouzies</strong>, Toulouse School of Management</p>
-        
-        <p><strong>Satu Teerikangas</strong>, Turku University</p>
-        
-    
-    
-    
-    <p>Mergers and acquisitions serve as significant catalysts for organizational change, enabling leaders to reshape organizational boundaries and develop new capabilities. However, their implications extend far beyond the merging firms to affect employees, managers, customers, and communities. While M&amp;A research has explored various themes and theoretical perspectives, most special issues have adopted narrow lenses focusing on single aspects like organizational culture or post-merger integration, leaving fundamental questions about how these large-scale transformations unfold.</p>
-    
-    <p>M&amp;As represent profound episodes of organizational change that disrupt established structures and challenge existing cultures. Yet research on M&amp;As and change management has largely evolved separately, addressing similar questions about how people respond to uncertainty and how leaders enable adaptation without meaningful cross-fertilization. This special issue seeks to bridge these research communities, offering fresh perspectives on how actors at multiple levels shape M&amp;A outcomes and navigate the tension between strategic ambition and human adaptability.</p>
-    
-    <p>
-        Appel publié par Journal of Change Management.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/leadership-and-change-in-mas/">Lire l'appel complet sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-leadership-and-change-in-mandas/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>M&amp;As as continuous change: how firms handle deliberate design versus evolving circumstances, intended versus unintended change trajectories, and seizing opportunities while mitigating threats</li>
-        
-        <li>Leadership and employee change agency in M&amp;As: employees as sense makers, boundary spanners, and informal leaders; proactive versus passive roles in integration</li>
-        
-        <li>Emotions and irrationality in M&amp;As: hubris, anxiety, grief, excitement, overconfidence, and escalation of commitment in M&amp;A decisions and integration</li>
-        
-        <li>Changing relationships in M&amp;As: renegotiating internal relationships among employees, teams, and leaders; external relationships with suppliers, customers, regulators, and communities; trust, social capital, and power dynamics</li>
-        
-        <li>Digitalization and Technology in M&amp;As: AI-driven analytics, ERP systems, collaboration software; digital capabilities as deal drivers; technology&#39;s impact on cultural dynamics and integration speed</li>
-        
-        <li>M&amp;As and Grand Challenges: role of M&amp;As in addressing environmental degradation and global crises; economic and social sustainability; M&amp;As as a force for good</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>August 1, 2026: Submission starting date</li>
-        
-        <li>October 31, 2026: Closing date</li>
         
     </ul>
     
@@ -24244,69 +23887,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Risk Sharing]]></title>
-            <link>https://kerostig.org/call/cup-risk-sharing/</link>
-            <guid>cup-risk-sharing</guid>
-            <pubDate>Tue, 18 Aug 2026 07:45:36 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>An Chen</strong>, Ulm University</p>
-        
-        <p><strong>Steven Vanduffel</strong>, Vrije Universiteit Brussel</p>
-        
-        <p><strong>Ruodu Wang</strong>, University of Waterloo</p>
-        
-    
-    
-    
-    <p>This special issue addresses risk sharing as a critical contemporary challenge in actuarial science, driven by increasing global complexity, emerging risks such as longevity and climate change, and the demand for sustainable risk management. The editors seek papers on new developments in risk sharing that combine advances in actuarial science with technological and mathematical innovations to create more efficient, equitable, and resilient practices.</p>
-    
-    <p>Submissions should cover fundamental aspects of risk sharing, including economic models grounded in decision, game, and contract theory; novel mathematical and statistical tools; and mechanisms for addressing model uncertainty and behavioral factors in decision-making under uncertain conditions. The issue also welcomes applied contributions on alternative risk transfer mechanisms, parametric insurance, innovative longevity risk-sharing retirement products, and blockchain-enabled solutions that enhance transparency and automation in risk sharing processes.</p>
-    
-    <p>
-        Appel publié par Astin Bulletin.
-        
-        <a href="https://www.cambridge.org/core/journals/astin-bulletin-journal-of-the-iaa/announcements/call-for-papers/call-for-papers-special-issue-on-risk-sharing">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/cup-risk-sharing/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Economics of risk sharing and insurance</li>
-        
-        <li>Mathematics and data science of risk sharing</li>
-        
-        <li>Model uncertainty in risk sharing</li>
-        
-        <li>Alternative risk transfer</li>
-        
-        <li>Parametric insurance</li>
-        
-        <li>Innovative retirement products focusing on longevity risk sharing</li>
-        
-        <li>Blockchain technology</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>January 1, 2024: Submission window opens</li>
-        
-        <li>November 15, 2024: Submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Artificial Intelligence in Corporate Governance]]></title>
             <link>https://kerostig.org/call/wiley-artificial-intelligence-in-corporate-governance/</link>
             <guid>wiley-artificial-intelligence-in-corporate-governance</guid>
@@ -25377,99 +24957,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Reconfigurations des pratiques managériales et des outils de pilotage dans un monde en mutation et fluctuant]]></title>
-            <link>https://kerostig.org/call/ojsfr-appel-a-contributions-reconfigurations-des-pratiques-manageriales-et-des-outils-de-pilotage-dans-un-monde-en-mutation-et-fluctuant-4e-journee-de-recherche-finance-controle-strategie-4-septembre-2026/</link>
-            <guid>ojsfr-appel-a-contributions-reconfigurations-des-pratiques-manageriales-et-des-outils-de-pilotage-dans-un-monde-en-mutation-et-fluctuant-4e-journee-de-recherche-finance-controle-strategie-4-septembre-2026</guid>
-            <pubDate>Sun, 16 Aug 2026 22:58:24 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>François Aubert</strong>, Université Clermont Auvergne</p>
-        
-        <p><strong>Emmanuelle Dubocage</strong>, emlyon Business School</p>
-        
-        <p><strong>Célia Lemaire</strong>, Université Jean Moulin Lyon 3</p>
-        
-        <p><strong>Bérangère Szostak</strong>, Université Versailles Saint-Quentin-en-Yvelines</p>
-        
-    
-    
-    
-    <p>La revue Finance Contrôle Stratégie (FCS) est une revue en sciences de gestion consacrée aux recherches de pointe dans les domaines de la finance, de la comptabilité, du contrôle de gestion et de la stratégie. Elle vise à favoriser les échanges entre chercheurs de ces spécialités, en encourageant des approches transversales sur des thèmes d&#39;actualité.</p>
-    
-    <p>Dans un contexte international caractérisé par la recrudescence des conflits armés, l&#39;exacerbation des tensions entre grandes puissances et le recours accru aux sanctions économiques et aux guerres commerciales, ainsi que par la persistance de déficits publics en Europe, les perturbations des chaînes d&#39;approvisionnement et l&#39;intensité des flux migratoires, les enjeux de souveraineté technologique et énergétique prennent une importance croissante.</p>
-    
-    <p>
-        Appel publié par Finance Contrôle Stratégie.
-        
-        <a href="https://journals.openedition.org/fcs/15601">Lire l'appel complet sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/ojsfr-appel-a-contributions-reconfigurations-des-pratiques-manageriales-et-des-outils-de-pilotage-dans-un-monde-en-mutation-et-fluctuant-4e-journee-de-recherche-finance-controle-strategie-4-septembre-2026/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Intégration du risque géopolitique (conflits, migrations, sanctions) dans les modèles financiers</li>
-        
-        <li>Impact des sanctions économiques, gels d&#39;actifs et compliance internationale sur le coût du capital</li>
-        
-        <li>Financement de la souveraineté industrielle et technologique : rôle des fonds souverains, banques publiques, partenariats public-privé</li>
-        
-        <li>Effets des ruptures géopolitiques et des flux migratoires sur les marchés financiers et les décisions d&#39;investissement</li>
-        
-        <li>Politique monétaire, crypto-actifs et souveraineté monétaire</li>
-        
-        <li>Évolution des systèmes de mesure et de pilotage de la performance en contexte d&#39;instabilité (budgets, prévisions, scénarios géopolitiques)</li>
-        
-        <li>Pratiques de pilotage des résultats et mise en œuvre de dispositifs de window-dressing</li>
-        
-        <li>Adaptation des dispositifs de contrôle interne et de conformité internationale face aux sanctions et réglementations extraterritoriales</li>
-        
-        <li>Reporting extra-financier et durabilité dans un environnement géopolitique mouvant (indicateurs, traçabilité des actifs, intégration des enjeux de souveraineté et des flux migratoires)</li>
-        
-        <li>Normalisation comptable internationale et fiscalité globale sous tensions géopolitiques (prix de transfert, optimisation fiscale, souveraineté économique)</li>
-        
-        <li>Rôle stratégique des fonctions comptables et de contrôle dans l&#39;arbitrage entre résilience, coût et efficacité</li>
-        
-        <li>Transformation des outils de pilotage et des modes de coordination interinstitutionnelle en période de crise</li>
-        
-        <li>Reconfiguration des chaînes de valeur : relocalisation, friend-shoring, diversification des fournisseurs sous contrainte géopolitique et migratoire</li>
-        
-        <li>Stratégies d&#39;autonomie ou d&#39;indépendance stratégique face aux rivalités de puissance</li>
-        
-        <li>Rôle des entreprises dans la souveraineté nationale, la sécurité économique et l&#39;intégration migratoire</li>
-        
-        <li>Gouvernance stratégique face aux normes extraterritoriales, aux sanctions et aux pressions internationales</li>
-        
-        <li>Gouvernance des institutions publiques face aux tensions géopolitiques et aux enjeux de souveraineté</li>
-        
-        <li>Alliances internationales, coopétition et diplomatie d&#39;entreprise dans un contexte de mobilité humaine accrue</li>
-        
-        <li>Coopération entre acteurs publics, privés et territoriaux pour la stabilité, la paix économique et la durabilité</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>Invalid DateTime: Date limite d&#39;envoi des propositions</li>
-        
-        <li>Invalid DateTime: Notification d&#39;acceptation des propositions</li>
-        
-        <li>Invalid DateTime: Soumission des manuscrits complets</li>
-        
-        <li>September 4, 2026: 4e Journée de recherche Finance Contrôle Stratégie</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Advancing towards a Responsible and Resilient Digital Future]]></title>
             <link>https://kerostig.org/call/springer-advancing-towards-a-responsible-and-resilient-digital-future/</link>
             <guid>springer-advancing-towards-a-responsible-and-resilient-digital-future</guid>
@@ -26038,6 +25525,36 @@
     <ul>
         
         <li>November 30, 2026: Date limite de soumission</li>
+        
+    </ul>
+    
+    
+</div>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Être ou ne pas être accompagné·e ? Les nouvelles frontières du soutien entrepreneurial]]></title>
+            <link>https://kerostig.org/call/rfg-etre-ou-ne-pas-etre-accompagnee-les-nouvelles-frontieres-du-soutien-entrepreneurial/</link>
+            <guid>rfg-etre-ou-ne-pas-etre-accompagnee-les-nouvelles-frontieres-du-soutien-entrepreneurial</guid>
+            <pubDate>Wed, 12 Aug 2026 16:45:57 GMT</pubDate>
+            <content:encoded><![CDATA[
+<div>
+    
+    
+    
+    <p>
+        Appel publié par Revue française de gestion.
+        
+        <a href="https://www.jle.com/library/contenu/RFG/etre-ou-ne-pas-etre-accompagne.pdf">Voir l'appel sur le site de l'éditeur</a>.
+        
+        <a href="https://kerostig.org/call/rfg-etre-ou-ne-pas-etre-accompagnee-les-nouvelles-frontieres-du-soutien-entrepreneurial/">Fiche de l'appel sur kerostig</a>.
+    </p>
+    
+    
+    <h2>Timeline</h2>
+    <ul>
+        
+        <li>November 5, 2026: Deadline for paper submission</li>
         
     </ul>
     
@@ -28200,12 +27717,14 @@
         
         <p><strong>Lysanne Lessard</strong>, University of Ottawa</p>
         
+        <p><strong>Antonia Meythaler</strong>, Leuphana University of Lüneburg</p>
+        
     
     
     
-    <p>This topical collection examines how digital technologies reshape organizational value creation through a service lens. The collection seeks research that integrates digital transformation and service perspectives within information systems, moving beyond surface-level claims to investigate how IT artifacts fundamentally enable, constrain, or transform service exchange and value co-creation across organizational boundaries, platforms, and ecosystems.</p>
+    <p>This collection seeks research at the intersection of digital transformation and service within information systems, focusing on how organizations create and capture value through digital technologies across organizational boundaries and ecosystems. Submissions should identify meaningful research gaps and contribute to current IS conversations, particularly examining how IT artifacts enable and shape value co-creation.</p>
     
-    <p>The collection welcomes diverse research methodologies including design science, qualitative studies, quantitative research, and literature reviews. Studies are particularly encouraged to examine real-world service scenarios in inter-organizational contexts such as service networks, digital platforms, and business ecosystems, with attention to how digital technologies shape customer relations, value propositions, and service delivery.</p>
+    <p>The collection prioritizes papers that explicitly analyze IT artifacts rather than treating them as black boxes. Authors should explain how IT shapes digital transformation through customer relations, value propositions, or service exchange. Studies involving artificial intelligence must be theoretically grounded. Research may examine service systems at various levels and especially encourages real-world investigations of digital technologies in inter-organizational contexts such as platforms and data spaces.</p>
     
     <p>
         Appel publié par Electronic Markets.
@@ -28222,19 +27741,19 @@
         
         <li>Service systems and ecosystems</li>
         
-        <li>IT artifact design and application</li>
-        
         <li>Value co-creation</li>
         
-        <li>Customer relations and service exchange</li>
+        <li>IT artifact design</li>
         
-        <li>Digital platforms and data spaces</li>
+        <li>Digital technologies and customer relations</li>
         
         <li>Smart service systems</li>
         
-        <li>Information technology in organizations</li>
+        <li>Platforms and data spaces</li>
         
         <li>Generative AI and large language models</li>
+        
+        <li>Inter-organizational service networks</li>
         
         <li>Digital responsibility</li>
         
@@ -29044,36 +28563,6 @@
         <a href="https://kerostig.org/call/elsevier-behavioral-and-experimental-research-on-social-networks/">Fiche de l'appel sur kerostig</a>.
     </p>
     
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Beyond Automation: GenAI and Economics]]></title>
-            <link>https://kerostig.org/call/elsevier-beyond-automation-genai-and-economics/</link>
-            <guid>elsevier-beyond-automation-genai-and-economics</guid>
-            <pubDate>Tue, 11 Aug 2026 10:27:21 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>
-        Appel publié par Journal of Economic Behavior &amp; Organization.
-        
-        <a href="https://www.sciencedirect.com/special-issue/328810/beyond-automation-genai-and-economics">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-beyond-automation-genai-and-economics/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 31, 2026: Submission deadline</li>
-        
-    </ul>
     
     
 </div>
@@ -32517,36 +32006,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Towards systematic developments of psychoanalytic theory in interpretive marketing and consumer research]]></title>
-            <link>https://kerostig.org/call/elsevier-towards-systematic-developments-of-psychoanalytic-theory-in-interpretive-marketing-and-consumer-research/</link>
-            <guid>elsevier-towards-systematic-developments-of-psychoanalytic-theory-in-interpretive-marketing-and-consumer-research</guid>
-            <pubDate>Tue, 11 Aug 2026 10:27:21 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>
-        Appel publié par International Journal of Research in Marketing.
-        
-        <a href="https://www.sciencedirect.com/special-issue/328424/towards-systematic-developments-of-psychoanalytic-theory-in-interpretive-marketing-and-consumer-research">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-towards-systematic-developments-of-psychoanalytic-theory-in-interpretive-marketing-and-consumer-research/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 30, 2026: Full paper submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Trade Wars, Geopolitical Fragmentation and Repercussions for International Financial and Monetary Stability]]></title>
             <link>https://kerostig.org/call/elsevier-trade-wars-geopolitical-fragmentation-and-repercussions-for-international-financial-and-monetary-stability/</link>
             <guid>elsevier-trade-wars-geopolitical-fragmentation-and-repercussions-for-international-financial-and-monetary-stability</guid>
@@ -33496,99 +32955,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Beyond AI: HRM and the Work of the Future]]></title>
-            <link>https://kerostig.org/call/tandf-beyond-ai-hrm-and-the-work-of-the-future/</link>
-            <guid>tandf-beyond-ai-hrm-and-the-work-of-the-future</guid>
-            <pubDate>Tue, 11 Aug 2026 00:55:16 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Sandra Fisher</strong>, FH Münster</p>
-        
-        <p><strong>Janet Marler</strong>, University at Albany - SUNY</p>
-        
-        <p><strong>Guido Hertel</strong>, University of Münster</p>
-        
-    
-    
-    
-    <p>This special issue examines how artificial intelligence and related technologies reshape human resource management practices and organizational work. Building on decades of e-HRM research, the collection investigates AI&#39;s transformative potential while remaining critical of its limitations, including bias, lack of transparency, and skill erosion concerns.</p>
-    
-    <p>The issue welcomes research exploring which HRM processes should be automated versus augmented, what alternative technologies might complement or replace AI, and what comes after the current wave of AI advancement. It seeks evidence-based scholarship that helps organizations implement AI to benefit all stakeholders while avoiding technological determinism.</p>
-    
-    <p>
-        Appel publié par The International Journal of Human Resource Management.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/beyond-ai-hrm-and-the-work-of-the-future/">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-beyond-ai-hrm-and-the-work-of-the-future/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>New theories and methodologies to study AI/HRM</li>
-        
-        <li>New HRM strategies</li>
-        
-        <li>AI-Human collaboration at work</li>
-        
-        <li>e-HRM/AI value propositions</li>
-        
-        <li>AI/Technology-enabled HR roles</li>
-        
-        <li>AI Agents&#39; roles and intended and unintended outcomes in HRM</li>
-        
-        <li>AI/Technology-enabled HR functions: recruitment, selection, performance management, leadership, training and development, coaching, compensation and employee relations</li>
-        
-        <li>Algorithmic management of employees or gig workers</li>
-        
-        <li>Gig-worker management and employment/work relations</li>
-        
-        <li>e-HRM and employee experience</li>
-        
-        <li>e-HRM and employee wellbeing</li>
-        
-        <li>AI and Bias in decision-making</li>
-        
-        <li>AI and job design/crafting</li>
-        
-        <li>HR data management and confidentiality</li>
-        
-        <li>People Analytics and AI</li>
-        
-        <li>Digital talent management</li>
-        
-        <li>Employee and digital onboarding systems</li>
-        
-        <li>Gamification in HRM</li>
-        
-        <li>Robots and artificial intelligence (AI) in HRM</li>
-        
-        <li>Employer branding and digital communication</li>
-        
-        <li>AI/e-HRM and trust/ethics</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>Invalid DateTime: Special issue completed</li>
-        
-        <li>July 1, 2026: Submission portal opens</li>
-        
-        <li>October 31, 2026: Special Issue Submissions due</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Beyond the Westminster model: a myth that needs constant refreshing?]]></title>
             <link>https://kerostig.org/call/tandf-beyond-the-westminster-model-a-myth-that-needs-constant-refreshing/</link>
             <guid>tandf-beyond-the-westminster-model-a-myth-that-needs-constant-refreshing</guid>
@@ -33648,140 +33014,6 @@
         <li>January 31, 2027: Deadline for research articles</li>
         
         <li>March 31, 2027: Deadline for debate and new development articles</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Business and Cities in the Global Economy]]></title>
-            <link>https://kerostig.org/call/tandf-business-and-cities-in-the-global-economy/</link>
-            <guid>tandf-business-and-cities-in-the-global-economy</guid>
-            <pubDate>Tue, 11 Aug 2026 00:55:16 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Valeria Giacomin</strong>, Bocconi University</p>
-        
-        <p><strong>Youssef Cassis</strong>, European University Institute</p>
-        
-        <p><strong>Jan Logemann</strong>, University of Göttingen</p>
-        
-        <p><strong>Chinmay Tumbe</strong>, Indian Institute of Management Ahmedabad</p>
-        
-    
-    
-    
-    <p>This special issue examines how cities functioned as central agents and arenas in shaping global business and capitalism. Rather than serving merely as passive backdrops, cities provided the institutional and infrastructural foundations through which firms, entrepreneurs, and diverse economic actors structured processes of globalization. The issue seeks to integrate scholarship from business history, urban history, and global studies to develop a comparative understanding of urban business environments across different world regions and historical periods.</p>
-    
-    <p>Contributions may explore how businesses used cities as hubs for finance, trade, and manufacturing; how real estate and property markets became globalized; how urban infrastructures like ports and warehouses connected global production and consumption; how migrant communities and informal networks built alternative economic circuits; or how cities adapted to crises and environmental change. The special issue particularly welcomes research on underrepresented regions including Japan, Southeast Asia, Africa, and Latin America.</p>
-    
-    <p>
-        Appel publié par Business History.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/business-cities-in-global-economy/">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-business-and-cities-in-the-global-economy/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Cities as nodes of global finance, trade and manufacturing</li>
-        
-        <li>Cities, real estate, and global investment</li>
-        
-        <li>Urban infrastructures of globalization</li>
-        
-        <li>Migration, informality, and urban globalization</li>
-        
-        <li>Resilient cities: crisis, adaptation, and environmental change</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>April 15, 2026: Deadline for extended proposals (800–1000 words)</li>
-        
-        <li>November 6, 2026: Full paper submissions deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Celebrating the 75th Birthday of Professor Kathryn E. Stecke]]></title>
-            <link>https://kerostig.org/call/tandf-celebrating-the-75th-birthday-of-professor-kathryn-e-stecke/</link>
-            <guid>tandf-celebrating-the-75th-birthday-of-professor-kathryn-e-stecke</guid>
-            <pubDate>Tue, 11 Aug 2026 00:55:16 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Bernie F. Quiroga</strong>, West Virginia University</p>
-        
-        <p><strong>Xuying Zhao</strong>, Texas A&amp;M University</p>
-        
-        <p><strong>Oleg Gusikhin</strong>, Ford Motor Company</p>
-        
-        <p><strong>Andrea Matta</strong>, Politecnico di Milano</p>
-        
-        <p><strong>Yong Yin</strong>, Doshisha Business School</p>
-        
-    
-    
-    
-    <p>This special issue honors Professor Kathryn E. Stecke&#39;s 75th birthday by showcasing research that builds upon her substantial contributions to production research, flexible manufacturing systems, supply chain management, and the interface between production and marketing. The issue seeks to curate cutting-edge articles in active and emerging areas that reflect her legacy and influence.</p>
-    
-    <p>The special issue welcomes high-quality submissions including empirical studies, analytical models, simulation-based research, case analyses, and conceptual papers. Manuscripts should demonstrate rigorous, impactful research with comprehensive literature reviews, novel decision-aid models, comparisons with state-of-the-art methods, discussions of real-life applications, and managerial insights.</p>
-    
-    <p>
-        Appel publié par International Journal of Production Research.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/ijpr-kathryn-stecke/">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-celebrating-the-75th-birthday-of-professor-kathryn-e-stecke/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Advances in flexible manufacturing systems (FMSs), including machine grouping, loading policies, and production ratio optimization for enhanced utilization</li>
-        
-        <li>Interfaces between production and marketing, including focal points such as advance selling strategies, pre-order mechanisms considering consumer behavior (e.g., loss aversion), lead time and price quotation modes, production-transportation integration in make-to-order systems, and competition/coordination in online marketplaces</li>
-        
-        <li>Reconfigurable production systems, such as Seru, for improving responsiveness and adaptability in volatile environments</li>
-        
-        <li>Supply chain resilience strategies, including adaptive ordering, disruption mitigation, and multi-echelon network design amid geopolitical and operational uncertainties</li>
-        
-        <li>Production planning and scheduling in capital-intensive systems with machine flexibility, focusing on hierarchical approaches and real-time control</li>
-        
-        <li>Integration of digital technologies (e.g., AI, digital twins, and data analytics) in manufacturing and supply chains to boost efficiency and cost control</li>
-        
-        <li>Empirical analyses of manufacturing efficiencies in sectors like semiconductors, automotive, and electronics, drawing on case studies of disruption responses</li>
-        
-        <li>Comparative studies of traditional vs. innovative production methods, such as Toyota Production System vs. Seru, with emphasis on performance metrics</li>
-        
-        <li>Managerial insights for decision-makers on implementing flexible routing, robot scheduling, and state-dependent sequencing in production environments</li>
-        
-        <li>Future perspectives on sustainable manufacturing, addressing global supply chain vulnerabilities and policy implications</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>March 1, 2026: Open for submissions</li>
-        
-        <li>October 31, 2026: Submission deadline</li>
         
     </ul>
     
@@ -33920,77 +33152,6 @@
         <li>January 15, 2027: Manuscript deadline for research articles and new development pieces</li>
         
         <li>March 1, 2027: Manuscript deadline for debate pieces</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Cultural organizations in transition—rethinking management, governance, and organizational change]]></title>
-            <link>https://kerostig.org/call/tandf-cultural-organizations-in-transitionrethinking-management-governance-and-organizational-change/</link>
-            <guid>tandf-cultural-organizations-in-transitionrethinking-management-governance-and-organizational-change</guid>
-            <pubDate>Tue, 11 Aug 2026 00:55:16 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Lorenzo Mizzau</strong>, University of Genoa</p>
-        
-        <p><strong>Leticia Labaronne</strong>, Zurich University of Applied Sciences</p>
-        
-        <p><strong>Katja Lindqvist</strong>, Lund University</p>
-        
-        <p><strong>Yeşim Tonga</strong>, IMT School for Advanced Studies Lucca</p>
-        
-    
-    
-    
-    <p>Cultural organizations such as museums, theatres, and festivals are increasingly facing pressure to transform their management and governance structures due to volatile funding, digital technologies, and changing expectations of accountability. These organizations serve important public missions by producing and safeguarding cultural value, yet must now navigate new collaborative models, hybrid work arrangements, and AI-driven innovation while sustaining their societal role.</p>
-    
-    <p>This special issue invites research exploring how cultural organizations can maintain their public commitment while adapting to organizational, sustainability, and technological transitions. Contributions should examine how managerial practices, governance frameworks, and organizational structures interact with public policy to help cultural institutions navigate these complex changes.</p>
-    
-    <p>
-        Appel publié par Public Money &amp; Management.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/cultural-organizations-in-transition/">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-cultural-organizations-in-transitionrethinking-management-governance-and-organizational-change/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Managerial and organizational design in cultural organizations</li>
-        
-        <li>Governance frameworks and coordination in cultural policy systems</li>
-        
-        <li>Digital transformation and artificial intelligence in cultural organizations</li>
-        
-        <li>Careers and work in cultural organizations</li>
-        
-        <li>Human resource management and leadership in cultural institutions</li>
-        
-        <li>Organizational learning and knowledge management</li>
-        
-        <li>Managing change and innovation in cultural organizations</li>
-        
-        <li>Evaluation, accountability, and performance management</li>
-        
-        <li>Public finance models and programs for culture</li>
-        
-        <li>Social, environmental and economic sustainability in cultural organizations</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 31, 2026: Manuscript deadline for research articles</li>
-        
-        <li>December 31, 2026: Manuscript deadline for debate and new development articles</li>
         
     </ul>
     
@@ -36434,132 +35595,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Theorising Time in a Digital Era: New Horizons for IS Research]]></title>
-            <link>https://kerostig.org/call/tandf-theorising-time-in-a-digital-era-new-horizons-for-is-research/</link>
-            <guid>tandf-theorising-time-in-a-digital-era-new-horizons-for-is-research</guid>
-            <pubDate>Tue, 11 Aug 2026 00:55:16 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Kieran Conboy</strong>, University of Galway</p>
-        
-        <p><strong>Sirkka L. Jarvenpaa</strong>, The University of Texas at Austin</p>
-        
-        <p><strong>Brian T. Pentland</strong>, Michigan State University</p>
-        
-        <p><strong>Efpraxia D. Zamani</strong>, Durham University</p>
-        
-    
-    
-    
-    <p>Digital technologies have fundamentally transformed how we experience time and temporality, influencing work, life, and identity through accelerated communication and constant connectivity. While temporality—encompassing speed, duration, sequencing, rhythm, and timing—is central to how information systems are designed and studied, IS research has largely treated it simplistically, focusing narrowly on clock-time, speed, and duration rather than engaging with its complex, multifaceted nature.</p>
-    
-    <p>The field lacks cumulative theoretical development on time despite growing recognition of its importance. IS researchers quickly highlight technology&#39;s impact on organisational speed but are slow to address temporal complexity comprehensively. Time remains theoretically elusive, often excluded or treated as a hidden dimension in contemporary IS studies. This special issue seeks to advance theoretical understanding of how temporal dynamics influence IS phenomena across multiple scales, from micro-temporal moment-to-moment interactions to macro-temporal institutional transformations.</p>
-    
-    <p>
-        Appel publié par European Journal of Information Systems.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/ejis-theorising-time/">Lire l'appel complet sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-theorising-time-in-a-digital-era-new-horizons-for-is-research/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>How digital interfaces, notifications, and data streams reconfigure everyday temporal experience, including attention, interruption, multitasking, and asynchronous collaboration</li>
-        
-        <li>How people make sense of their digital pasts through data archives or online traces, and how they anticipate algorithmic or digitally mediated futures</li>
-        
-        <li>How workflow systems, dashboards, collaboration platforms, enterprise analytics, and predictive tools recalibrate shared temporal expectations and influence coordination</li>
-        
-        <li>How temporal orientations embedded in tools or analytics shape decision processes, innovation, or strategic flexibility</li>
-        
-        <li>Temporal properties of digital artefacts including update cycles, data retention logics, algorithmic refresh rates, and security time horizons</li>
-        
-        <li>How data governance, privacy regimes, or AI systems handle conflicting temporal demands</li>
-        
-        <li>Why certain digital transformations accelerate rapidly while others evolve slowly and unevenly</li>
-        
-        <li>How digital standards, platforms, and protocols sediment, diffuse, or become institutionalised over time</li>
-        
-        <li>How temporal imaginaries, time horizons, or long-term digital trajectories shape fields, industries, and societies</li>
-        
-        <li>Theoretical and methodological discussions of time in IS research, including flows, sequences, rhythms, tempos, trajectories, paths, and path nets</li>
-        
-        <li>How IS research can theorise and design for extended temporal horizons to address grand challenges like climate change, pandemics, inequality, and social movements</li>
-        
-        <li>How temporal assumptions are embedded in IS through algorithmic schedules, design methods like agile and continuous development, and real-time vs. asynchronous communication</li>
-        
-        <li>How such temporal assumptions align or collide with individual or cultural constructions of time</li>
-        
-        <li>Methodological approaches for studying temporal complexity, including computational techniques and trace data analysis</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>November 1, 2026: Initial paper submission deadline</li>
-        
-        <li>February 1, 2027: First round authors notification</li>
-        
-        <li>April 15, 2027: Invited revisions deadline</li>
-        
-        <li>July 15, 2027: Second round authors notification</li>
-        
-        <li>September 30, 2027: Final revision deadline</li>
-        
-    </ul>
-    
-    
-    <h2>Associate editors</h2>
-    <ul>
-        
-        <li><strong>Jeremy Aroles</strong>, University of York</li>
-        
-        <li><strong>Reza M. Baygi</strong>, Vrije Universiteit Amsterdam</li>
-        
-        <li><strong>Catriona Burke</strong>, University of Limerick</li>
-        
-        <li><strong>Omar El Sawy</strong>, University of Southern California</li>
-        
-        <li><strong>Anne-Laure Fayard</strong>, NOVA School of Business and Economics</li>
-        
-        <li><strong>Thomas Grisold</strong>, Vienna University of Economics and Business</li>
-        
-        <li><strong>Amir Haj-Bolouri</strong>, University West</li>
-        
-        <li><strong>Susan Hilbolling</strong>, Aarhus University</li>
-        
-        <li><strong>Robin Holt</strong>, University of Bristol</li>
-        
-        <li><strong>Astri Moksnes Barbala</strong>, SINTEF</li>
-        
-        <li><strong>Rohit Nishant</strong>, Queen&#39;s University</li>
-        
-        <li><strong>Mahya Ostovar</strong>, University of Galway</li>
-        
-        <li><strong>Omid Omidvar</strong>, Warwick Business School</li>
-        
-        <li><strong>Henri Pirkkalainen</strong>, Tampere University</li>
-        
-        <li><strong>Frantz Rowe</strong>, University of Nantes</li>
-        
-        <li><strong>Markus Salo</strong>, University of Jyväskylä</li>
-        
-        <li><strong>Yingqin Zheng</strong>, University of Essex</li>
-        
-        <li><strong>Aljona Zorina</strong>, NEOMA</li>
-        
-    </ul>
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Theorizing the Data-AI Nexus]]></title>
             <link>https://kerostig.org/call/tandf-theorizing-the-data-ai-nexus/</link>
             <guid>tandf-theorizing-the-data-ai-nexus</guid>
@@ -38599,190 +37634,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Ethics, Regulation, and Policy: The Challenge to Institutions in the Digital Age]]></title>
-            <link>https://kerostig.org/call/misq-ethics-regulation-and-policy/</link>
-            <guid>misq-ethics-regulation-and-policy</guid>
-            <pubDate>Sat, 06 Dec 2025 03:16:37 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Stefan Seidel</strong>, University of Cologne</p>
-        
-        <p><strong>Nicholas Berente</strong>, University of Notre Dame</p>
-        
-        <p><strong>Hong Guo</strong>, Arizona State University</p>
-        
-        <p><strong>Wonseok Oh</strong>, Korea Advanced Institute of Science and Technology</p>
-        
-    
-    
-    
-    <p>Digital technologies and artificial intelligence are disrupting established institutional practices and creating significant ethical, regulatory, and policy challenges. Organizations and governments must navigate tensions between addressing risks associated with data privacy, algorithmic bias, and labor displacement while fostering innovation and competitiveness.</p>
-    
-    <p>The regulatory landscape is rapidly evolving through frameworks like the EU AI Act and GDPR to embed ethical protections. However, digital technologies operate at a pace that traditional regulatory approaches struggle to match, leading to novel mechanisms where technology itself serves as a tool for implementing and monitoring compliance.</p>
-    
-    <p>This special issue invites sociotechnical and information systems research examining how ethical concerns, regulatory requirements, and policy initiatives interact within organizational and institutional contexts. Studies should employ diverse methodologies to investigate governance practices, regulatory effectiveness, compliance mechanisms, and how emerging technologies address institutional challenges.</p>
-    
-    <p>
-        Appel publié par MIS Quarterly.
-        
-        <a href="https://misq.umn.edu/pages/call_for_papers_ethics_and_regulations">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/misq-ethics-regulation-and-policy/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Technology and AI ethics</li>
-        
-        <li>Data ethics</li>
-        
-        <li>Technology regulation</li>
-        
-        <li>AI regulation</li>
-        
-        <li>Data regulation</li>
-        
-        <li>Institutional governance</li>
-        
-        <li>Risk management</li>
-        
-        <li>Digital governance</li>
-        
-        <li>Sociotechnical perspectives</li>
-        
-        <li>Regulatory design</li>
-        
-        <li>Compliance and enforcement</li>
-        
-        <li>RegTech and SupTech</li>
-        
-        <li>Algorithmic regulation</li>
-        
-        <li>Organizational adaptation to regulation</li>
-        
-        <li>Data privacy and GDPR</li>
-        
-        <li>Responsible AI</li>
-        
-        <li>AI governance</li>
-        
-        <li>Sustainability and ESG</li>
-        
-        <li>Market regulation</li>
-        
-        <li>Self-regulation</li>
-        
-        <li>Legal technology</li>
-        
-        <li>Responsible data governance</li>
-        
-        <li>Bias and fairness in AI</li>
-        
-        <li>Algorithm accountability</li>
-        
-        <li>Labor and deskilling</li>
-        
-        <li>Human dignity in AI systems</li>
-        
-        <li>Regulatory sandboxes</li>
-        
-        <li>Innovation and regulation balance</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>November 1, 2026: Submissions Open</li>
-        
-        <li>November 13, 2026: Submissions Closed</li>
-        
-    </ul>
-    
-    
-    <h2>Associate editors</h2>
-    <ul>
-        
-        <li><strong>Alessandro Acquisti</strong>, Massachusetts Institute of Technology</li>
-        
-        <li><strong>Alexander Benlian</strong>, Technical University of Darmstadt</li>
-        
-        <li><strong>Min Chen</strong>, George Mason University</li>
-        
-        <li><strong>Aaron Cheng</strong>, The London School of Economics and Political Science</li>
-        
-        <li><strong>Ioanna Constantiou</strong>, Copenhagen Business School</li>
-        
-        <li><strong>John Dong</strong>, Nanyang Technological University</li>
-        
-        <li><strong>Anna Essén</strong>, Stockholm School of Economics</li>
-        
-        <li><strong>Haiyang Feng</strong>, Tianjin University</li>
-        
-        <li><strong>Stefan Feuerriegel</strong>, Ludwig Maximilian University of Munich</li>
-        
-        <li><strong>Uri Gal</strong>, The University of Sydney</li>
-        
-        <li><strong>James Gaskin</strong>, Brigham Young University</li>
-        
-        <li><strong>Goh Khim Yong</strong>, National University of Singapore</li>
-        
-        <li><strong>Anand Gopal</strong>, Nanyang Technological University</li>
-        
-        <li><strong>Brad Greenwood</strong>, George Mason University</li>
-        
-        <li><strong>Dominik Gutt</strong>, RWTH Aachen University</li>
-        
-        <li><strong>Ola Henfridsson</strong>, University of Miami</li>
-        
-        <li><strong>Nina Huang</strong>, University of Miami</li>
-        
-        <li><strong>Jannis Kallinikos</strong>, The London School of Economics and Political Science</li>
-        
-        <li><strong>Gerald C Kane</strong>, University of Georgia</li>
-        
-        <li><strong>Wolf Ketter</strong>, University of Cologne</li>
-        
-        <li><strong>Cameron Kormylo</strong>, University of Notre Dame</li>
-        
-        <li><strong>Natalia Levina</strong>, New York University</li>
-        
-        <li><strong>Zhepeng Li</strong>, The University of Hong Kong</li>
-        
-        <li><strong>Kalle Lyytinen</strong>, Case Western Reserve University</li>
-        
-        <li><strong>Min-Seok Pang</strong>, University of Wisconsin-Madison</li>
-        
-        <li><strong>Hani Safadi</strong>, University of Georgia</li>
-        
-        <li><strong>Nachiketa Sahoo</strong>, Boston University</li>
-        
-        <li><strong>Juliana Sutanto</strong>, Monash University</li>
-        
-        <li><strong>Mari-Klara Stein</strong>, TalTech</li>
-        
-        <li><strong>Lai Wei</strong>, Shanghai Jiao Tong University</li>
-        
-        <li><strong>Yi Yang</strong>, The Hong Kong University of Science and Technology</li>
-        
-        <li><strong>Lior Zalmanson</strong>, Tel Aviv University</li>
-        
-        <li><strong>Nan Zhang</strong>, University of Notre Dame</li>
-        
-        <li><strong>Xia Zhao</strong>, University of Georgia</li>
-        
-        <li><strong>Youngjin Yoo</strong>, London School of Economics and Political Science</li>
-        
-    </ul>
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[The future of creating and distributing value in digital health ecosystems]]></title>
             <link>https://kerostig.org/call/tandf-the-future-of-creating-and-distributing-value-in-digital-health-ecosystems/</link>
             <guid>tandf-the-future-of-creating-and-distributing-value-in-digital-health-ecosystems</guid>
@@ -38910,105 +37761,6 @@
         <li><strong>Till Winkler</strong>, Fernuniversität Hagen</li>
         
     </ul>
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Digital Sustainability and Information Systems Research: New challenges and theoretical perspectives]]></title>
-            <link>https://kerostig.org/call/jais-digital-sustainability-and-information-systems-research/</link>
-            <guid>jais-digital-sustainability-and-information-systems-research</guid>
-            <pubDate>Tue, 29 Aug 2023 12:54:56 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Julia Kotlarsky</strong>, University of Auckland</p>
-        
-        <p><strong>Jacqueline Corbett</strong>, Université Laval</p>
-        
-        <p><strong>Juliana Sutanto</strong>, Monash University</p>
-        
-        <p><strong>Thomas Kude</strong>, University of Bamberg</p>
-        
-        <p><strong>Yenni Tim</strong>, University of New South Wales</p>
-        
-    
-    
-    
-    <p>
-        Appel publié par Journal of the Association for Information Systems.
-        
-        <a href="https://aisel.aisnet.org/jais/SI-DigitalSustainabilityFINAL.pdf">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/jais-digital-sustainability-and-information-systems-research/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Design and development considerations</li>
-        
-        <li>Research that investigates the processes, principles, resources or capabilities required for the design and development of digital sustainability artefacts</li>
-        
-        <li>Intervention-based research that engages directly in enhancing sustainability practices within organizations or communities through effective leveraging of digital technologies</li>
-        
-        <li>Studies examining how the different inter- and intra-organizational actors involved in digital sustainability projects engage and interact as they develop, deploy, and govern digital solutions for macro-level sustainability agenda</li>
-        
-        <li>Explorations of the relationships between digital objects and the physical reality they shape/create in the context of social and environmental sustainability</li>
-        
-        <li>Use considerations</li>
-        
-        <li>Research examining how digital technologies support key organizational activities in the management of macro-level sustainability challenges</li>
-        
-        <li>Theoretical and/or empirical investigations of the interplay between sustainability initiatives and other digital agendas</li>
-        
-        <li>Studies of ‘computed human experiences’ with respect to sustainability</li>
-        
-        <li>Research on the challenges and opportunities for reclaiming and rejuvenating Indigenous cultures and knowledge through decolonized digital artefacts</li>
-        
-        <li>Management and governance considerations</li>
-        
-        <li>Studies exploring the governance of digital sustainability</li>
-        
-        <li>Research on the role of different actors in the digital sustainability ecosystem</li>
-        
-        <li>Studies on the sustainability agenda at the community and societal levels</li>
-        
-        <li>Policy implications related to digital sustainability</li>
-        
-        <li>Outcomes and consequences</li>
-        
-        <li>Studies that incorporate multiple aspects of digital sustainability performance</li>
-        
-        <li>Case studies of real-world impacts of digital sustainability on vulnerable or marginalized communities</li>
-        
-        <li>Research investigating alternative ways of measuring progress toward long-term sustainability objectives</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>February 20, 2024: Online information session (we invite potential authors to send us specific questions to address during this session)</li>
-        
-        <li>October 1, 2024: Deadline for paper submission</li>
-        
-        <li>February 1, 2025: First-round decisions</li>
-        
-        <li>June 1, 2025: Deadline to submit revised papers</li>
-        
-        <li>September 15, 2025: Second-round decisions</li>
-        
-        <li>February 1, 2026: Deadline to submit revised papers</li>
-        
-        <li>June 1, 2026: Provisional/Final decisions</li>
-        
-        <li>July 1, 2026: Deadline to submit final paper (if minor revision is required)</li>
-        
-    </ul>
-    
     
 </div>
 ]]></content:encoded>

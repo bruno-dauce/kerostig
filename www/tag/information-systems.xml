@@ -4,7 +4,7 @@
         <title>kerostig | Tag : information systems</title>
         <link>https://kerostig.org/tag/information-systems/</link>
         <description>Derniers appels à publications avec le tag 'information systems'.</description>
-        <lastBuildDate>Mon, 07 Dec 2026 11:31:25 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 17:19:47 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -559,12 +559,14 @@
         
         <p><strong>Lysanne Lessard</strong>, University of Ottawa</p>
         
+        <p><strong>Antonia Meythaler</strong>, Leuphana University of Lüneburg</p>
+        
     
     
     
-    <p>This topical collection examines how digital technologies reshape organizational value creation through a service lens. The collection seeks research that integrates digital transformation and service perspectives within information systems, moving beyond surface-level claims to investigate how IT artifacts fundamentally enable, constrain, or transform service exchange and value co-creation across organizational boundaries, platforms, and ecosystems.</p>
+    <p>This collection seeks research at the intersection of digital transformation and service within information systems, focusing on how organizations create and capture value through digital technologies across organizational boundaries and ecosystems. Submissions should identify meaningful research gaps and contribute to current IS conversations, particularly examining how IT artifacts enable and shape value co-creation.</p>
     
-    <p>The collection welcomes diverse research methodologies including design science, qualitative studies, quantitative research, and literature reviews. Studies are particularly encouraged to examine real-world service scenarios in inter-organizational contexts such as service networks, digital platforms, and business ecosystems, with attention to how digital technologies shape customer relations, value propositions, and service delivery.</p>
+    <p>The collection prioritizes papers that explicitly analyze IT artifacts rather than treating them as black boxes. Authors should explain how IT shapes digital transformation through customer relations, value propositions, or service exchange. Studies involving artificial intelligence must be theoretically grounded. Research may examine service systems at various levels and especially encourages real-world investigations of digital technologies in inter-organizational contexts such as platforms and data spaces.</p>
     
     <p>
         Appel publié par Electronic Markets.
@@ -581,19 +583,19 @@
         
         <li>Service systems and ecosystems</li>
         
-        <li>IT artifact design and application</li>
-        
         <li>Value co-creation</li>
         
-        <li>Customer relations and service exchange</li>
+        <li>IT artifact design</li>
         
-        <li>Digital platforms and data spaces</li>
+        <li>Digital technologies and customer relations</li>
         
         <li>Smart service systems</li>
         
-        <li>Information technology in organizations</li>
+        <li>Platforms and data spaces</li>
         
         <li>Generative AI and large language models</li>
+        
+        <li>Inter-organizational service networks</li>
         
         <li>Digital responsibility</li>
         
@@ -666,231 +668,6 @@
     <ul>
         
         <li>June 1, 2027: Full paper submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Theorising Time in a Digital Era: New Horizons for IS Research]]></title>
-            <link>https://kerostig.org/call/tandf-theorising-time-in-a-digital-era-new-horizons-for-is-research/</link>
-            <guid>tandf-theorising-time-in-a-digital-era-new-horizons-for-is-research</guid>
-            <pubDate>Tue, 11 Aug 2026 00:55:16 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Kieran Conboy</strong>, University of Galway</p>
-        
-        <p><strong>Sirkka L. Jarvenpaa</strong>, The University of Texas at Austin</p>
-        
-        <p><strong>Brian T. Pentland</strong>, Michigan State University</p>
-        
-        <p><strong>Efpraxia D. Zamani</strong>, Durham University</p>
-        
-    
-    
-    
-    <p>Digital technologies have fundamentally transformed how we experience time and temporality, influencing work, life, and identity through accelerated communication and constant connectivity. While temporality—encompassing speed, duration, sequencing, rhythm, and timing—is central to how information systems are designed and studied, IS research has largely treated it simplistically, focusing narrowly on clock-time, speed, and duration rather than engaging with its complex, multifaceted nature.</p>
-    
-    <p>The field lacks cumulative theoretical development on time despite growing recognition of its importance. IS researchers quickly highlight technology&#39;s impact on organisational speed but are slow to address temporal complexity comprehensively. Time remains theoretically elusive, often excluded or treated as a hidden dimension in contemporary IS studies. This special issue seeks to advance theoretical understanding of how temporal dynamics influence IS phenomena across multiple scales, from micro-temporal moment-to-moment interactions to macro-temporal institutional transformations.</p>
-    
-    <p>
-        Appel publié par European Journal of Information Systems.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/ejis-theorising-time/">Lire l'appel complet sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-theorising-time-in-a-digital-era-new-horizons-for-is-research/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>How digital interfaces, notifications, and data streams reconfigure everyday temporal experience, including attention, interruption, multitasking, and asynchronous collaboration</li>
-        
-        <li>How people make sense of their digital pasts through data archives or online traces, and how they anticipate algorithmic or digitally mediated futures</li>
-        
-        <li>How workflow systems, dashboards, collaboration platforms, enterprise analytics, and predictive tools recalibrate shared temporal expectations and influence coordination</li>
-        
-        <li>How temporal orientations embedded in tools or analytics shape decision processes, innovation, or strategic flexibility</li>
-        
-        <li>Temporal properties of digital artefacts including update cycles, data retention logics, algorithmic refresh rates, and security time horizons</li>
-        
-        <li>How data governance, privacy regimes, or AI systems handle conflicting temporal demands</li>
-        
-        <li>Why certain digital transformations accelerate rapidly while others evolve slowly and unevenly</li>
-        
-        <li>How digital standards, platforms, and protocols sediment, diffuse, or become institutionalised over time</li>
-        
-        <li>How temporal imaginaries, time horizons, or long-term digital trajectories shape fields, industries, and societies</li>
-        
-        <li>Theoretical and methodological discussions of time in IS research, including flows, sequences, rhythms, tempos, trajectories, paths, and path nets</li>
-        
-        <li>How IS research can theorise and design for extended temporal horizons to address grand challenges like climate change, pandemics, inequality, and social movements</li>
-        
-        <li>How temporal assumptions are embedded in IS through algorithmic schedules, design methods like agile and continuous development, and real-time vs. asynchronous communication</li>
-        
-        <li>How such temporal assumptions align or collide with individual or cultural constructions of time</li>
-        
-        <li>Methodological approaches for studying temporal complexity, including computational techniques and trace data analysis</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>November 1, 2026: Initial paper submission deadline</li>
-        
-        <li>February 1, 2027: First round authors notification</li>
-        
-        <li>April 15, 2027: Invited revisions deadline</li>
-        
-        <li>July 15, 2027: Second round authors notification</li>
-        
-        <li>September 30, 2027: Final revision deadline</li>
-        
-    </ul>
-    
-    
-    <h2>Associate editors</h2>
-    <ul>
-        
-        <li><strong>Jeremy Aroles</strong>, University of York</li>
-        
-        <li><strong>Reza M. Baygi</strong>, Vrije Universiteit Amsterdam</li>
-        
-        <li><strong>Catriona Burke</strong>, University of Limerick</li>
-        
-        <li><strong>Omar El Sawy</strong>, University of Southern California</li>
-        
-        <li><strong>Anne-Laure Fayard</strong>, NOVA School of Business and Economics</li>
-        
-        <li><strong>Thomas Grisold</strong>, Vienna University of Economics and Business</li>
-        
-        <li><strong>Amir Haj-Bolouri</strong>, University West</li>
-        
-        <li><strong>Susan Hilbolling</strong>, Aarhus University</li>
-        
-        <li><strong>Robin Holt</strong>, University of Bristol</li>
-        
-        <li><strong>Astri Moksnes Barbala</strong>, SINTEF</li>
-        
-        <li><strong>Rohit Nishant</strong>, Queen&#39;s University</li>
-        
-        <li><strong>Mahya Ostovar</strong>, University of Galway</li>
-        
-        <li><strong>Omid Omidvar</strong>, Warwick Business School</li>
-        
-        <li><strong>Henri Pirkkalainen</strong>, Tampere University</li>
-        
-        <li><strong>Frantz Rowe</strong>, University of Nantes</li>
-        
-        <li><strong>Markus Salo</strong>, University of Jyväskylä</li>
-        
-        <li><strong>Yingqin Zheng</strong>, University of Essex</li>
-        
-        <li><strong>Aljona Zorina</strong>, NEOMA</li>
-        
-    </ul>
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Digital Sustainability and Information Systems Research: New challenges and theoretical perspectives]]></title>
-            <link>https://kerostig.org/call/jais-digital-sustainability-and-information-systems-research/</link>
-            <guid>jais-digital-sustainability-and-information-systems-research</guid>
-            <pubDate>Tue, 29 Aug 2023 12:54:56 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Julia Kotlarsky</strong>, University of Auckland</p>
-        
-        <p><strong>Jacqueline Corbett</strong>, Université Laval</p>
-        
-        <p><strong>Juliana Sutanto</strong>, Monash University</p>
-        
-        <p><strong>Thomas Kude</strong>, University of Bamberg</p>
-        
-        <p><strong>Yenni Tim</strong>, University of New South Wales</p>
-        
-    
-    
-    
-    <p>
-        Appel publié par Journal of the Association for Information Systems.
-        
-        <a href="https://aisel.aisnet.org/jais/SI-DigitalSustainabilityFINAL.pdf">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/jais-digital-sustainability-and-information-systems-research/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Design and development considerations</li>
-        
-        <li>Research that investigates the processes, principles, resources or capabilities required for the design and development of digital sustainability artefacts</li>
-        
-        <li>Intervention-based research that engages directly in enhancing sustainability practices within organizations or communities through effective leveraging of digital technologies</li>
-        
-        <li>Studies examining how the different inter- and intra-organizational actors involved in digital sustainability projects engage and interact as they develop, deploy, and govern digital solutions for macro-level sustainability agenda</li>
-        
-        <li>Explorations of the relationships between digital objects and the physical reality they shape/create in the context of social and environmental sustainability</li>
-        
-        <li>Use considerations</li>
-        
-        <li>Research examining how digital technologies support key organizational activities in the management of macro-level sustainability challenges</li>
-        
-        <li>Theoretical and/or empirical investigations of the interplay between sustainability initiatives and other digital agendas</li>
-        
-        <li>Studies of ‘computed human experiences’ with respect to sustainability</li>
-        
-        <li>Research on the challenges and opportunities for reclaiming and rejuvenating Indigenous cultures and knowledge through decolonized digital artefacts</li>
-        
-        <li>Management and governance considerations</li>
-        
-        <li>Studies exploring the governance of digital sustainability</li>
-        
-        <li>Research on the role of different actors in the digital sustainability ecosystem</li>
-        
-        <li>Studies on the sustainability agenda at the community and societal levels</li>
-        
-        <li>Policy implications related to digital sustainability</li>
-        
-        <li>Outcomes and consequences</li>
-        
-        <li>Studies that incorporate multiple aspects of digital sustainability performance</li>
-        
-        <li>Case studies of real-world impacts of digital sustainability on vulnerable or marginalized communities</li>
-        
-        <li>Research investigating alternative ways of measuring progress toward long-term sustainability objectives</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>February 20, 2024: Online information session (we invite potential authors to send us specific questions to address during this session)</li>
-        
-        <li>October 1, 2024: Deadline for paper submission</li>
-        
-        <li>February 1, 2025: First-round decisions</li>
-        
-        <li>June 1, 2025: Deadline to submit revised papers</li>
-        
-        <li>September 15, 2025: Second-round decisions</li>
-        
-        <li>February 1, 2026: Deadline to submit revised papers</li>
-        
-        <li>June 1, 2026: Provisional/Final decisions</li>
-        
-        <li>July 1, 2026: Deadline to submit final paper (if minor revision is required)</li>
         
     </ul>
     

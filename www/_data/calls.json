@@ -1,5 +1,134 @@
 [
   {
+    "journal": "Information Systems Frontiers",
+    "abbreviation": "springer",
+    "issn": "1572-9419",
+    "metaTitle": "Artificial Intelligence Adoption, Governance and Innovation for Responsible Futures",
+    "url": "https://link.springer.com/collections/hjgffajabd",
+    "title": "Artificial Intelligence Adoption, Governance and Innovation for Responsible Futures",
+    "slug": "springer-artificial-intelligence-adoption-governance-and-innovation-for-responsible-futures",
+    "contentHash": "00ffc9e9dfa590df59872ea37f70ddf61f9802ceca101bd06e2df4258d5f0d07",
+    "topics": [
+      "AI Governance and Responsible AI",
+      "Governance frameworks and regulatory policies",
+      "Transparency, fairness, and explainability",
+      "Privacy and data diplomacy",
+      "Accountability and ethical principles",
+      "AI Adoption and Organizational Transformation",
+      "Organizational readiness and technology assimilation",
+      "Implementation strategies and cultural change",
+      "Workforce adaptation and upskilling",
+      "AI impacts on Business Operations",
+      "Network effects and team interactions",
+      "Efficiency and effectiveness in operations",
+      "Generative and Agentic AI in Organizations",
+      "GenAI adoption and appropriation",
+      "Autonomous intelligent systems",
+      "Augmentation and substitution in decision-making",
+      "AI-Driven Innovation for Business Transformation",
+      "Business model innovation and entrepreneurship",
+      "Strategic decision-making and competitive advantage",
+      "Value creation and network effects",
+      "Human-AI Interaction and Future of Work",
+      "Human-AI collaboration and trust",
+      "Augmented decision-making and employee behavior",
+      "Evolving work practices",
+      "AI Appropriation across Industries",
+      "AI in healthcare, education, and agriculture",
+      "AI in finance, manufacturing, and logistics",
+      "AI in public services",
+      "AI for Sustainability and Inclusive Development",
+      "AI for environmental management and climate resilience",
+      "Digital inclusion and sustainable development",
+      "Resource efficiency",
+      "AI in Emerging Economies",
+      "Adoption challenges and institutional capabilities",
+      "Digital infrastructure constraints",
+      "Public value creation",
+      "Context-specific innovation opportunities"
+    ],
+    "description": {
+      "paragraphs": [
+        "Artificial Intelligence is transforming organizations and societies, but implementation faces challenges including algorithmic bias, transparency, privacy, security, and accountability issues. These challenges are particularly acute in emerging economies with limited digital infrastructure and institutional capacity. The special issue seeks Information Systems research examining AI as a socio-technical phenomenon within specific organizational and institutional contexts.",
+        "The issue focuses on understanding how AI governance influences adoption, how adoption translates into innovation and value, and how these outcomes differ across contexts. It welcomes theoretically grounded and empirically rigorous research using diverse methodologies. The issue particularly emphasizes emerging economies and encourages papers that challenge existing assumptions, explore underexamined areas, and avoid purely technical contributions without organizational or societal relevance."
+      ]
+    },
+    "tags": [
+      "artificial intelligence",
+      "ai governance",
+      "ai adoption",
+      "organizational innovation",
+      "emerging economies",
+      "responsible ai",
+      "human-ai collaboration",
+      "socio-technical systems"
+    ],
+    "editors": [
+      {
+        "name": "Bishal Dey Sarkar",
+        "affiliation": "Indian Institute of Management Bodh Gaya"
+      },
+      {
+        "name": "Arpan Kumar Kar",
+        "affiliation": "Indian Institute of Technology Delhi"
+      },
+      {
+        "name": "Vinita S. Sahay",
+        "affiliation": "Indian Institute of Management Bodh Gaya"
+      },
+      {
+        "name": "Amit Deokar",
+        "affiliation": "University of Massachusetts Lowell"
+      }
+    ],
+    "associate_editors": [
+      {
+        "name": "Rajiv Sabherwal",
+        "affiliation": "University of Arkansas"
+      }
+    ],
+    "dates": [
+      {
+        "date": "2027-08-15T12:00:00.000Z",
+        "description": "Full paper submission deadline",
+        "is_full_paper_submission_deadline": true
+      },
+      {
+        "date": "2027-12-15T12:00:00.000Z",
+        "description": "Notification of first-round reviews",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2028-04-15T12:00:00.000Z",
+        "description": "Revised manuscripts due",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2028-07-15T12:00:00.000Z",
+        "description": "Notification of second-round reviews",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2028-09-15T12:00:00.000Z",
+        "description": "Final versions due",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2028-12-15T12:00:00.000Z",
+        "description": "Expected publication",
+        "is_full_paper_submission_deadline": false
+      }
+    ],
+    "controle": {
+      "longueur": 972,
+      "tauxCopie": 0,
+      "relance": true,
+      "topicsTropLongs": 0
+    },
+    "active": true,
+    "pubDate": "2026-12-14T17:19:10.560Z"
+  },
+  {
     "journal": "Journal of Business Ethics",
     "abbreviation": "springer",
     "issn": "1573-0697",
@@ -13657,54 +13786,48 @@
     "abbreviation": "rimhe",
     "issn": "2260-5584",
     "metaTitle": "Intersectionnalité et GRH",
-    "url": "https://rimhe.com/uploaded/appel-a-publication-numero-special-intersectionnalite-et-grh.pdf",
+    "url": "https://rimhe.com/uploaded/appel-a-publication-numero-special-intersectionnalite-et-grh(1).pdf",
     "title": "Intersectionnalité et GRH",
     "slug": "rimhe-intersectionnalite-et-grh",
-    "contentHash": "e4451a441babafaf0cd7c48e38ee7cb0d4b9604d8baffa04c1b73abda0d6cce8",
+    "contentHash": "2d5696007c1d57cf3ecec780c301264637105c1283ba1c8b71d81b4d6763db7b",
     "topics": [
-      "Intersectionnalité et discrimination dans les organisations",
-      "Apports et limites du concept d'intersectionnalité pour les sciences de gestion et la GRH",
-      "Discrimination intersectionnelle et transparence des rémunérations",
-      "Enjeux des organisations modernes face à l'intersectionnalité"
+      "Discrimination intersectionnelle",
+      "Intersectionnalité en gestion des ressources humaines",
+      "Transparence des rémunérations",
+      "Concept intersectionnel en sciences de gestion"
     ],
     "description": {
       "paragraphs": [
-        "La RIMHE lance un numéro spécial consacré à l'intersectionnalité et à la gestion des ressources humaines, en réponse à l'introduction de la notion de discrimination intersectionnelle dans la directive européenne 2023/970 sur la transparence des rémunérations. Le dossier vise à explorer ce défi majeur auquel font face les organisations contemporaines.",
-        "L'objectif du numéro spécial est d'établir un bilan critique des apports et des limites du concept d'intersectionnalité, emprunté au droit et à la sociologie, pour l'analyse en sciences de gestion et en GRH. La revue accueille des articles de nature conceptuelle, empirique ou méthodologique sur ces thématiques."
+        "La RIMHE lance un numéro spécial explorant l'intersectionnalité dans la gestion des ressources humaines, en réponse à l'introduction de la notion de discrimination intersectionnelle par la directive européenne 2023/970 sur la transparence des rémunérations. L'objectif est d'examiner de manière critique comment ce concept, originaire du droit et de la sociologie, peut être appliqué aux sciences de gestion et à la GRH.",
+        "Le numéro spécial accueille des articles conceptuels, empiriques ou méthodologiques provenant de chercheurs intéressés par ces enjeux contemporains des organisations."
       ]
     },
     "tags": [
+      "gestion des ressources humaines",
       "intersectionnalité",
-      "grh",
       "discrimination",
-      "rémunération",
-      "gestion des ressources humaines"
+      "égalité"
     ],
     "editors": [
       {
         "name": "Sophia Belghiti-Mahut",
-        "affiliation": "RIMHE"
+        "affiliation": ":null"
       },
       {
         "name": "Anne-Françoise Bender",
-        "affiliation": "RIMHE"
+        "affiliation": ":null"
       },
       {
         "name": "Sana Henda",
-        "affiliation": "RIMHE"
+        "affiliation": ":null"
       },
       {
         "name": "Christine Naschberger",
-        "affiliation": "RIMHE"
+        "affiliation": ":null"
       }
     ],
     "associate_editors": [],
     "dates": [
-      {
-        "date": null,
-        "description": "Envoi de la 1ère version des textes complets",
-        "is_full_paper_submission_deadline": true
-      },
       {
         "date": null,
         "description": "Envoi de la 2ème version après relecture",
@@ -13714,10 +13837,21 @@
         "date": null,
         "description": "Acceptation finale",
         "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2027-01-31T12:00:00.000Z",
+        "description": "Envoi de la 1ère version des textes complets",
+        "is_full_paper_submission_deadline": true
       }
     ],
     "active": true,
-    "pubDate": "2026-09-07T13:38:15.604Z"
+    "pubDate": "2026-09-07T13:38:15.604Z",
+    "controle": {
+      "longueur": 586,
+      "tauxCopie": 0.0379746835443038,
+      "relance": false,
+      "topicsTropLongs": 0
+    }
   },
   {
     "journal": "Accounting Horizons",
@@ -33873,8 +34007,7 @@
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
-    },
-    "gracePeriod": "2026-12-23T10:45:09.200Z"
+    }
   },
   {
     "journal": "Human Resource Management Journal",
@@ -37201,7 +37334,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-12T16:45:57.264Z"
+    "pubDate": "2026-08-12T16:45:57.264Z",
+    "gracePeriod": "2027-01-13T17:19:10.560Z"
   },
   {
     "journal": "Systèmes d'information & management",
@@ -40553,32 +40687,33 @@
     "url": "https://link.springer.com/collections/aebjbihcdb",
     "title": "Digital Transformation and Service",
     "slug": "springer-topical-collection-on-digital-transformation-and-service",
-    "contentHash": "83b9c519bbbcf87e6fb134957e6b3201f94830b3d6d97a35acb01c241b5477f5",
+    "contentHash": "94e8d77c49115c8fb697772534f83088e233663877f0600cee0529fb96189102",
     "topics": [
       "Digital transformation",
       "Service systems and ecosystems",
-      "IT artifact design and application",
       "Value co-creation",
-      "Customer relations and service exchange",
-      "Digital platforms and data spaces",
+      "IT artifact design",
+      "Digital technologies and customer relations",
       "Smart service systems",
-      "Information technology in organizations",
+      "Platforms and data spaces",
       "Generative AI and large language models",
+      "Inter-organizational service networks",
       "Digital responsibility"
     ],
     "description": {
       "paragraphs": [
-        "This topical collection examines how digital technologies reshape organizational value creation through a service lens. The collection seeks research that integrates digital transformation and service perspectives within information systems, moving beyond surface-level claims to investigate how IT artifacts fundamentally enable, constrain, or transform service exchange and value co-creation across organizational boundaries, platforms, and ecosystems.",
-        "The collection welcomes diverse research methodologies including design science, qualitative studies, quantitative research, and literature reviews. Studies are particularly encouraged to examine real-world service scenarios in inter-organizational contexts such as service networks, digital platforms, and business ecosystems, with attention to how digital technologies shape customer relations, value propositions, and service delivery."
+        "This collection seeks research at the intersection of digital transformation and service within information systems, focusing on how organizations create and capture value through digital technologies across organizational boundaries and ecosystems. Submissions should identify meaningful research gaps and contribute to current IS conversations, particularly examining how IT artifacts enable and shape value co-creation.",
+        "The collection prioritizes papers that explicitly analyze IT artifacts rather than treating them as black boxes. Authors should explain how IT shapes digital transformation through customer relations, value propositions, or service exchange. Studies involving artificial intelligence must be theoretically grounded. Research may examine service systems at various levels and especially encourages real-world investigations of digital technologies in inter-organizational contexts such as platforms and data spaces."
       ]
     },
     "tags": [
       "digital transformation",
       "service systems",
-      "it artifacts",
-      "value co-creation",
-      "digital platforms",
-      "information systems"
+      "information systems",
+      "platforms",
+      "ecosystems",
+      "ai",
+      "value co-creation"
     ],
     "editors": [
       {
@@ -40596,6 +40731,10 @@
       {
         "name": "Lysanne Lessard",
         "affiliation": "University of Ottawa"
+      },
+      {
+        "name": "Antonia Meythaler",
+        "affiliation": "Leuphana University of Lüneburg"
       }
     ],
     "associate_editors": [],
@@ -40609,9 +40748,9 @@
     "active": true,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
-      "longueur": 892,
-      "tauxCopie": 0.049019607843137254,
-      "relance": false,
+      "longueur": 936,
+      "tauxCopie": 0.017543859649122806,
+      "relance": true,
       "topicsTropLongs": 0
     }
   },
@@ -57628,7 +57767,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2025-12-06T03:16:37.996Z",
     "issn": "2162-9730",
     "description": {
