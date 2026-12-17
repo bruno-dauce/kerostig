@@ -4,7 +4,7 @@
         <title>kerostig | Industrial Management &amp; Data Systems</title>
         <link>https://kerostig.org/journal/industrial-management-and-data-systems/</link>
         <description>Derniers appels à publications pour Industrial Management &amp; Data Systems.</description>
-        <lastBuildDate>Mon, 02 Nov 2026 09:28:17 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 14:53:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -15,43 +15,61 @@
         </image>
         <copyright>Notices : kerostig © 2026. Le texte des appels appartient à leurs éditeurs.</copyright>
         <item>
-            <title><![CDATA[Crossing Methodological Borders: Mixed-/Multi-Methods in Contemporary Industrial and Information Systems management]]></title>
-            <link>https://kerostig.org/call/emerald-crossing-methodological-borders-mixed-multi-methods-in-contemporary-industrial-and-information-systems-management/</link>
-            <guid>emerald-crossing-methodological-borders-mixed-multi-methods-in-contemporary-industrial-and-information-systems-management</guid>
-            <pubDate>Mon, 10 Aug 2026 23:47:12 GMT</pubDate>
+            <title><![CDATA[Sustainable Human-AI Collaboration with Generative AI in Intelligent Economy]]></title>
+            <link>https://kerostig.org/call/emerald-sustainable-human-ai-collaboration-with-generative-ai-in-intelligent-economy/</link>
+            <guid>emerald-sustainable-human-ai-collaboration-with-generative-ai-in-intelligent-economy</guid>
+            <pubDate>Thu, 17 Dec 2026 14:44:30 GMT</pubDate>
             <content:encoded><![CDATA[
 <div>
     
+        
+        <p><strong>Xusen Cheng</strong>, Renmin University of China</p>
+        
+        <p><strong>Alex Zarifis</strong>, University of Southampton</p>
+        
+        <p><strong>Xiaoping Zhang</strong>, Wuhan University of Technology</p>
+        
     
     
-    <p>As digital technologies increasingly transform industrial operations, integrating industrial management with information systems (IS/IT) research has become essential. Key domains such as supply chain resilience, digital innovation, and data-driven decision-making require methodological approaches that can address both technical complexity and organizational dynamics.</p>
     
-    <p>However, many existing studies still rely predominantly on either primary or secondary data, with relatively few exploring the benefits of strategically combining the two. Integrating primary data (e.g., surveys, interviews, experiments) with secondary data (e.g., ERP logs, platform analytics, archival datasets) enables deeper theory development by revealing both behavioral patterns and underlying mechanisms.</p>
+    <p>The intelligent economy represents an emerging phase of economic development characterized by the deep integration of artificial intelligence into business operations, innovation, and decision-making. Generative AI, powered by large language models and autonomous agents, enables human-AI collaboration where humans and AI systems work together toward shared objectives, fundamentally transforming organizational operations and workplace productivity.</p>
+    
+    <p>While generative AI offers significant benefits such as enhanced productivity and quality improvements, enabling humans to focus on complex problem-solving, it also introduces sustainability challenges. Concerns include erosion of professional expertise through over-reliance on AI systems, as well as issues related to accountability, transparency, privacy, and unequal access to AI capabilities.</p>
+    
+    <p>This special issue seeks theoretical and empirical research exploring how to establish sustainable models of human-AI collaboration and the implications of such collaboration for the future of the intelligent economy.</p>
     
     <p>
         Appel publié par Industrial Management &amp; Data Systems.
         
-        <a href="https://www.emerald.com/imds/calls-for-submissions/1768/Crossing-Methodological-Borders-Mixed-Multi?searchresult=1">Lire l'appel complet sur le site de l'éditeur</a>.
+        <a href="https://www.emerald.com/imds/calls-for-submissions/2225/Sustainable-Human-AI-Collaboration-with-Generative?searchresult=1">Voir l'appel sur le site de l'éditeur</a>.
         
-        <a href="https://kerostig.org/call/emerald-crossing-methodological-borders-mixed-multi-methods-in-contemporary-industrial-and-information-systems-management/">Fiche de l'appel sur kerostig</a>.
+        <a href="https://kerostig.org/call/emerald-sustainable-human-ai-collaboration-with-generative-ai-in-intelligent-economy/">Fiche de l'appel sur kerostig</a>.
     </p>
     
     <h2>Potential topics</h2>
     <ul>
         
-        <li>Mixed-/Multi-Method Designs in Digital Transformation and Process Innovation - Exploring methodological integration, trade-offs, and complementarities in examining technology-enabled changes in workflows, decision-making, and organizational processes.</li>
+        <li>Design of sustainable human-AI collaboration</li>
         
-        <li>Integrated Analytical Approaches to Supply Chain Innovation and Resilience - Applying mixed-/multi-method strategies to investigate logistics transformation, disruption management, and sustainable operations in volatile environments.</li>
+        <li>GAI-enabled innovation, ecosystems, and sustainable value creation</li>
         
-        <li>Human-AI Collaboration and Decision-Making Coevolution - Combining qualitative and quantitative methods to understand trust, cognition, and co-production dynamics in evolving human-AI systems.</li>
+        <li>Human expertise, skills, learning, and professional identity in the intelligent economy</li>
         
-        <li>Social Media, Digital Marketing, and E-Commerce Ecosystem - Utilizing mixed-/multi-method approaches to study online engagement, influencer strategies, consumer behavior, and brand reputation in digital platforms.</li>
+        <li>Governance, accountability, and audit in human-AI collaboration</li>
         
-        <li>Sustainability and Green IS through Methodological Pluralism - Investigating environmental performance, circular economy practices, and sustainable innovation through integrated technical, organizational, and social lenses.</li>
+        <li>Privacy, bias, inequality, and security in human-AI collaboration</li>
         
-        <li>Contextualized Adoption of Generative AI Technologies - Examining sector-specific adoption patterns, drivers, challenges, and impacts of GAI using comprehensive, multi-perspective research designs.</li>
+        <li>GAI-supported human productivity and creativity</li>
         
-        <li>Ethical, Educational, and Security Dimensions of AI - Addressing privacy, trust, risk, and AI literacy through mixed-/multi-method inquiries into responsible and secure use of AI in organizational and societal contexts.</li>
+        <li>Reskilling and job redesign in the GAI era</li>
+        
+        <li>Trust, risk, explainability, and reliability in human-AI collaboration</li>
+        
+        <li>The evolving roles of AI in human-AI collaboration</li>
+        
+        <li>Multi-agent human-AI collaboration and coordination</li>
+        
+        <li>Economic, social, organizational, and environmental outcomes of GAI adoption</li>
         
     </ul>
     
@@ -59,58 +77,9 @@
     <h2>Timeline</h2>
     <ul>
         
-        <li>April 2, 2026: Opening date for manuscript submissions</li>
+        <li>January 4, 2027: Opening date for manuscripts submissions</li>
         
-        <li>September 30, 2026: Closing date for manuscript submissions</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Immersive Technologies in Mobile Applications: Transforming Business Landscapes]]></title>
-            <link>https://kerostig.org/call/emerald-immersive-technologies-in-mobile-applications-transforming-business-landscapes/</link>
-            <guid>emerald-immersive-technologies-in-mobile-applications-transforming-business-landscapes</guid>
-            <pubDate>Mon, 10 Aug 2026 23:47:12 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>Immersive technologies—such as Virtual Reality (VR), Augmented Reality (AR), and Mixed Reality (MR)—are reshaping how businesses engage customers, deliver services, and create value. As these technologies mature and become more accessible through mobile applications, organizations across industries—including retail, tourism, entertainment, healthcare, and education—are exploring their service applications and strategic potential. Immersive technologies not only enhance user experience but also enable new business models, operational efficiencies, and competitive differentiation.</p>
-    
-    <p>
-        Appel publié par Industrial Management &amp; Data Systems.
-        
-        <a href="https://www.emerald.com/imds/calls-for-submissions/1753/Immersive-Technologies-in-Mobile-Applications?searchresult=1">Lire l'appel complet sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/emerald-immersive-technologies-in-mobile-applications-transforming-business-landscapes/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>User engagement and behaviour in immersive mobile applications</li>
-        
-        <li>Adoption and diffusion of immersive technologies in organizations</li>
-        
-        <li>Design principles for mobile immersive applications</li>
-        
-        <li>Business innovations enabled by immersive technologies across industries</li>
-        
-        <li>Ethical dimensions, accessibility challenges, and long-term societal impacts immersive mobile applications</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>February 1, 2026: Opening date for manuscript submissions</li>
-        
-        <li>September 30, 2026: Closing date for manuscript submissions</li>
+        <li>January 7, 2027: Closing date for manuscripts submission</li>
         
     </ul>
     

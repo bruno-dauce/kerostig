@@ -4,7 +4,7 @@
         <title>kerostig | Tag : healthcare</title>
         <link>https://kerostig.org/tag/healthcare/</link>
         <description>Derniers appels à publications avec le tag 'healthcare'.</description>
-        <lastBuildDate>Mon, 14 Dec 2026 17:19:47 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 14:53:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -115,11 +115,11 @@
     
     
     
-    <p>This special issue focuses on the integration of large language models and agentic AI systems in healthcare. The issue invites research on how these autonomous, reasoning-capable technologies can transform clinical practice, hospital operations, and healthcare management while promoting patient-centered care and sustainability.</p>
+    <p>This special issue addresses the integration of large language models and autonomous AI systems in healthcare, seeking research on how these technologies enhance patient care, clinical decision-making, operations, and governance while promoting sustainability.</p>
     
-    <p>Healthcare organizations increasingly deploy AI agents that combine perception of diverse clinical data with capabilities like planning, tool use, and collaboration to support clinicians, patients, researchers, and administrators. As adoption grows, rigorous evaluation and trustworthiness become critical to ensure these systems remain safe, auditable, and aligned with clinical standards.</p>
+    <p>Healthcare is transitioning to an agentic era where AI systems perform autonomous reasoning and multi-agent collaboration. These systems process diverse clinical inputs including electronic health records, medical imaging, and physiological signals, applying capabilities such as knowledge retrieval, planning, tool use, and coordination across clinicians, patients, and researchers.</p>
     
-    <p>The special issue welcomes original research articles, position papers, and validated case studies on both technical topics such as architectures and algorithms, and socio-technical topics including ethics, policy, and human factors across all stages of agentic AI deployment in healthcare.</p>
+    <p>The special issue welcomes original research articles, position papers, and validated case studies on design, deployment, evaluation, and governance of LLM-based and agentic AI systems. Both technical contributions and socio-technical approaches addressing ethics, policy, and human factors are in scope.</p>
     
     <p>
         Appel publié par Expert Systems.
@@ -158,7 +158,7 @@
     <h2>Timeline</h2>
     <ul>
         
-        <li>January 31, 2027: Submission deadline</li>
+        <li>April 30, 2027: Submission deadline</li>
         
     </ul>
     
@@ -320,9 +320,21 @@
             <content:encoded><![CDATA[
 <div>
     
+        
+        <p><strong>Anna Bastone</strong>, Università degli Studi di Napoli Parthenope</p>
+        
+        <p><strong>Lucija Mihotić</strong>, University of Zagreb</p>
+        
+        <p><strong>Yichuan Wang</strong>, Sheffield University Management School</p>
+        
+        <p><strong>Phil Cendoma</strong>, University of Alabama</p>
+        
     
     
-    <p>This Journal of Enterprise Information Management Special Issue seeks to understand Agentic Artificial Intelligence and Generative AI (GenAI) in healthcare, and how these technologies impact the governance, strategy, and value creation of healthcare organizations. In technological innovation, digital technologies are reconfiguring value creation processes and prompting organizations to develop new adaptive strategies. In healthcare, this transformation is driving the adoption of innovative solutions to enhance value for stakeholders while supporting more personalised, predictive, and preventive models of care. AI and GenAI are emerging as strategic levers for optimising resource allocation, supporting new care delivery paradigms, and accelerating research and development. The rapid emergence of Agentic AI systems introduces a further step in this transformation, with AI technologies moving from reactive tools towards semi-autonomous systems able to plan, coordinate and monitor actions across complex organizations.</p>
+    
+    <p>The special issue examines how agentic artificial intelligence and generative AI transform healthcare organizations, focusing on governance, strategy, and value creation. These technologies represent a shift from reactive tools to semi-autonomous systems capable of planning and monitoring actions. The issue emphasizes moving beyond technical performance to address implementation, accountability, and trustworthiness in clinical contexts.</p>
+    
+    <p>Healthcare organizations must deploy AI within highly regulated, data-intensive environments where balancing innovation with patient safety and human oversight is critical. The special issue invites contributions examining how health systems develop governance structures, capabilities, and evaluation practices to integrate these technologies responsibly while managing risks related to bias and accountability.</p>
     
     <p>
         Appel publié par Journal of Enterprise Information Management.
@@ -335,27 +347,27 @@
     <h2>Potential topics</h2>
     <ul>
         
-        <li>How are GenAI and Agentic AI reshaping clinical, administrative, and managerial workflows in healthcare organizations?</li>
+        <li>GenAI and Agentic AI reshaping clinical, administrative, and managerial workflows</li>
         
-        <li>How do healthcare organizations govern Agentic AI systems across care pathways?</li>
+        <li>Governance of Agentic AI systems across care pathways</li>
         
-        <li>What organizational capabilities are needed to move from experimental GenAI applications to integrated and scalable Agentic healthcare systems?</li>
+        <li>Organizational capabilities for integrated and scalable Agentic healthcare systems</li>
         
-        <li>How can healthcare organizations ensure meaningful human oversight when AI systems become more autonomous, proactive, and embedded in clinical or administrative processes?</li>
+        <li>Meaningful human oversight in autonomous AI systems</li>
         
-        <li>How do GenAI and agentic AI create, capture, or potentially destroy value for different healthcare stakeholders?</li>
+        <li>Value creation and capture for healthcare stakeholders</li>
         
-        <li>How do Agentic and GenAI systems transform healthcare knowledge management?</li>
+        <li>Healthcare knowledge management transformation</li>
         
-        <li>How can healthcare organizations evaluate and measure the clinical, organizational, economic, ethical, and societal value generated by GenAI and Agentic AI adoption?</li>
+        <li>Evaluation and measurement of AI-generated value</li>
         
-        <li>What governance mechanisms are needed to ensure accountability, transparency and regulatory compliance in AI-enabled healthcare organizations?</li>
+        <li>Governance mechanisms for accountability and regulatory compliance</li>
         
-        <li>How do GenAI and Agentic AI affect decision-making processes within healthcare organizations?</li>
+        <li>AI impact on healthcare decision-making processes</li>
         
-        <li>How can healthcare organizations manage risks related to automation bias, inequitable outcomes and over-reliance on AI?</li>
+        <li>Risk management in AI adoption</li>
         
-        <li>How do agentic AI and GenAI support healthcare system sustainability?</li>
+        <li>Healthcare system sustainability</li>
         
     </ul>
     

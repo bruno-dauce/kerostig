@@ -4,7 +4,7 @@
         <title>kerostig | Tag : generative ai</title>
         <link>https://kerostig.org/tag/generative-ai/</link>
         <description>Derniers appels à publications avec le tag 'generative ai'.</description>
-        <lastBuildDate>Mon, 14 Dec 2026 17:19:47 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 14:53:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -14,6 +14,79 @@
             <link>https://kerostig.org/tag/generative-ai/</link>
         </image>
         <copyright>Notices : kerostig © 2026. Le texte des appels appartient à leurs éditeurs.</copyright>
+        <item>
+            <title><![CDATA[Sustainable Human-AI Collaboration with Generative AI in Intelligent Economy]]></title>
+            <link>https://kerostig.org/call/emerald-sustainable-human-ai-collaboration-with-generative-ai-in-intelligent-economy/</link>
+            <guid>emerald-sustainable-human-ai-collaboration-with-generative-ai-in-intelligent-economy</guid>
+            <pubDate>Thu, 17 Dec 2026 14:44:30 GMT</pubDate>
+            <content:encoded><![CDATA[
+<div>
+    
+        
+        <p><strong>Xusen Cheng</strong>, Renmin University of China</p>
+        
+        <p><strong>Alex Zarifis</strong>, University of Southampton</p>
+        
+        <p><strong>Xiaoping Zhang</strong>, Wuhan University of Technology</p>
+        
+    
+    
+    
+    <p>The intelligent economy represents an emerging phase of economic development characterized by the deep integration of artificial intelligence into business operations, innovation, and decision-making. Generative AI, powered by large language models and autonomous agents, enables human-AI collaboration where humans and AI systems work together toward shared objectives, fundamentally transforming organizational operations and workplace productivity.</p>
+    
+    <p>While generative AI offers significant benefits such as enhanced productivity and quality improvements, enabling humans to focus on complex problem-solving, it also introduces sustainability challenges. Concerns include erosion of professional expertise through over-reliance on AI systems, as well as issues related to accountability, transparency, privacy, and unequal access to AI capabilities.</p>
+    
+    <p>This special issue seeks theoretical and empirical research exploring how to establish sustainable models of human-AI collaboration and the implications of such collaboration for the future of the intelligent economy.</p>
+    
+    <p>
+        Appel publié par Industrial Management &amp; Data Systems.
+        
+        <a href="https://www.emerald.com/imds/calls-for-submissions/2225/Sustainable-Human-AI-Collaboration-with-Generative?searchresult=1">Voir l'appel sur le site de l'éditeur</a>.
+        
+        <a href="https://kerostig.org/call/emerald-sustainable-human-ai-collaboration-with-generative-ai-in-intelligent-economy/">Fiche de l'appel sur kerostig</a>.
+    </p>
+    
+    <h2>Potential topics</h2>
+    <ul>
+        
+        <li>Design of sustainable human-AI collaboration</li>
+        
+        <li>GAI-enabled innovation, ecosystems, and sustainable value creation</li>
+        
+        <li>Human expertise, skills, learning, and professional identity in the intelligent economy</li>
+        
+        <li>Governance, accountability, and audit in human-AI collaboration</li>
+        
+        <li>Privacy, bias, inequality, and security in human-AI collaboration</li>
+        
+        <li>GAI-supported human productivity and creativity</li>
+        
+        <li>Reskilling and job redesign in the GAI era</li>
+        
+        <li>Trust, risk, explainability, and reliability in human-AI collaboration</li>
+        
+        <li>The evolving roles of AI in human-AI collaboration</li>
+        
+        <li>Multi-agent human-AI collaboration and coordination</li>
+        
+        <li>Economic, social, organizational, and environmental outcomes of GAI adoption</li>
+        
+    </ul>
+    
+    
+    <h2>Timeline</h2>
+    <ul>
+        
+        <li>January 4, 2027: Opening date for manuscripts submissions</li>
+        
+        <li>January 7, 2027: Closing date for manuscripts submission</li>
+        
+    </ul>
+    
+    
+</div>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Researching with Generative AI: Empirical Experiences, Methodological Lessons, and Best Practices]]></title>
             <link>https://kerostig.org/call/wiley-researching-with-generative-ai-empirical-experiences-methodological-lessons-and-best-practices/</link>
@@ -959,9 +1032,21 @@
             <content:encoded><![CDATA[
 <div>
     
+        
+        <p><strong>Anna Bastone</strong>, Università degli Studi di Napoli Parthenope</p>
+        
+        <p><strong>Lucija Mihotić</strong>, University of Zagreb</p>
+        
+        <p><strong>Yichuan Wang</strong>, Sheffield University Management School</p>
+        
+        <p><strong>Phil Cendoma</strong>, University of Alabama</p>
+        
     
     
-    <p>This Journal of Enterprise Information Management Special Issue seeks to understand Agentic Artificial Intelligence and Generative AI (GenAI) in healthcare, and how these technologies impact the governance, strategy, and value creation of healthcare organizations. In technological innovation, digital technologies are reconfiguring value creation processes and prompting organizations to develop new adaptive strategies. In healthcare, this transformation is driving the adoption of innovative solutions to enhance value for stakeholders while supporting more personalised, predictive, and preventive models of care. AI and GenAI are emerging as strategic levers for optimising resource allocation, supporting new care delivery paradigms, and accelerating research and development. The rapid emergence of Agentic AI systems introduces a further step in this transformation, with AI technologies moving from reactive tools towards semi-autonomous systems able to plan, coordinate and monitor actions across complex organizations.</p>
+    
+    <p>The special issue examines how agentic artificial intelligence and generative AI transform healthcare organizations, focusing on governance, strategy, and value creation. These technologies represent a shift from reactive tools to semi-autonomous systems capable of planning and monitoring actions. The issue emphasizes moving beyond technical performance to address implementation, accountability, and trustworthiness in clinical contexts.</p>
+    
+    <p>Healthcare organizations must deploy AI within highly regulated, data-intensive environments where balancing innovation with patient safety and human oversight is critical. The special issue invites contributions examining how health systems develop governance structures, capabilities, and evaluation practices to integrate these technologies responsibly while managing risks related to bias and accountability.</p>
     
     <p>
         Appel publié par Journal of Enterprise Information Management.
@@ -974,27 +1059,27 @@
     <h2>Potential topics</h2>
     <ul>
         
-        <li>How are GenAI and Agentic AI reshaping clinical, administrative, and managerial workflows in healthcare organizations?</li>
+        <li>GenAI and Agentic AI reshaping clinical, administrative, and managerial workflows</li>
         
-        <li>How do healthcare organizations govern Agentic AI systems across care pathways?</li>
+        <li>Governance of Agentic AI systems across care pathways</li>
         
-        <li>What organizational capabilities are needed to move from experimental GenAI applications to integrated and scalable Agentic healthcare systems?</li>
+        <li>Organizational capabilities for integrated and scalable Agentic healthcare systems</li>
         
-        <li>How can healthcare organizations ensure meaningful human oversight when AI systems become more autonomous, proactive, and embedded in clinical or administrative processes?</li>
+        <li>Meaningful human oversight in autonomous AI systems</li>
         
-        <li>How do GenAI and agentic AI create, capture, or potentially destroy value for different healthcare stakeholders?</li>
+        <li>Value creation and capture for healthcare stakeholders</li>
         
-        <li>How do Agentic and GenAI systems transform healthcare knowledge management?</li>
+        <li>Healthcare knowledge management transformation</li>
         
-        <li>How can healthcare organizations evaluate and measure the clinical, organizational, economic, ethical, and societal value generated by GenAI and Agentic AI adoption?</li>
+        <li>Evaluation and measurement of AI-generated value</li>
         
-        <li>What governance mechanisms are needed to ensure accountability, transparency and regulatory compliance in AI-enabled healthcare organizations?</li>
+        <li>Governance mechanisms for accountability and regulatory compliance</li>
         
-        <li>How do GenAI and Agentic AI affect decision-making processes within healthcare organizations?</li>
+        <li>AI impact on healthcare decision-making processes</li>
         
-        <li>How can healthcare organizations manage risks related to automation bias, inequitable outcomes and over-reliance on AI?</li>
+        <li>Risk management in AI adoption</li>
         
-        <li>How do agentic AI and GenAI support healthcare system sustainability?</li>
+        <li>Healthcare system sustainability</li>
         
     </ul>
     
