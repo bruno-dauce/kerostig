@@ -76,7 +76,7 @@ qu'une fois ses liens retirés un à un.
 - 21 décembre 2026 : sitemap lastmod fondé sur le contenu (PR n°59),
   garde-fou worktree Windows (PR n°60). Reste : chantier 9
   (dateModification) pour affiner les dates des appels et des tags.
-- 22 décembre 2026 : chantier 9 fait (`dateModification` posée par
+- 21 décembre 2026 : chantier 9 fait (`dateModification` posée par
   `diffChecker.mjs` dans la branche « même slug, hash différent », avec
   quatre tests : appel nouveau, inchangé, modifié, ancien hash `reset:`).
   Deux règles qui en découlent :
