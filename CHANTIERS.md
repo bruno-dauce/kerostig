@@ -43,6 +43,15 @@ la regarder à la main.
    lundi est normale, pas un incident : ces six ne tournent jamais en
    CI. JAIS, lui, tourne en CI : une alerte `jais` est à traiter.
 
+**Retirer un worktree Git (garde-fou, Windows)** : sous Windows, avant tout
+`git worktree remove`, vérifier la présence de junctions dans le dossier
+(`dir /AL /S`) et les retirer avec `rmdir` sans suivre leur cible.
+Leçon du 2026-12-21 : `git worktree remove` sur un worktree a vidé le
+`node_modules` du dépôt principal, très probablement en suivant une junction
+du worktree (le dossier était déjà retiré, la cause n'a pas pu être vérifiée).
+Le dossier a été restauré par `npm ci`. Le retrait d'un worktree ne se fait donc
+qu'une fois ses liens retirés un à un.
+
 ## Fait (2026-09-28)
 
 - Priorité 1 (doublons) : bug de slug instable corrigé, cartes de
