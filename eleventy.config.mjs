@@ -248,6 +248,27 @@ export default async function (eleventyConfig) {
                 return va - vb;
             });
     });
+
+    // Appels clos d'une discipline, les plus recents d'abord (echeance de
+    // soumission decroissante). Meme jointure que appelsDeLaDiscipline, par la
+    // revue (ISSN -> code FNEGE), et meme critere de cloture que la fiche revue
+    // (appelsArchivesDeLaRevue) : un appel est archive quand appelAffichable
+    // dit non. Renvoie {total, appels} ; appels est tronque a `limite`, le total
+    // sert a dire combien d'appels la liste ne montre pas. Chaque entree porte
+    // la revue, pour que la ligne dise de quelle revue vient l'appel.
+    eleventyConfig.addFilter("appelsArchivesDeLaDiscipline", function (allCalls, journals, code, limite = 20) {
+        if (!allCalls || !journals || !code) return { total: 0, appels: [] };
+        const ts = (call) => {
+            const t = Date.parse(echeanceSoumission(call.dates) || "");
+            return Number.isNaN(t) ? -Infinity : t;
+        };
+        const clos = allCalls
+            .filter((call) => !appelAffichable(call))
+            .map((call) => ({ call, revue: trouverRevueDeLAppel(journals, call) }))
+            .filter(({ revue }) => revue && revue.discipline_code === code)
+            .sort((a, b) => ts(b.call) - ts(a.call));
+        return { total: clos.length, appels: clos.slice(0, limite) };
+    });
     // --- fin pages discipline -------------------------------------------------
 
     // Revues effectivement couvertes par un scraper actif (scrapers/journals/*.mjs).
@@ -435,7 +456,6 @@ export default async function (eleventyConfig) {
             // Le texte de l'appel (titre, description, sujets) est repris tel
             // quel de l'editeur, donc en anglais, meme si la page est en francais.
             inLanguage: "en",
-            isAccessibleForFree: true,
             audience: { "@type": "Audience", audienceType: AUDIENCE_KEROSTIG },
         };
 
@@ -508,6 +528,9 @@ export default async function (eleventyConfig) {
         if (issns.length) periodique.issn = issns;
         if (revue.editeur) periodique.publisher = { "@type": "Organization", name: revue.editeur };
         if (nomDiscipline) periodique.genre = nomDiscipline;
+        // Seule la presence au DOAJ etablit l'acces ouvert. Ni valeur par defaut
+        // ni « false » : une revue absente du DOAJ peut etre hybride.
+        if (revue.acces_ouvert && revue.acces_ouvert.dans_doaj === true) periodique.isAccessibleForFree = true;
         if (revue.metriques && Array.isArray(revue.metriques.thematiques) && revue.metriques.thematiques.length) {
             periodique.about = revue.metriques.thematiques.map((t) => ({ "@type": "Thing", name: t }));
         }
@@ -713,6 +736,18 @@ export default async function (eleventyConfig) {
         return calls.filter(appelAffichable);
     });
 
+    // Plus grande valeur d'un champ numerique dans une liste d'objets : sert a
+    // mettre a l'echelle le graphique d'evolution de la fiche revue (Nunjucks ne
+    // laisse pas un set dans une boucle sortir de celle-ci).
+    eleventyConfig.addFilter("maximumDe", function (liste, champ) {
+        return (liste || []).reduce((m, x) => Math.max(m, Number(x && x[champ]) || 0), 0);
+    });
+
+    // Entier avec separateur de milliers a la francaise (6 350 et non 6350).
+    eleventyConfig.addFilter("nombreFr", function (n) {
+        return Number.isFinite(Number(n)) && n !== null ? new Intl.NumberFormat("fr-FR").format(Number(n)) : "";
+    });
+
     // Seuil d'indexation d'une page tag, en nombre d'appels reellement affiches.
     //
     // Sur les 1266 pages tag generees, 226 n'affichent aucun appel (leur unique
@@ -838,6 +873,18 @@ export default async function (eleventyConfig) {
         // que soit la source de la date (appel, dernier commit, horloge du clone).
         return enIso(plafonner(t));
     });
+
+    // Retire les espaces et l'indentation entre les balises d'une carte d'appel.
+    // Limite aux cartes, pas applique a toute la sortie : le x-data de main.html
+    // contient des commentaires « // » dans un attribut, que replier les retours a la
+    // ligne mettrait en commentaire. Les cartes n'ont ni script, ni <pre>.
+    eleventyConfig.addPairedShortcode("compact", (contenu) => contenu.replace(/\s+/g, " ").replace(/> </g, "><").trim());
+
+    // Disciplines pour le filtre de l'accueil : code, nom et slug seulement. La
+    // description (introduction de la page discipline) n'y sert a rien et pesait
+    // 7,5 Ko d'attributs echappes dans le HTML de l'accueil.
+    eleventyConfig.addFilter("disciplinesPourFiltre", (liste) =>
+        (liste || []).map(({ code, nom, slug }) => ({ code, nom, slug })));
 
     eleventyConfig.addShortcode("currentYear", () => `${new Date().getFullYear()}`);
 

@@ -4,7 +4,7 @@
         <title>kerostig | Tag : large language models</title>
         <link>https://kerostig.org/tag/large-language-models/</link>
         <description>Derniers appels à publications avec le tag 'large language models'.</description>
-        <lastBuildDate>Mon, 19 Oct 2026 07:50:56 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:51:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -14,6 +14,77 @@
             <link>https://kerostig.org/tag/large-language-models/</link>
         </image>
         <copyright>Notices : kerostig © 2026. Le texte des appels appartient à leurs éditeurs.</copyright>
+        <item>
+            <title><![CDATA[Multimodal Large Language Models and Agentic AI in Transportation]]></title>
+            <link>https://kerostig.org/call/wiley-multimodal-large-language-models-and-agentic-ai-in-transportation/</link>
+            <guid>wiley-multimodal-large-language-models-and-agentic-ai-in-transportation</guid>
+            <pubDate>Sat, 07 Nov 2026 20:20:55 GMT</pubDate>
+            <content:encoded><![CDATA[
+<div>
+    
+        
+        <p><strong>Yuhuan Lu</strong>, Macao Polytechnic University</p>
+        
+        <p><strong>Yuanfang Zhu</strong>, Nagoya University</p>
+        
+        <p><strong>Jun Zhuang</strong>, Boise State University</p>
+        
+        <p><strong>Guoqiang Mao</strong>, Southeast University</p>
+        
+    
+    
+    
+    <p>This special issue addresses how multimodal large language models and agentic AI are transforming transportation systems. By combining language understanding with visual, spatial, and sensor data, these technologies enable more intelligent autonomous driving, traffic management, and mobility services. The focus is on advancing safety, efficiency, accessibility, and sustainability across transportation networks.</p>
+    
+    <p>The issue tackles key challenges in deploying these systems in transportation, including grounding language in real traffic scenes, handling diverse sensor inputs, generalizing across different cities and conditions, and ensuring trustworthy decision-making in safety-critical scenarios. Submissions should connect foundational AI methods to rigorous evaluation and real-world transportation outcomes.</p>
+    
+    <p>The special issue welcomes research on architectures, algorithms, datasets, benchmarks, and deployment of multimodal and LLM-based systems across autonomous driving, traffic prediction, infrastructure coordination, public transit, and freight logistics. Research addressing safety, fairness, privacy, human oversight, and sustainability in transportation AI is also welcomed.</p>
+    
+    <p>
+        Appel publié par Expert Systems.
+        
+        <a href="https://onlinelibrary.wiley.com/page/journal/14680394/call-for-papers/si-2026-001331">Voir l'appel sur le site de l'éditeur</a>.
+        
+        <a href="https://kerostig.org/call/wiley-multimodal-large-language-models-and-agentic-ai-in-transportation/">Fiche de l'appel sur kerostig</a>.
+    </p>
+    
+    <h2>Potential topics</h2>
+    <ul>
+        
+        <li>Multimodal Foundation Models for Transportation</li>
+        
+        <li>Transportation-Focused LLMs and Knowledge-Grounded Reasoning</li>
+        
+        <li>Vision-Language-Action Models for Connected and Automated Driving</li>
+        
+        <li>Multimodal Traffic Perception and Situation Understanding</li>
+        
+        <li>Agentic AI and Multi-Agent Transportation Intelligence</li>
+        
+        <li>Traffic Forecasting and Mobility Demand Modeling</li>
+        
+        <li>Transportation Operations, Logistics, and Mobility Services</li>
+        
+        <li>Digital Twins, Simulation, and Generative Traffic Modeling</li>
+        
+        <li>Evaluation, Robustness, Safety, and Explainability</li>
+        
+        <li>Responsible, Human-Centered, and Sustainable Transportation AI</li>
+        
+    </ul>
+    
+    
+    <h2>Timeline</h2>
+    <ul>
+        
+        <li>May 31, 2027: Submission deadline</li>
+        
+    </ul>
+    
+    
+</div>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Physical Machine Learning and Large Language Models for Remote Sensing and Earth Observation]]></title>
             <link>https://kerostig.org/call/wiley-physical-machine-learning-and-large-language-models-for-remote-sensing-and-earth-observation/</link>
@@ -299,53 +370,59 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Knowledge-enhanced Large Language Models for Web Information Systems in Health and Education]]></title>
-            <link>https://kerostig.org/call/emerald-knowledge-enhanced-large-language-models-for-web-information-systems-in-health-and-education/</link>
-            <guid>emerald-knowledge-enhanced-large-language-models-for-web-information-systems-in-health-and-education</guid>
-            <pubDate>Sun, 06 Sep 2026 09:51:06 GMT</pubDate>
+            <title><![CDATA[LLMs and Agentic AI in Healthcare]]></title>
+            <link>https://kerostig.org/call/wiley-llms-and-agentic-ai-in-healthcare/</link>
+            <guid>wiley-llms-and-agentic-ai-in-healthcare</guid>
+            <pubDate>Sun, 13 Sep 2026 16:20:55 GMT</pubDate>
             <content:encoded><![CDATA[
 <div>
     
         
-        <p><strong>Weimin Li</strong>, Shanghai University</p>
+        <p><strong>Malek Masmoudi</strong>, University of Sharjah</p>
+        
+        <p><strong>Patrick Siarry</strong>, Université Paris-Est Créteil</p>
+        
+        <p><strong>Omar Tujjar</strong>, International Society of Medical AI (ISMAI)</p>
         
     
     
     
-    <p>Healthcare and education systems increasingly rely on complex, knowledge-intensive web platforms generating large-scale heterogeneous data. While Large Language Models excel at natural language understanding and human-computer interaction, directly applying general-purpose LLMs to these domains faces significant challenges including factual accuracy, lack of domain knowledge representation, and insufficient interpretability needed for sensitive applications.</p>
+    <p>This special issue addresses the integration of large language models and autonomous AI systems in healthcare, seeking research on how these technologies enhance patient care, clinical decision-making, operations, and governance while promoting sustainability.</p>
     
-    <p>Knowledge-enhanced LLMs address these limitations by incorporating structured knowledge, Web semantics, and multimodal representations into language models. This approach improves reliability, explainability, and controllability while enabling better integration with existing system components such as data retrieval and information management modules. The special issue seeks high-quality research on theoretical models, methods, frameworks, and applications of knowledge-enhanced LLMs specifically designed for healthcare and education web services.</p>
+    <p>Healthcare is transitioning to an agentic era where AI systems perform autonomous reasoning and multi-agent collaboration. These systems process diverse clinical inputs including electronic health records, medical imaging, and physiological signals, applying capabilities such as knowledge retrieval, planning, tool use, and coordination across clinicians, patients, and researchers.</p>
+    
+    <p>The special issue welcomes original research articles, position papers, and validated case studies on design, deployment, evaluation, and governance of LLM-based and agentic AI systems. Both technical contributions and socio-technical approaches addressing ethics, policy, and human factors are in scope.</p>
     
     <p>
-        Appel publié par International Journal of Web Information Systems.
+        Appel publié par Expert Systems.
         
-        <a href="https://www.emerald.com/ijwis/calls-for-submissions/1638/Knowledge-enhanced-Large-Language-Models-for-Web?searchresult=1">Voir l'appel sur le site de l'éditeur</a>.
+        <a href="https://onlinelibrary.wiley.com/page/journal/14680394/homepage/call-for-papers/si-2026-001060">Voir l'appel sur le site de l'éditeur</a>.
         
-        <a href="https://kerostig.org/call/emerald-knowledge-enhanced-large-language-models-for-web-information-systems-in-health-and-education/">Fiche de l'appel sur kerostig</a>.
+        <a href="https://kerostig.org/call/wiley-llms-and-agentic-ai-in-healthcare/">Fiche de l'appel sur kerostig</a>.
     </p>
     
     <h2>Potential topics</h2>
     <ul>
         
-        <li>Knowledge-enhanced LLM architectures for Web information systems</li>
+        <li>Foundations, Architectures, and Frameworks for Agentic AI in Healthcare</li>
         
-        <li>Knowledge graphs, ontologies, and Web semantics for LLM reasoning and generation</li>
+        <li>LLM-Based Clinical Decision Support and Diagnostic Reasoning</li>
         
-        <li>Retrieval-augmented generation for Web-based health and education services</li>
+        <li>Multi-Agent Systems and Collaborative Healthcare Intelligence</li>
         
-        <li>Web knowledge mining, information extraction, and knowledge integration for LLM-based systems</li>
+        <li>Multimodal Perception in Healthcare Agents</li>
         
-        <li>Multimodal knowledge representation and fusion for health and learning applications on the Web</li>
+        <li>Patient-Centered Agents and Digital Health Engagement</li>
         
-        <li>Trustworthy, explainable, and privacy-preserving LLMs for sensitive Web environments</li>
+        <li>Robotic and Computer-Assisted Surgery with Agentic AI</li>
         
-        <li>LLM-enhanced medical information retrieval, health question answering, and decision support</li>
+        <li>Healthcare Operations, Administration, and Workflow Automation</li>
         
-        <li>LLM-enhanced personalized learning, intelligent tutoring, automated assessment, and learning feedback</li>
+        <li>Drug Discovery, Biomedical Research, and Clinical Trials</li>
         
-        <li>Agentic LLMs and AI agents for Web-based health and education service management</li>
+        <li>Evaluation, Safety, Trust, and Explainability of Healthcare Agents</li>
         
-        <li>Benchmarks, datasets, evaluation metrics, and real-world applications of knowledge-enhanced LLMs in Web information systems</li>
+        <li>Ethics, Regulation, Governance, and Sustainable AI Deployment</li>
         
     </ul>
     
@@ -353,119 +430,7 @@
     <h2>Timeline</h2>
     <ul>
         
-        <li>October 1, 2026: Closing date for abstract submissions</li>
-        
-        <li>November 1, 2026: Closing date for manuscript submissions</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Large Language Models (LLMs) for Tourism and Tourists]]></title>
-            <link>https://kerostig.org/call/elsevier-joint-special-issue-call-for-papers-large-language-models-llms-for-tourism-and-tourists/</link>
-            <guid>elsevier-joint-special-issue-call-for-papers-large-language-models-llms-for-tourism-and-tourists</guid>
-            <pubDate>Tue, 11 Aug 2026 10:27:21 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>This special issue invites submissions exploring the applications, implications, and innovations of Large Language Models (LLMs) in the tourism industry and for enhancing tourist experiences. The rapidly evolving landscape of artificial intelligence presents unprecedented opportunities and challenges for tourism stakeholders, from destination management organizations to hospitality providers to individual travelers.</p>
-    
-    <p>
-        Appel publié par Annals of Tourism Research.
-        
-        <a href="https://www.sciencedirect.com/special-issue/326025/joint-special-issue-call-for-papers-large-language-models-llms-for-tourism-and-tourists">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-joint-special-issue-call-for-papers-large-language-models-llms-for-tourism-and-tourists/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Applications of LLMs in tourism management and operations</li>
-        
-        <li>LLMs for personalized tourist experiences and recommendations</li>
-        
-        <li>Natural language processing applications in tourism marketing</li>
-        
-        <li>LLMs for tourism chatbots and customer service</li>
-        
-        <li>Language translation and communication in tourism contexts</li>
-        
-        <li>LLMs for travel planning and itinerary generation</li>
-        
-        <li>Sentiment analysis and tourist feedback analysis using LLMs</li>
-        
-        <li>LLMs for tourism research and data analysis</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>August 31, 2026: Full paper submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Large Language Models (LLMs) for Tourism and Tourists]]></title>
-            <link>https://kerostig.org/call/elsevier-joint-special-issue-call-for-papers-large-language-models-llms-for-tourism-and-tourists-2/</link>
-            <guid>elsevier-joint-special-issue-call-for-papers-large-language-models-llms-for-tourism-and-tourists-2</guid>
-            <pubDate>Tue, 11 Aug 2026 10:27:21 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>This special issue focuses on the applications and implications of Large Language Models (LLMs) in the tourism sector. We invite research exploring how LLMs can enhance tourist experiences, improve tourism service delivery, and support both tourism businesses and individual travelers. The issue welcomes empirical studies, theoretical frameworks, case studies, and critical analyses of LLM technologies in tourism contexts.</p>
-    
-    <p>
-        Appel publié par Information Processing &amp; Management.
-        
-        <a href="https://www.sciencedirect.com/special-issue/326025/joint-special-issue-call-for-papers-large-language-models-llms-for-tourism-and-tourists">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-joint-special-issue-call-for-papers-large-language-models-llms-for-tourism-and-tourists-2/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Applications of LLMs in tourism industry</li>
-        
-        <li>LLMs for personalized tourist recommendations</li>
-        
-        <li>Natural language processing for tourism content</li>
-        
-        <li>Chatbots and virtual assistants in tourism</li>
-        
-        <li>Tourist information retrieval using LLMs</li>
-        
-        <li>Language translation for tourism</li>
-        
-        <li>Sentiment analysis of tourist reviews</li>
-        
-        <li>LLM-based travel planning and itinerary generation</li>
-        
-        <li>Multilingual tourism communication</li>
-        
-        <li>AI ethics in tourism applications</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>August 31, 2026: Submission deadline</li>
+        <li>April 30, 2027: Submission deadline</li>
         
     </ul>
     
@@ -555,146 +520,6 @@
     <ul>
         
         <li>March 31, 2027: Full paper submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Generative AI and LLM in financial modelling and applications]]></title>
-            <link>https://kerostig.org/call/tandf-generative-ai-and-llm-in-financial-modelling-and-applications/</link>
-            <guid>tandf-generative-ai-and-llm-in-financial-modelling-and-applications</guid>
-            <pubDate>Tue, 11 Aug 2026 00:55:16 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Steve Yang</strong>, Stevens Institute of Technology</p>
-        
-        <p><strong>Jing Chen</strong>, Cardiff University</p>
-        
-        <p><strong>Aparna Gupta</strong>, Rensselaer Polytechnic Institute</p>
-        
-        <p><strong>Zachary Feinstein</strong>, Stevens Institute of Technology</p>
-        
-        <p><strong>William Knottenbelt</strong>, Imperial College</p>
-        
-    
-    
-    
-    <p>
-        Appel publié par The European Journal of Finance.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/generative-ai-llm-financial-risk-modeling/">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-generative-ai-and-llm-in-financial-modelling-and-applications/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Asset pricing models using Generative AI and LLMs</li>
-        
-        <li>Financial intermediation applications of AI technologies</li>
-        
-        <li>Generative AI applications in financial markets and investment analysis</li>
-        
-        <li>Behavioral finance research incorporating LLM insights</li>
-        
-        <li>Banking sector applications of Generative AI</li>
-        
-        <li>Accounting and auditing with LLM technologies</li>
-        
-        <li>Insurance industry applications of AI and LLMs</li>
-        
-        <li>Ethical implications of Generative AI in finance</li>
-        
-        <li>Financial inclusion benefits through AI/LLM innovations</li>
-        
-        <li>Regulatory and policy changes driven by Generative AI</li>
-        
-        <li>Data generation and analysis using LLMs in finance</li>
-        
-        <li>Risk management with Generative AI and LLMs</li>
-        
-        <li>Natural language processing applications in finance</li>
-        
-        <li>Information processing improvements through FinBERT and similar models</li>
-        
-        <li>Data privacy concerns in AI-driven finance</li>
-        
-        <li>Regulatory challenges of Generative AI in financial systems</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>September 15, 2026: Manuscript deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[The Agentic Supply Chain: Entering a new era in AI in Supply Chain Management]]></title>
-            <link>https://kerostig.org/call/tandf-the-agentic-supply-chain-entering-a-new-era-in-ai-in-supply-chain-management/</link>
-            <guid>tandf-the-agentic-supply-chain-entering-a-new-era-in-ai-in-supply-chain-management</guid>
-            <pubDate>Tue, 11 Aug 2026 00:55:16 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Alexandra Brintrup</strong>, University of Cambridge</p>
-        
-        <p><strong>Thomas Choi</strong>, Arizona State University</p>
-        
-        <p><strong>George Huang</strong>, Hong Kong Polytechnic University</p>
-        
-        <p><strong>Dmitry Ivanov</strong>, Berlin School of Economics and Law</p>
-        
-    
-    
-    
-    <p>Recent advances in agentic Large Language Models have created new opportunities for autonomous decision-making in supply chains. This special issue seeks to advance rigorous research on how these AI agents can transform supply chain management by integrating perspectives from operations, AI, complexity science, and industrial engineering. While multi-agent systems have been studied for years, recent LLM breakthroughs now enable more flexible, scalable, and practical implementations that major corporations and technology providers are already exploring.</p>
-    
-    <p>The special issue welcomes diverse research methodologies including technical solutions, modeling, empirical studies, and experimental work with practical implications. Topics span from using agentic systems for optimization and forecasting to managing risks, designing interorganizational coordination systems, and addressing technical and governance challenges such as trustworthiness, safety, and performance evaluation.</p>
-    
-    <p>
-        Appel publié par International Journal of Production Research.
-        
-        <a href="https://think.taylorandfrancis.com/special_issues/agentic-supply-chain/">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/tandf-the-agentic-supply-chain-entering-a-new-era-in-ai-in-supply-chain-management/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Discourse on utilising agentic systems for complex scenarios in supply chain management: Risk and disruption management, logistics and supply chain optimisation, transportation routes, inventory management, quality control, demand forecasting, and warehouse planning and location, and cash flow predictions</li>
-        
-        <li>Supply network design with agentic technology: Supplier relationship configurations, agentic digital twins to simulate inventory flows, sustainability implications across the supply chain, circular supply chains, supply chain visibility, and supply chain financing</li>
-        
-        <li>Interorganisational agentic systems: Effective multi-agent negotiation and coordination, the design of mediative and persuasive agentic systems, preservation of organisational privacy during multi-agent communication</li>
-        
-        <li>Hybrid systems: Integration of agentic systems with blockchain, IoT, Omniverse, and traditional multi-agent systems</li>
-        
-        <li>Emergence and Complexity: Unintended consequences of agentic deployment at the system scale, governance, trustworthiness and safety, centralised versus decentralised control, human-in-the-loop agentic systems</li>
-        
-        <li>Technical challenges: Performance evaluation, efficient task division, ablation analysis and back testing, sensitivity analysis, agentic architectures operating in high uncertainty environments, long-term horizon reasoning, overcoming hallucinations</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>September 30, 2026: Manuscript deadline</li>
         
     </ul>
     

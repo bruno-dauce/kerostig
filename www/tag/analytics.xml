@@ -4,7 +4,7 @@
         <title>kerostig | Tag : analytics</title>
         <link>https://kerostig.org/tag/analytics/</link>
         <description>Derniers appels à publications avec le tag 'analytics'.</description>
-        <lastBuildDate>Mon, 19 Oct 2026 07:50:56 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:51:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -34,9 +34,9 @@
     
     
     
-    <p>This special section seeks to publish research that bridges data science and operations research, emphasizing both theoretical advances and practical organizational applications. The focus extends beyond technical innovation to address how analytics creates measurable value within organizations and drives necessary organizational change.</p>
+    <p>This special section seeks papers advancing both theoretical foundations and practical applications of data science and predictive analytics. The focus extends beyond technique description to demonstrate how methods create organizational value and potentially drive organizational change needed for effective implementation.</p>
     
-    <p>The collection invites contributions exploring the intersection of OR and analytics across multiple dimensions: ethical and governance considerations in data usage, challenges of applying OR techniques to big data and distributed systems, organizational barriers to analytics adoption, data quality and validation methods for large datasets, and the role of visualization and soft OR techniques in supporting data-driven decision making.</p>
+    <p>The section bridges operations research and analytics by examining how OR disciplines and data science techniques address contemporary organizational challenges. Topics of interest include ethical data handling and governance, applications of optimization to large-scale datasets, adoption barriers in organizations, data quality assessment, and integration of visualization and problem-structuring approaches in analytics projects.</p>
     
     <p>
         Appel publié par Annals of Operations Research.
@@ -49,15 +49,25 @@
     <h2>Potential topics</h2>
     <ul>
         
-        <li>Ethics and governance issues in analytics: How should data be obtained? What are the ethical implications of using applications of analytics to influence behavior?</li>
+        <li>Ethics and governance in analytics</li>
         
-        <li>Big data and analytics: What are the limitations and applications of optimization and other OR techniques to large datasets? What are the challenges for applications of OR methods within distributed systems? What is the possibility that OR models could in fact be the producers of big data, e.g., large-scale simulation models? What new methods/models in response to big data, e.g., sentiment mining, can be adopted by OR?</li>
+        <li>Big data and analytics</li>
         
-        <li>Organizational issues in analytics adoption: What are the issues facing organizations trying to adopt analytics? What is the role of real-time applications of OR in organizations?</li>
+        <li>Organizational issues in analytics adoption</li>
         
-        <li>Data quality and analytics: What methods can be used for hypothesis testing and model validation in large datasets? How can unstructured data be used effectively in OR models? What is the role of multi-methodology in business analytics? What opportunities do open data present for the OR discipline?</li>
+        <li>Data quality and analytics</li>
         
-        <li>Analytics and decision support: How can data visualization techniques be used across the breadth of OR? What role do problem structuring and &quot;soft&quot; OR techniques play in analytics and big data projects?</li>
+        <li>Analytics and decision support</li>
+        
+        <li>Predictive analytics</li>
+        
+        <li>Optimization techniques</li>
+        
+        <li>Data visualization</li>
+        
+        <li>Problem structuring</li>
+        
+        <li>Soft OR techniques</li>
         
     </ul>
     

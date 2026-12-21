@@ -4,7 +4,7 @@
         <title>kerostig | Tag : agentic ai</title>
         <link>https://kerostig.org/tag/agentic-ai/</link>
         <description>Derniers appels à publications avec le tag 'agentic ai'.</description>
-        <lastBuildDate>Mon, 19 Oct 2026 07:50:56 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:51:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -14,6 +14,77 @@
             <link>https://kerostig.org/tag/agentic-ai/</link>
         </image>
         <copyright>Notices : kerostig © 2026. Le texte des appels appartient à leurs éditeurs.</copyright>
+        <item>
+            <title><![CDATA[Multimodal Large Language Models and Agentic AI in Transportation]]></title>
+            <link>https://kerostig.org/call/wiley-multimodal-large-language-models-and-agentic-ai-in-transportation/</link>
+            <guid>wiley-multimodal-large-language-models-and-agentic-ai-in-transportation</guid>
+            <pubDate>Sat, 07 Nov 2026 20:20:55 GMT</pubDate>
+            <content:encoded><![CDATA[
+<div>
+    
+        
+        <p><strong>Yuhuan Lu</strong>, Macao Polytechnic University</p>
+        
+        <p><strong>Yuanfang Zhu</strong>, Nagoya University</p>
+        
+        <p><strong>Jun Zhuang</strong>, Boise State University</p>
+        
+        <p><strong>Guoqiang Mao</strong>, Southeast University</p>
+        
+    
+    
+    
+    <p>This special issue addresses how multimodal large language models and agentic AI are transforming transportation systems. By combining language understanding with visual, spatial, and sensor data, these technologies enable more intelligent autonomous driving, traffic management, and mobility services. The focus is on advancing safety, efficiency, accessibility, and sustainability across transportation networks.</p>
+    
+    <p>The issue tackles key challenges in deploying these systems in transportation, including grounding language in real traffic scenes, handling diverse sensor inputs, generalizing across different cities and conditions, and ensuring trustworthy decision-making in safety-critical scenarios. Submissions should connect foundational AI methods to rigorous evaluation and real-world transportation outcomes.</p>
+    
+    <p>The special issue welcomes research on architectures, algorithms, datasets, benchmarks, and deployment of multimodal and LLM-based systems across autonomous driving, traffic prediction, infrastructure coordination, public transit, and freight logistics. Research addressing safety, fairness, privacy, human oversight, and sustainability in transportation AI is also welcomed.</p>
+    
+    <p>
+        Appel publié par Expert Systems.
+        
+        <a href="https://onlinelibrary.wiley.com/page/journal/14680394/call-for-papers/si-2026-001331">Voir l'appel sur le site de l'éditeur</a>.
+        
+        <a href="https://kerostig.org/call/wiley-multimodal-large-language-models-and-agentic-ai-in-transportation/">Fiche de l'appel sur kerostig</a>.
+    </p>
+    
+    <h2>Potential topics</h2>
+    <ul>
+        
+        <li>Multimodal Foundation Models for Transportation</li>
+        
+        <li>Transportation-Focused LLMs and Knowledge-Grounded Reasoning</li>
+        
+        <li>Vision-Language-Action Models for Connected and Automated Driving</li>
+        
+        <li>Multimodal Traffic Perception and Situation Understanding</li>
+        
+        <li>Agentic AI and Multi-Agent Transportation Intelligence</li>
+        
+        <li>Traffic Forecasting and Mobility Demand Modeling</li>
+        
+        <li>Transportation Operations, Logistics, and Mobility Services</li>
+        
+        <li>Digital Twins, Simulation, and Generative Traffic Modeling</li>
+        
+        <li>Evaluation, Robustness, Safety, and Explainability</li>
+        
+        <li>Responsible, Human-Centered, and Sustainable Transportation AI</li>
+        
+    </ul>
+    
+    
+    <h2>Timeline</h2>
+    <ul>
+        
+        <li>May 31, 2027: Submission deadline</li>
+        
+    </ul>
+    
+    
+</div>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Agentic AI and Entrepreneurship: Bright and Dark Sides Across the Venture Cycle]]></title>
             <link>https://kerostig.org/call/emerald-agentic-ai-and-entrepreneurship-bright-and-dark-sides-across-the-venture-cycle/</link>
@@ -102,59 +173,59 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Agentic AI in Education: Artificial Agency and the Social-Cognitive Dynamics of Learning]]></title>
-            <link>https://kerostig.org/call/wiley-agentic-ai-in-education-artificial-agency-and-the-social-cognitive-dynamics-of-learning/</link>
-            <guid>wiley-agentic-ai-in-education-artificial-agency-and-the-social-cognitive-dynamics-of-learning</guid>
-            <pubDate>Sun, 27 Sep 2026 11:46:29 GMT</pubDate>
+            <title><![CDATA[LLMs and Agentic AI in Healthcare]]></title>
+            <link>https://kerostig.org/call/wiley-llms-and-agentic-ai-in-healthcare/</link>
+            <guid>wiley-llms-and-agentic-ai-in-healthcare</guid>
+            <pubDate>Sun, 13 Sep 2026 16:20:55 GMT</pubDate>
             <content:encoded><![CDATA[
 <div>
     
         
-        <p><strong>Lixiang Yan</strong>, Tsinghua University</p>
+        <p><strong>Malek Masmoudi</strong>, University of Sharjah</p>
         
-        <p><strong>Yizhou Fan</strong>, Peking University</p>
+        <p><strong>Patrick Siarry</strong>, Université Paris-Est Créteil</p>
         
-        <p><strong>Yueqiao Jin</strong>, Monash University</p>
-        
-        <p><strong>Nancy Law</strong>, University of Hong Kong</p>
-        
-        <p><strong>Yu Zhang</strong>, Tsinghua University</p>
-        
-        <p><strong>Xibin Han</strong>, Tsinghua University</p>
+        <p><strong>Omar Tujjar</strong>, International Society of Medical AI (ISMAI)</p>
         
     
     
     
-    <p>This special section examines agentic AI in education, defined as computational systems exhibiting interactivity, bounded autonomy, and adaptability within human-defined objectives. Unlike reactive AI tutoring systems or prompt-based generative AI tools, agentic AI initiates action, sustains participation, and maintains functional roles through persistent memory and task decomposition. The shift toward such systems reconfigures how epistemic labour and coordination are distributed within learning communities, affecting learners&#39; perceptions of agency, shared regulation, and collaborative reasoning.</p>
+    <p>This special issue addresses the integration of large language models and autonomous AI systems in healthcare, seeking research on how these technologies enhance patient care, clinical decision-making, operations, and governance while promoting sustainability.</p>
     
-    <p>The section welcomes empirical and conceptually grounded studies exploring how agentic AI reshapes learner perceptions, teacher roles, epistemic labour, and social-cognitive dynamics. Particular emphasis is placed on understanding when artificial agency supports productive learning versus constraining learner autonomy, examining this across diverse educational contexts, learner populations, and cultural settings. Contributions addressing governance, responsibility, equity, and methodological innovation are encouraged.</p>
+    <p>Healthcare is transitioning to an agentic era where AI systems perform autonomous reasoning and multi-agent collaboration. These systems process diverse clinical inputs including electronic health records, medical imaging, and physiological signals, applying capabilities such as knowledge retrieval, planning, tool use, and coordination across clinicians, patients, and researchers.</p>
+    
+    <p>The special issue welcomes original research articles, position papers, and validated case studies on design, deployment, evaluation, and governance of LLM-based and agentic AI systems. Both technical contributions and socio-technical approaches addressing ethics, policy, and human factors are in scope.</p>
     
     <p>
-        Appel publié par British Journal of Educational Technology.
+        Appel publié par Expert Systems.
         
-        <a href="https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/homepage/call-for-papers/si-2026-000285">Lire l'appel complet sur le site de l'éditeur</a>.
+        <a href="https://onlinelibrary.wiley.com/page/journal/14680394/homepage/call-for-papers/si-2026-001060">Voir l'appel sur le site de l'éditeur</a>.
         
-        <a href="https://kerostig.org/call/wiley-agentic-ai-in-education-artificial-agency-and-the-social-cognitive-dynamics-of-learning/">Fiche de l'appel sur kerostig</a>.
+        <a href="https://kerostig.org/call/wiley-llms-and-agentic-ai-in-healthcare/">Fiche de l'appel sur kerostig</a>.
     </p>
     
     <h2>Potential topics</h2>
     <ul>
         
-        <li>Conceptualising Agentic AI as Artificial Agency in Education: Frameworks and models that define agentic AI explicitly in terms of interactivity, bounded autonomy, and adaptability, and that clarify boundaries between agentic AI, generative AI assistants, and reactive AIED systems.</li>
+        <li>Foundations, Architectures, and Frameworks for Agentic AI in Healthcare</li>
         
-        <li>Learner and Teacher Perceptions of Artificial Agency: Empirical investigations of how learners and educators interpret AI initiative, persistence, and role adoption, and how these perceptions shape trust, attribution of intent, responsibility, and participation in learning activities.</li>
+        <li>LLM-Based Clinical Decision Support and Diagnostic Reasoning</li>
         
-        <li>Epistemic Labour and Initiative Redistribution: Studies examining how agentic AI redistributes epistemic labour within individual or collaborative learning, including effects on problem framing, task coordination, evaluation, and decision-making when AI initiates actions rather than responding to prompts.</li>
+        <li>Multi-Agent Systems and Collaborative Healthcare Intelligence</li>
         
-        <li>Regulation, Coordination, and Social-Cognitive Dynamics: Analyses of how agentic AI influences self-regulation, co-regulation, and shared regulation, particularly in group settings where AI adopts persistent roles that shape interactional norms, turn-taking, and closure of inquiry.</li>
+        <li>Multimodal Perception in Healthcare Agents</li>
         
-        <li>Temporal Persistence and Path Dependence in Learning Processes: Research that captures how agentic AI&#39;s sustained participation and memory create path-dependent learning trajectories, including benefits for coherence and risks of early framing effects or cascading errors.</li>
+        <li>Patient-Centered Agents and Digital Health Engagement</li>
         
-        <li>Identity Inference, Social Presence, and Responsibility: Empirical work on how proactive AI behaviour affects identity inference and social presence in cue-lean environments, and how responsibility and accountability are negotiated when learning actions originate from artificial agents.</li>
+        <li>Robotic and Computer-Assisted Surgery with Agentic AI</li>
         
-        <li>Methodological Approaches for Studying Artificial Agency: Methodological contributions that advance the measurement of artificial agency and its effects, including multimodal analyses, process-level modelling, and designs that distinguish agentic participation from tool-based assistance.</li>
+        <li>Healthcare Operations, Administration, and Workflow Automation</li>
         
-        <li>Governance and Educational Implications of Agentic AI: Analyses addressing accountability, transparency, and institutional responsibility when agentic AI functions as a collaborator, coordinator, or evaluator in educational settings.</li>
+        <li>Drug Discovery, Biomedical Research, and Clinical Trials</li>
+        
+        <li>Evaluation, Safety, Trust, and Explainability of Healthcare Agents</li>
+        
+        <li>Ethics, Regulation, Governance, and Sustainable AI Deployment</li>
         
     </ul>
     
@@ -162,13 +233,7 @@
     <h2>Timeline</h2>
     <ul>
         
-        <li>August 1, 2026: Abstract submission deadline</li>
-        
-        <li>October 28, 2026: Full manuscript submission deadline</li>
-        
-        <li>March 15, 2027: Final manuscript acceptances</li>
-        
-        <li>May 1, 2027: Issue publication online</li>
+        <li>April 30, 2027: Submission deadline</li>
         
     </ul>
     
@@ -486,9 +551,21 @@
             <content:encoded><![CDATA[
 <div>
     
+        
+        <p><strong>Anna Bastone</strong>, Università degli Studi di Napoli Parthenope</p>
+        
+        <p><strong>Lucija Mihotić</strong>, University of Zagreb</p>
+        
+        <p><strong>Yichuan Wang</strong>, Sheffield University Management School</p>
+        
+        <p><strong>Phil Cendoma</strong>, University of Alabama</p>
+        
     
     
-    <p>This Journal of Enterprise Information Management Special Issue seeks to understand Agentic Artificial Intelligence and Generative AI (GenAI) in healthcare, and how these technologies impact the governance, strategy, and value creation of healthcare organizations. In technological innovation, digital technologies are reconfiguring value creation processes and prompting organizations to develop new adaptive strategies. In healthcare, this transformation is driving the adoption of innovative solutions to enhance value for stakeholders while supporting more personalised, predictive, and preventive models of care. AI and GenAI are emerging as strategic levers for optimising resource allocation, supporting new care delivery paradigms, and accelerating research and development. The rapid emergence of Agentic AI systems introduces a further step in this transformation, with AI technologies moving from reactive tools towards semi-autonomous systems able to plan, coordinate and monitor actions across complex organizations.</p>
+    
+    <p>The special issue examines how agentic artificial intelligence and generative AI transform healthcare organizations, focusing on governance, strategy, and value creation. These technologies represent a shift from reactive tools to semi-autonomous systems capable of planning and monitoring actions. The issue emphasizes moving beyond technical performance to address implementation, accountability, and trustworthiness in clinical contexts.</p>
+    
+    <p>Healthcare organizations must deploy AI within highly regulated, data-intensive environments where balancing innovation with patient safety and human oversight is critical. The special issue invites contributions examining how health systems develop governance structures, capabilities, and evaluation practices to integrate these technologies responsibly while managing risks related to bias and accountability.</p>
     
     <p>
         Appel publié par Journal of Enterprise Information Management.
@@ -501,27 +578,27 @@
     <h2>Potential topics</h2>
     <ul>
         
-        <li>How are GenAI and Agentic AI reshaping clinical, administrative, and managerial workflows in healthcare organizations?</li>
+        <li>GenAI and Agentic AI reshaping clinical, administrative, and managerial workflows</li>
         
-        <li>How do healthcare organizations govern Agentic AI systems across care pathways?</li>
+        <li>Governance of Agentic AI systems across care pathways</li>
         
-        <li>What organizational capabilities are needed to move from experimental GenAI applications to integrated and scalable Agentic healthcare systems?</li>
+        <li>Organizational capabilities for integrated and scalable Agentic healthcare systems</li>
         
-        <li>How can healthcare organizations ensure meaningful human oversight when AI systems become more autonomous, proactive, and embedded in clinical or administrative processes?</li>
+        <li>Meaningful human oversight in autonomous AI systems</li>
         
-        <li>How do GenAI and agentic AI create, capture, or potentially destroy value for different healthcare stakeholders?</li>
+        <li>Value creation and capture for healthcare stakeholders</li>
         
-        <li>How do Agentic and GenAI systems transform healthcare knowledge management?</li>
+        <li>Healthcare knowledge management transformation</li>
         
-        <li>How can healthcare organizations evaluate and measure the clinical, organizational, economic, ethical, and societal value generated by GenAI and Agentic AI adoption?</li>
+        <li>Evaluation and measurement of AI-generated value</li>
         
-        <li>What governance mechanisms are needed to ensure accountability, transparency and regulatory compliance in AI-enabled healthcare organizations?</li>
+        <li>Governance mechanisms for accountability and regulatory compliance</li>
         
-        <li>How do GenAI and Agentic AI affect decision-making processes within healthcare organizations?</li>
+        <li>AI impact on healthcare decision-making processes</li>
         
-        <li>How can healthcare organizations manage risks related to automation bias, inequitable outcomes and over-reliance on AI?</li>
+        <li>Risk management in AI adoption</li>
         
-        <li>How do agentic AI and GenAI support healthcare system sustainability?</li>
+        <li>Healthcare system sustainability</li>
         
     </ul>
     
@@ -532,77 +609,6 @@
         <li>January 1, 2027: Opening date for manuscript submissions</li>
         
         <li>June 30, 2027: Closing date for manuscript submissions</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Agentic Artificial Intelligence Across Organizational Functions and Practices]]></title>
-            <link>https://kerostig.org/call/emerald-agentic-artificial-intelligence-across-organizational-functions-and-practices/</link>
-            <guid>emerald-agentic-artificial-intelligence-across-organizational-functions-and-practices</guid>
-            <pubDate>Mon, 10 Aug 2026 23:47:12 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Asha Thomas</strong>, Wrocław University of Science and Technology</p>
-        
-        <p><strong>Moreno Frau</strong>, Corvinus University of Budapest</p>
-        
-        <p><strong>Dominyka Venciūtė</strong>, ISM University of Management and Economics</p>
-        
-    
-    
-    
-    <p>Across contemporary organizations, advances in artificial intelligence (AI) are transforming AI from a discrete technological resource into a systemic organizational capability that actively shapes decision-making, business model innovation, and competitive advantage. Traditionally, AI interfaces have largely been reactive, responding to human prompts and predefined inputs. The emergence of Agentic Artificial Intelligence represents a fundamental shift, as agentic systems are designed to operate with increasing autonomy, enabling goal-driven planning, workflow orchestration, coordination across systems, and machine-initiated action with limited human intervention.</p>
-    
-    <p>
-        Appel publié par Journal of Enterprise Information Management.
-        
-        <a href="https://www.emerald.com/jeim/calls-for-submissions/1801/Agentic-Artificial-Intelligence-Across?searchresult=1">Lire l'appel complet sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/emerald-agentic-artificial-intelligence-across-organizational-functions-and-practices/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>How does Agentic AI enable new forms of value creation, capture, and measurement in organizations? Under what conditions can agentic systems also lead to value co-destruction or unintended negative outcomes due to misaligned autonomy, resource integration, or decision logic?</li>
-        
-        <li>How do organizations design governance, accountability, trust, and regulatory compliance mechanisms for Agentic AI systems operating with increasing autonomy? What challenges arise when human oversight is limited or distributed across functions?</li>
-        
-        <li>How do ethical considerations, responsibility, and moral agency evolve when AI systems act as semi-autonomous organizational actors rather than decision-support tools?</li>
-        
-        <li>How does Agentic AI reshape business process redesign, orchestration, and automation across organizational functions such as marketing, human resource management, operations, finance, and customer engagement?</li>
-        
-        <li>In what ways is artificial intelligence becoming normalized within organizational and marketing practice, shifting from experimental adoption to routinized, AI-embedded decision-making and workflows?</li>
-        
-        <li>How does Agentic AI influence workforce transformation, the future of work, and human resource management practices, including recruitment, performance evaluation, learning, and employee autonomy?</li>
-        
-        <li>How does the adoption of Agentic AI differ across organizational contexts, such as small and medium-sized enterprises versus large corporations, and what factors shape successful implementation and impact?</li>
-        
-        <li>How do emotional, relational, and interactional dynamics shape human–AI engagement in Agentic AI–driven sales, marketing, and customer experience contexts?</li>
-        
-        <li>How can human–AI collaboration and human-in-the-loop design be sustained when AI systems increasingly initiate actions, coordinate tasks, and learn autonomously?</li>
-        
-        <li>How do multi-agent systems, coordination mechanisms, and organizational architectures evolve as multiple human and artificial agents interact within complex socio-technical environments?</li>
-        
-        <li>How can existing theories of agency, organizational learning, and socio-technical systems be extended or reconfigured to explain machine agency and autonomous action in Agentic AI–enabled organizations?</li>
-        
-        <li>How does Agentic AI transform knowledge management, organizational learning, and decision support by enabling systems that not only retrieve and integrate knowledge but also reason, adapt, and act upon it?</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>March 1, 2026: Opening date for manuscript submissions</li>
-        
-        <li>September 30, 2026: Closing date for manuscript submissions</li>
         
     </ul>
     

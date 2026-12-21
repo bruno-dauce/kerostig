@@ -4,7 +4,7 @@
         <title>kerostig | Tag : clinical decision support</title>
         <link>https://kerostig.org/tag/clinical-decision-support/</link>
         <description>Derniers appels à publications avec le tag 'clinical decision support'.</description>
-        <lastBuildDate>Mon, 19 Oct 2026 07:50:56 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:51:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -32,11 +32,11 @@
     
     
     
-    <p>This special issue focuses on the integration of large language models and agentic AI systems in healthcare. The issue invites research on how these autonomous, reasoning-capable technologies can transform clinical practice, hospital operations, and healthcare management while promoting patient-centered care and sustainability.</p>
+    <p>This special issue addresses the integration of large language models and autonomous AI systems in healthcare, seeking research on how these technologies enhance patient care, clinical decision-making, operations, and governance while promoting sustainability.</p>
     
-    <p>Healthcare organizations increasingly deploy AI agents that combine perception of diverse clinical data with capabilities like planning, tool use, and collaboration to support clinicians, patients, researchers, and administrators. As adoption grows, rigorous evaluation and trustworthiness become critical to ensure these systems remain safe, auditable, and aligned with clinical standards.</p>
+    <p>Healthcare is transitioning to an agentic era where AI systems perform autonomous reasoning and multi-agent collaboration. These systems process diverse clinical inputs including electronic health records, medical imaging, and physiological signals, applying capabilities such as knowledge retrieval, planning, tool use, and coordination across clinicians, patients, and researchers.</p>
     
-    <p>The special issue welcomes original research articles, position papers, and validated case studies on both technical topics such as architectures and algorithms, and socio-technical topics including ethics, policy, and human factors across all stages of agentic AI deployment in healthcare.</p>
+    <p>The special issue welcomes original research articles, position papers, and validated case studies on design, deployment, evaluation, and governance of LLM-based and agentic AI systems. Both technical contributions and socio-technical approaches addressing ethics, policy, and human factors are in scope.</p>
     
     <p>
         Appel publié par Expert Systems.
@@ -75,7 +75,7 @@
     <h2>Timeline</h2>
     <ul>
         
-        <li>January 31, 2027: Submission deadline</li>
+        <li>April 30, 2027: Submission deadline</li>
         
     </ul>
     

@@ -4,7 +4,7 @@
         <title>kerostig | Tag : value co-creation</title>
         <link>https://kerostig.org/tag/value-co-creation/</link>
         <description>Derniers appels à publications avec le tag 'value co-creation'.</description>
-        <lastBuildDate>Mon, 19 Oct 2026 07:50:56 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:51:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -15,6 +15,77 @@
         </image>
         <copyright>Notices : kerostig © 2026. Le texte des appels appartient à leurs éditeurs.</copyright>
         <item>
+            <title><![CDATA[Digital Transformation and Service]]></title>
+            <link>https://kerostig.org/call/springer-topical-collection-on-digital-transformation-and-service/</link>
+            <guid>springer-topical-collection-on-digital-transformation-and-service</guid>
+            <pubDate>Tue, 11 Aug 2026 21:25:02 GMT</pubDate>
+            <content:encoded><![CDATA[
+<div>
+    
+        
+        <p><strong>Christian Bartelheimer</strong>, University of Göttingen</p>
+        
+        <p><strong>Daniel Beverungen</strong>, Paderborn University</p>
+        
+        <p><strong>Sara Hofmann</strong>, University of Agder</p>
+        
+        <p><strong>Lysanne Lessard</strong>, University of Ottawa</p>
+        
+        <p><strong>Antonia Meythaler</strong>, Leuphana University of Lüneburg</p>
+        
+    
+    
+    
+    <p>This collection seeks research at the intersection of digital transformation and service within information systems, focusing on how organizations create and capture value through digital technologies across organizational boundaries and ecosystems. Submissions should identify meaningful research gaps and contribute to current IS conversations, particularly examining how IT artifacts enable and shape value co-creation.</p>
+    
+    <p>The collection prioritizes papers that explicitly analyze IT artifacts rather than treating them as black boxes. Authors should explain how IT shapes digital transformation through customer relations, value propositions, or service exchange. Studies involving artificial intelligence must be theoretically grounded. Research may examine service systems at various levels and especially encourages real-world investigations of digital technologies in inter-organizational contexts such as platforms and data spaces.</p>
+    
+    <p>
+        Appel publié par Electronic Markets.
+        
+        <a href="https://link.springer.com/collections/aebjbihcdb">Voir l'appel sur le site de l'éditeur</a>.
+        
+        <a href="https://kerostig.org/call/springer-topical-collection-on-digital-transformation-and-service/">Fiche de l'appel sur kerostig</a>.
+    </p>
+    
+    <h2>Potential topics</h2>
+    <ul>
+        
+        <li>Digital transformation</li>
+        
+        <li>Service systems and ecosystems</li>
+        
+        <li>Value co-creation</li>
+        
+        <li>IT artifact design</li>
+        
+        <li>Digital technologies and customer relations</li>
+        
+        <li>Smart service systems</li>
+        
+        <li>Platforms and data spaces</li>
+        
+        <li>Generative AI and large language models</li>
+        
+        <li>Inter-organizational service networks</li>
+        
+        <li>Digital responsibility</li>
+        
+    </ul>
+    
+    
+    <h2>Timeline</h2>
+    <ul>
+        
+        <li>Invalid DateTime: Submission deadline</li>
+        
+    </ul>
+    
+    
+</div>
+]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[Service research in the digital era]]></title>
             <link>https://kerostig.org/call/springer-topical-collection-on-service-research-in-the-digital-era/</link>
             <guid>springer-topical-collection-on-service-research-in-the-digital-era</guid>
@@ -22,13 +93,21 @@
             <content:encoded><![CDATA[
 <div>
     
+        
+        <p><strong>Cristina Mele</strong>, University of Naples Federico II</p>
+        
+        <p><strong>Francesco Polese</strong>, University of Salerno</p>
+        
+        <p><strong>Jim Spohrer</strong>, International Society of Service Innovation Professionals</p>
+        
+        <p><strong>Bård Tronvoll</strong>, Karlstad University</p>
+        
     
     
-    <p>Digital transformation is reshaping how services are conceptualized and delivered across business and society. Technological advances including artificial intelligence, augmented reality, the internet of Things, and blockchain are fundamentally changing value co-creation dynamics between human and non-human actors, requiring service research to evolve and adapt to these new realities.</p>
     
-    <p>Markets can be understood as service ecosystems where diverse actors collaborate to create value through various institutional arrangements. Technological adoption generates both opportunities and challenges that stimulate market emergence, transformation, and the development of new service platforms, creating rich possibilities for research across multiple dimensions.</p>
+    <p>Digital transformation has fundamentally reshaped business and society, creating new opportunities for service research. The collection explores how technological advances including artificial intelligence, augmented reality, internet of Things, blockchain, and automation enable value co-creation and market transformation. Service research conceptualizations must adapt to reflect the increasing role of technology in shaping how companies, communities, and societies function.</p>
     
-    <p>This collection welcomes original research exploring how digital technologies enable and shape service systems, market dynamics, and value co-creation. The journal invites conceptual, qualitative, and quantitative contributions, including case studies and position papers that examine service research within the digital era across diverse industry contexts.</p>
+    <p>Markets can be understood as service ecosystems where multiple actors—both human and non-human—engage in value co-creation. Technological adoption generates opportunities for market emergence, market shaping, and institutional change, while also presenting challenges that continually transform service contexts. This collection invites research examining how technology influences service dynamics across diverse industry settings and market structures.</p>
     
     <p>
         Appel publié par Electronic Markets.
@@ -55,7 +134,7 @@
         
         <li>Business models to manage networks and service systems</li>
         
-        <li>Emergence and institutionalization in service ecosystems</li>
+        <li>Emergence and institutionalization in service eco-systems</li>
         
         <li>Application of service-dominant logic to networks and markets</li>
         

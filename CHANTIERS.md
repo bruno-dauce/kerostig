@@ -18,6 +18,16 @@ Depuis la racine, sous Windows, Chrome doit rester ouvert pendant la
 collecte. Voir le README pour le détail des étapes et l'option
 `--reverifier-wiley`.
 
+Une ligne `[ALERTE] [emerald] ... appel(s) preserves ...` signale des
+pages de détail Emerald illisibles (challenge Cloudflare non franchi),
+pas une chute de la liste : les appels de ces revues restent actifs et
+inchangés en base. Si la même revue revient d'une semaine à l'autre,
+la regarder à la main.
+
+`scrapers/journals/wileyChemins.json` est un cache de revérification
+(7 jours), réécrit à chaque lancement manuel : le voir modifié dans
+`git status` est normal.
+
 **Si la collecte hebdomadaire (CI) échoue** :
 1. Les données déjà collectées et passées par le modèle sont
    committées et poussées quand même (`if: always()` dans le
@@ -49,6 +59,11 @@ collecte. Voir le README pour le détail des étapes et l'option
 - Garde-fou de longueur sur les topics (100 caractères) — PR #21.
 - Libellés d'interface traduits, redirection rétroactive du doublon
   Elsevier du 2026-08-23 — PR #22.
+- Correctif Emerald (2026-11-07) : un appel dont la page de détail est
+  illisible est préservé en base (actif, inchangé) au lieu d'être
+  désactivé ; le run manuel du 2026-11-07 en avait désactivé 13 à tort
+  — PR #55. Validé en conditions réelles le 2026-11-07 : 2 appels
+  préservés sur 244, aucun désactivé à tort.
 
 ## En attente, dans l'ordre
 
@@ -173,6 +188,25 @@ partir d'une classification aussi juste que possible) :
 ### 7. Plus tard, sans urgence
 
 - Suite de tests et test de fumée en CI.
+- Emerald : deuxième passage de reprise sur les pages de détail
+  bloquées par Cloudflare, pour lire ce que le premier passage a
+  manqué (aujourd'hui elles sont seulement préservées en base).
+- Emerald : la page de liste a été bloquée par Cloudflare une fois, le
+  2026-11-07, gérée par le gel de `diffChecker`. Si cela se reproduit,
+  traiter le blocage de la liste comme un chantier à part.
+- Flux RSS réécrits en entier à chaque collecte, car `lastBuildDate`
+  change à chaque génération (environ 2000 fichiers par commit) : ne les
+  réécrire que si leur contenu change.
+- Wiley : un échec de lecture d'une page de revue a désactivé 2 appels à
+  tort le 2026-11-07 (`wiley-board-dynamics-in-complex-times` et
+  `wiley-organizing-truth-in-an-age-of-polarization-and-artificial-intelligence`),
+  réactivés par un second passage. Wiley préserve les appels quand une
+  page de détail échoue, mais pas quand une page de revue entière charge
+  mal ou se vide : même défaut que celui corrigé pour Emerald, à traiter
+  à part.
+- Vérifier la page de *International Transactions in Operational
+  Research* : le contenu lu au scraping semble appartenir à une autre
+  revue (*Children & Society*).
 - Renormalisation CRLF (`git add --renormalize .`), quand aucune PR
   n'est ouverte.
 - Horodatage Mir@bel dans l'attribution.
@@ -212,3 +246,57 @@ coût d'extraction minuscule), avec tests dans `diffChecker.test.mjs` : appel
 nouveau (pas de `dateModification`), appel inchangé (date intacte), appel
 modifié (date posée, `pubDate` conservé). `scrapers/lastmodSitemap.mjs` lit déjà
 ce champ s'il existe.
+
+### 10. Casse des noms de revue
+
+Constat du 2026-10-20 : des fiches affichent un nom en minuscules, par exemple
+« Advances in strategic management », « Harvard business review », « Finance
+research letters », alors que le nom officiel est en casse de titre. Ne pas
+corriger maintenant ; à regarder :
+
+- **Origine : OpenAlex, pas le fichier FNEGE.** Le classement FNEGE est en
+  capitales. `titre` de `journals.json` vaut `nom_openalex` (`display_name`
+  d'OpenAlex, cf. `enrichir-revues.mjs`, `titre_source: "openalex"`) pour 876
+  revues sur 885 ; le titre FNEGE n'est repris que pour 9. La casse en minuscules
+  est donc celle d'OpenAlex.
+- **Ampleur (heuristique : la moitié au moins des mots significatifs en
+  minuscules) : 41 revues sur 885.** Pour ces 41, `nom_openalex` du CSV enrichi
+  est identique au titre, minuscules comprises.
+- **`nom_openalex` ne peut pas servir à normaliser** : il est la source du défaut
+  (885 sur 885 identiques au titre à la casse et à la ponctuation près). Il
+  faut une règle, ou une table de corrections versionnée, comme pour les ISSN.
+- **Une règle automatique se tromperait** : la casse de titre anglaise ne vaut
+  pas pour le français (« Revue française de gestion », « Management
+  international » sont corrects), et les sigles (IEEE, MIS) y échappent.
+  Piste : règle par langue (champ `francophone`), plus une table d'exceptions.
+- **Autres défauts de noms vus au passage**, à traiter avec la même table :
+  « M n gement » (accent perdu), « Revue internationale P M E … », « Systèmes d
+  information & management » (apostrophe perdue).
+
+### 11. Accueil : variante B et appels sans échéance
+
+- **Variante B (cartes complètes pour les N premières, les autres rendues depuis
+  un jeu compact) : à reconsidérer au-delà d'environ 900 appels ouverts.**
+  Analyse du 2026-10-21 : réécriture du bloc de filtres, tri et pagination de
+  `layouts/main.html` (qui opère sur le DOM), gabarit de carte en double, environ
+  620 liens `/call/` en moins dans le HTML de l'accueil, effort de 3 à 5 jours,
+  risque de régression élevé. À ce moment-là, poser la **question de politique** :
+  un jeu de données par appel pour les filtres exige le rang FNEGE, que
+  `open-calls.json` exclut volontairement (pas de liste FNEGE téléchargeable).
+- **70 cartes sans échéance, comptées dans « N appels ouverts »** (656 cartes :
+  572 à échéance à venir, 70 sans échéance, 14 échues dans la tolérance de 7 jours).
+  À vérifier : l'absence de date vient-elle de l'extraction (page maigre, modèle
+  qui n'a rien daté) ou s'agit-il d'appels permanents (« call for submissions »
+  sans date limite) ? Décider ensuite de leur affichage (mention « sans échéance »,
+  tri, comptage). Aucun traitement pour l'instant.
+
+### 12. Contrôler la préversion Cloudflare d'une PR qui touche CSS et gabarits
+
+Leçon du 2026-10-21 (fusion de #49) : le CSS était servi avec `max-age=14400` et le
+HTML avec `max-age=0` ; un navigateur qui avait la page recevait le nouveau HTML
+avec l'ancien CSS pendant quatre heures (classes `kc-*` sans règles). Le CSS est
+désormais adressé par une empreinte (`style.css?v=…`), mais la règle reste :
+**une PR qui modifie à la fois le CSS et les gabarits se regarde sur la préversion
+Cloudflare avant fusion, en navigateur vierge (navigation privée).** Le contrôle
+visuel local (serveur de développement, CSS compilé à la main) ne le remplace pas :
+il ne voit ni l'ordre de déploiement, ni le cache, ni le build de production.

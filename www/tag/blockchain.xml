@@ -4,7 +4,7 @@
         <title>kerostig | Tag : blockchain</title>
         <link>https://kerostig.org/tag/blockchain/</link>
         <description>Derniers appels à publications avec le tag 'blockchain'.</description>
-        <lastBuildDate>Mon, 19 Oct 2026 07:50:56 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:51:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -153,77 +153,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[Blockchain-Based Operating Systems and the Application of AI-Enabled Complexity Management in Organizations]]></title>
-            <link>https://kerostig.org/call/wiley-blockchain-based-operating-systems-and-the-application-of-ai-enabled-complexity-management-in-organizations/</link>
-            <guid>wiley-blockchain-based-operating-systems-and-the-application-of-ai-enabled-complexity-management-in-organizations</guid>
-            <pubDate>Sat, 29 Aug 2026 11:29:31 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-        
-        <p><strong>Ilan Alon</strong>, Ariel University</p>
-        
-        <p><strong>Marcin Wątorek</strong>, Cracow University of Technology</p>
-        
-        <p><strong>Aušrinė Šilenskytė</strong>, University of Vaasa</p>
-        
-        <p><strong>Ziaul Haque Munim</strong>, University of South-Eastern Norway</p>
-        
-    
-    
-    
-    <p>Organizations increasingly manage distributed decision-making and systemic complexity through blockchain technologies that function as operating systems by embedding governance mechanisms into digital infrastructures. These systems are being advanced with artificial intelligence to monitor and shape behavior. Despite blockchain-based operating systems being adopted in platforms, supply chains, and decentralized autonomous organizations, their implications for organizational administration, governance, and control remain poorly understood.</p>
-    
-    <p>This special issue invites research that advances administrative and organizational understanding of blockchain-based operating systems with AI-enabled complexity. The call welcomes theoretically grounded, methodologically rigorous contributions including empirical studies and theory-building papers that offer clear organizational insights and engage meaningfully with blockchain and AI as organizational infrastructures.</p>
-    
-    <p>
-        Appel publié par Canadian Journal of Administrative Sciences / Revue Canadienne des Sciences de l Administration.
-        
-        <a href="https://onlinelibrary.wiley.com/page/journal/19364490/call-for-papers/si-2026-000174">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/wiley-blockchain-based-operating-systems-and-the-application-of-ai-enabled-complexity-management-in-organizations/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Blockchain as an organizational operating system and potential of AI advancements in it</li>
-        
-        <li>Public, private, and hybrid organizations adopting blockchain OS with AI advancements</li>
-        
-        <li>Integration of AI on Blockchain OS in crowdsourcing platforms, crypto exchanges, fintech firms, energy management, and transport services etc.</li>
-        
-        <li>Organizational decision-making in blockchain-based and AI enabled systems</li>
-        
-        <li>AI&#39;s role in administrative functions embedded in smart contracts and protocols</li>
-        
-        <li>Token-based incentives as administrative and managerial mechanisms</li>
-        
-        <li>Strategic control and accountability in decentralized platforms with AI-enabled advancements</li>
-        
-        <li>AI integration in governance, coordination, and control without centralized authority (DAOs)</li>
-        
-        <li>Complexity, emergence, and adaptation in blockchain-based and AI enabled organizations</li>
-        
-        <li>Organizational legitimacy, regulation, and institutional alignment in AI and blockchain OS integrations</li>
-        
-        <li>Ethical, responsible, and sustainable administration of blockchain systems, especially those advanced with AI</li>
-        
-    </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>November 15, 2026: Submission Deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Decentralized Finance and the Global Financial Architecture: Market Design, Regulation, and Economic Implications]]></title>
             <link>https://kerostig.org/call/wiley-decentralized-finance-and-the-global-financial-architecture-market-design-regulation-and-economic-implications/</link>
             <guid>wiley-decentralized-finance-and-the-global-financial-architecture-market-design-regulation-and-economic-implications</guid>
@@ -308,11 +237,23 @@
             <content:encoded><![CDATA[
 <div>
     
+        
+        <p><strong>Stefan Gold</strong>, Technical University of Munich</p>
+        
+        <p><strong>Antoine Harfouche</strong>, Paris Nanterre University</p>
+        
+        <p><strong>Paul Jones</strong>, Swansea University</p>
+        
+        <p><strong>Maryam Lotfi</strong>, Cardiff University</p>
+        
+        <p><strong>Guoqing Zhao</strong>, Swansea University</p>
+        
     
     
-    <p>Unethical labour practices, including modern slavery, affect approximately 50 million people worldwide and are expected to worsen due to regional conflicts and restrictive migration policies. Although digital technologies such as blockchain, AI, and cloud computing show promise in addressing these issues, research examining their specific applications remains limited. This special issue seeks to bridge this gap by exploring how digital technologies can be leveraged theoretically and empirically to monitor, detect, report, and remediate unethical labour practices.</p>
     
-    <p>The call invites original, theory-driven research using diverse methodologies including theoretical frameworks, case studies, surveys, and literature reviews. Submissions should identify specific digital technologies and provide nuanced insights into how they can combat labour exploitation and support human rights. Particularly encouraged are studies that challenge existing paradigms, explore underexamined dimensions, or offer innovative perspectives that inform policymakers and practitioners on leveraging technology for meaningful change.</p>
+    <p>Unethical labour practices affecting approximately 50 million people worldwide remain a critical social challenge. Digital technologies such as blockchain, artificial intelligence, and cloud computing offer potential solutions, yet research on their practical deployment remains limited. This special issue seeks contributions examining how these technologies can be leveraged for monitoring, detecting, reporting, and remediating unethical labour practices.</p>
+    
+    <p>The call invites original, theory-driven research using various methodologies that provide nuanced insights into digital technology applications for addressing modern slavery, human trafficking, forced labour, and other severe labour practices. Priority is given to studies that challenge existing paradigms, explore underexamined dimensions, or offer innovative frameworks that yield both conceptual advances and practical implications for policymakers and practitioners.</p>
     
     <p>
         Appel publié par Information Systems Frontiers.
@@ -325,35 +266,43 @@
     <h2>Potential topics</h2>
     <ul>
         
-        <li>Blockchain technology and labour rights</li>
+        <li>Blockchain technology for labour monitoring</li>
         
-        <li>Artificial intelligence for detecting exploitation</li>
+        <li>Artificial intelligence for detecting trafficking and slavery</li>
         
-        <li>Big data analytics and supply chain monitoring</li>
+        <li>Internet of Things and labour practices</li>
         
-        <li>Internet of Things and worker safety</li>
+        <li>Big data analytics for supply chain monitoring</li>
         
         <li>Cloud computing applications</li>
+        
+        <li>Worker voice technologies</li>
         
         <li>Biometric recognition systems</li>
         
         <li>Satellite imagery for labour monitoring</li>
         
-        <li>Remote sensors and worker voice technologies</li>
+        <li>Machine learning for identifying at-risk populations</li>
         
-        <li>Machine learning for trafficking detection</li>
+        <li>Digital technologies for survivor support and reintegration</li>
         
-        <li>Digital tools for survivor support and reintegration</li>
+        <li>Supply chain transparency and digital tracking</li>
         
-        <li>Human rights and digital technologies</li>
+        <li>Modern slavery detection and prevention</li>
         
-        <li>Modern slavery prevention</li>
+        <li>Child labour monitoring</li>
         
-        <li>Supply chain transparency</li>
+        <li>Forced labour identification</li>
         
-        <li>Digital monitoring systems</li>
+        <li>Human trafficking detection</li>
         
-        <li>Technology adoption for ethical labour practices</li>
+        <li>Bonded labour practices</li>
+        
+        <li>Digital solutions for labour compliance</li>
+        
+        <li>Technology adoption in human rights</li>
+        
+        <li>Ethical and responsible digital transformation</li>
         
     </ul>
     
@@ -364,64 +313,6 @@
         <li>February 15, 2027: Submission deadline</li>
         
     </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Blockchain Technology and Applications]]></title>
-            <link>https://kerostig.org/call/elsevier-blockchain-technology-and-applications/</link>
-            <guid>elsevier-blockchain-technology-and-applications</guid>
-            <pubDate>Thu, 18 Aug 2022 06:37:25 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>
-        Appel publié par Decision Support Systems.
-        
-        <a href="https://www.sciencedirect.com/special-issue/239002/dss-special-issue-on-blockchain-technology-and-applications">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-blockchain-technology-and-applications/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
-    <ul>
-        
-        <li>Blockchain consensus mechanisms and protocols</li>
-        
-        <li>Smart contracts design, verification, and optimization</li>
-        
-        <li>Blockchain scalability and performance optimization</li>
-        
-        <li>Security and privacy in blockchain systems</li>
-        
-        <li>Blockchain interoperability and cross-chain solutions</li>
-        
-        <li>Supply chain management using blockchain</li>
-        
-        <li>Healthcare applications of blockchain</li>
-        
-        <li>Financial services and cryptocurrency applications</li>
-        
-        <li>Identity management and authentication using blockchain</li>
-        
-        <li>Data integrity and provenance tracking</li>
-        
-        <li>Blockchain governance and regulation</li>
-        
-        <li>Energy efficiency in blockchain systems</li>
-        
-        <li>Integration of blockchain with AI and machine learning</li>
-        
-        <li>Blockchain for IoT (Internet of Things) applications</li>
-        
-        <li>Enterprise blockchain implementations</li>
-        
-    </ul>
-    
     
     
 </div>

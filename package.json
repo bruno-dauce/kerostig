@@ -5,7 +5,7 @@
   "scripts": {
     "clean": "node -e \"require('fs').rmSync('public',{recursive:true,force:true})\"",
     "start": "concurrently -n eleventy,tailwind -c blue,magenta \"eleventy --serve\" \"tailwind -i www/public/css/tailwind.css -o public/public/css/style.css --watch\"",
-    "build": "cross-env ELEVENTY_PRODUCTION=true eleventy && node scripts/generer-redirects.mjs && cross-env NODE_ENV=production tailwind -i www/public/css/tailwind.css -o public/public/css/style.css --minify",
+    "build": "cross-env NODE_ENV=production tailwind -i www/public/css/tailwind.css -o public/public/css/style.css --minify && cross-env ELEVENTY_PRODUCTION=true eleventy && node scripts/generer-redirects.mjs && node scripts/verifier-poids-accueil.mjs && node scripts/verifier-classes-kc.mjs",
     "correspondance": "node ./scrapers/genererCorrespondance.mjs",
     "scrape": "node --env-file .env ./scrapers/scraper.mjs",
     "rss": "node ./scrapers/feedgen.mjs",
@@ -34,7 +34,7 @@
     "@11ty/eleventy": "^3.1.6",
     "@fontsource/inter": "5.3.0",
     "alpinejs": "^3.14.8",
-    "concurrently": "^10.0.4",
+    "concurrently": "^10.0.6",
     "cross-env": "^10.1.0",
     "daisyui": "^4.12.23",
     "tailwindcss": "^3.4.17"

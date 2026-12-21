@@ -4,7 +4,7 @@
         <title>kerostig | Tag : ai adoption</title>
         <link>https://kerostig.org/tag/ai-adoption/</link>
         <description>Derniers appels à publications avec le tag 'ai adoption'.</description>
-        <lastBuildDate>Mon, 19 Oct 2026 07:50:56 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:51:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -15,67 +15,113 @@
         </image>
         <copyright>Notices : kerostig © 2026. Le texte des appels appartient à leurs éditeurs.</copyright>
         <item>
-            <title><![CDATA[AI-enabled Digital Transformation for Small and Medium‑sized Enterprises (SMEs)]]></title>
-            <link>https://kerostig.org/call/springer-topical-collection-ai-enabled-digital-transformation-for-small-and-mediumsized-enterprises-smes/</link>
-            <guid>springer-topical-collection-ai-enabled-digital-transformation-for-small-and-mediumsized-enterprises-smes</guid>
-            <pubDate>Mon, 21 Sep 2026 08:26:56 GMT</pubDate>
+            <title><![CDATA[Artificial Intelligence Adoption, Governance and Innovation for Responsible Futures]]></title>
+            <link>https://kerostig.org/call/springer-artificial-intelligence-adoption-governance-and-innovation-for-responsible-futures/</link>
+            <guid>springer-artificial-intelligence-adoption-governance-and-innovation-for-responsible-futures</guid>
+            <pubDate>Mon, 14 Dec 2026 17:19:10 GMT</pubDate>
             <content:encoded><![CDATA[
 <div>
     
         
-        <p><strong>Shi, Yao</strong>, University of North Carolina Wilmington</p>
+        <p><strong>Bishal Dey Sarkar</strong>, Indian Institute of Management Bodh Gaya</p>
         
-        <p><strong>Fitz, Lukas R. G.</strong>, Brandenburg University of Technology Cottbus – Senftenberg</p>
+        <p><strong>Arpan Kumar Kar</strong>, Indian Institute of Technology Delhi</p>
         
-        <p><strong>Bordeleau, Fanny-Eve</strong>, Dalhousie University</p>
+        <p><strong>Vinita S. Sahay</strong>, Indian Institute of Management Bodh Gaya</p>
         
-        <p><strong>Pelletier, Claudia</strong>, Universitée du Québec à Trois-Rivières</p>
-        
-        <p><strong>Gebauer, Judith</strong>, University of North Carolina Wilmington</p>
+        <p><strong>Amit Deokar</strong>, University of Massachusetts Lowell</p>
         
     
     
     
-    <p>Small and medium-sized enterprises face significant obstacles in adopting AI technologies, including limited financial resources, insufficient technological infrastructure, and workforce skill gaps. This creates a widening digital divide between large organizations and SMEs, potentially undermining economic growth and digital equity across regions. Since SMEs are crucial to global economies, their ability to leverage AI-enabled transformation is essential for competitive resilience and inclusive economic development.</p>
+    <p>Artificial Intelligence is transforming organizations and societies, but implementation faces challenges including algorithmic bias, transparency, privacy, security, and accountability issues. These challenges are particularly acute in emerging economies with limited digital infrastructure and institutional capacity. The special issue seeks Information Systems research examining AI as a socio-technical phenomenon within specific organizational and institutional contexts.</p>
     
-    <p>This topical collection invites research exploring AI adoption in SMEs from multiple perspectives, including theoretical frameworks, empirical studies, design approaches, and technical solutions. Contributions should address the opportunities, challenges, strategies, and outcomes of AI-enabled transformation in the SME context, covering topics such as adoption drivers, barriers, workforce development, ethical considerations, innovation ecosystems, and governance models.</p>
+    <p>The issue focuses on understanding how AI governance influences adoption, how adoption translates into innovation and value, and how these outcomes differ across contexts. It welcomes theoretically grounded and empirically rigorous research using diverse methodologies. The issue particularly emphasizes emerging economies and encourages papers that challenge existing assumptions, explore underexamined areas, and avoid purely technical contributions without organizational or societal relevance.</p>
     
     <p>
-        Appel publié par Electronic Markets.
+        Appel publié par Information Systems Frontiers.
         
-        <a href="https://link.springer.com/collections/gfdeicijae">Voir l'appel sur le site de l'éditeur</a>.
+        <a href="https://link.springer.com/collections/hjgffajabd">Voir l'appel sur le site de l'éditeur</a>.
         
-        <a href="https://kerostig.org/call/springer-topical-collection-ai-enabled-digital-transformation-for-small-and-mediumsized-enterprises-smes/">Fiche de l'appel sur kerostig</a>.
+        <a href="https://kerostig.org/call/springer-artificial-intelligence-adoption-governance-and-innovation-for-responsible-futures/">Fiche de l'appel sur kerostig</a>.
     </p>
     
     <h2>Potential topics</h2>
     <ul>
         
-        <li>AI adoption drivers, strategies, and readiness models for SMEs</li>
+        <li>AI Governance and Responsible AI</li>
         
-        <li>AI barriers, challenges, and failures for SMEs</li>
+        <li>Governance frameworks and regulatory policies</li>
         
-        <li>Skill gaps, workforce development, and organizational learning for AI in SMEs</li>
+        <li>Transparency, fairness, and explainability</li>
         
-        <li>Ethical and societal issues surrounding AI in SMEs</li>
+        <li>Privacy and data diplomacy</li>
         
-        <li>Case studies of AI adoption in SMEs and business ecosystems</li>
+        <li>Accountability and ethical principles</li>
         
-        <li>AI innovation ecosystems inclusive of SMEs</li>
+        <li>AI Adoption and Organizational Transformation</li>
         
-        <li>Design of SME-suitable AI artefacts</li>
+        <li>Organizational readiness and technology assimilation</li>
         
-        <li>SME practitioner perspectives on AI</li>
+        <li>Implementation strategies and cultural change</li>
         
-        <li>Human-centered AI for SMEs</li>
+        <li>Workforce adaptation and upskilling</li>
         
-        <li>AI-enabled business model innovation in SMEs</li>
+        <li>AI impacts on Business Operations</li>
         
-        <li>AI governance frameworks for SMEs</li>
+        <li>Network effects and team interactions</li>
         
-        <li>AI-driven shifts in SME strategies for competition and innovation</li>
+        <li>Efficiency and effectiveness in operations</li>
         
-        <li>Development and management of AI ecosystems for SMEs</li>
+        <li>Generative and Agentic AI in Organizations</li>
+        
+        <li>GenAI adoption and appropriation</li>
+        
+        <li>Autonomous intelligent systems</li>
+        
+        <li>Augmentation and substitution in decision-making</li>
+        
+        <li>AI-Driven Innovation for Business Transformation</li>
+        
+        <li>Business model innovation and entrepreneurship</li>
+        
+        <li>Strategic decision-making and competitive advantage</li>
+        
+        <li>Value creation and network effects</li>
+        
+        <li>Human-AI Interaction and Future of Work</li>
+        
+        <li>Human-AI collaboration and trust</li>
+        
+        <li>Augmented decision-making and employee behavior</li>
+        
+        <li>Evolving work practices</li>
+        
+        <li>AI Appropriation across Industries</li>
+        
+        <li>AI in healthcare, education, and agriculture</li>
+        
+        <li>AI in finance, manufacturing, and logistics</li>
+        
+        <li>AI in public services</li>
+        
+        <li>AI for Sustainability and Inclusive Development</li>
+        
+        <li>AI for environmental management and climate resilience</li>
+        
+        <li>Digital inclusion and sustainable development</li>
+        
+        <li>Resource efficiency</li>
+        
+        <li>AI in Emerging Economies</li>
+        
+        <li>Adoption challenges and institutional capabilities</li>
+        
+        <li>Digital infrastructure constraints</li>
+        
+        <li>Public value creation</li>
+        
+        <li>Context-specific innovation opportunities</li>
         
     </ul>
     
@@ -83,73 +129,27 @@
     <h2>Timeline</h2>
     <ul>
         
-        <li>September 15, 2026: Open for submissions</li>
+        <li>August 15, 2027: Full paper submission deadline</li>
         
-        <li>March 15, 2027: Submission deadline</li>
+        <li>December 15, 2027: Notification of first-round reviews</li>
+        
+        <li>April 15, 2028: Revised manuscripts due</li>
+        
+        <li>July 15, 2028: Notification of second-round reviews</li>
+        
+        <li>September 15, 2028: Final versions due</li>
+        
+        <li>December 15, 2028: Expected publication</li>
         
     </ul>
     
     
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Agentic and Generative AI in Healthcare Organizations: Governance, Clinical Workflow Integration and Responsible Value Creation]]></title>
-            <link>https://kerostig.org/call/emerald-agentic-and-generative-ai-in-healthcare-organizations-governance-clinical-workflow-integration-and-responsible-value-creation/</link>
-            <guid>emerald-agentic-and-generative-ai-in-healthcare-organizations-governance-clinical-workflow-integration-and-responsible-value-creation</guid>
-            <pubDate>Mon, 10 Aug 2026 23:47:12 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>This Journal of Enterprise Information Management Special Issue seeks to understand Agentic Artificial Intelligence and Generative AI (GenAI) in healthcare, and how these technologies impact the governance, strategy, and value creation of healthcare organizations. In technological innovation, digital technologies are reconfiguring value creation processes and prompting organizations to develop new adaptive strategies. In healthcare, this transformation is driving the adoption of innovative solutions to enhance value for stakeholders while supporting more personalised, predictive, and preventive models of care. AI and GenAI are emerging as strategic levers for optimising resource allocation, supporting new care delivery paradigms, and accelerating research and development. The rapid emergence of Agentic AI systems introduces a further step in this transformation, with AI technologies moving from reactive tools towards semi-autonomous systems able to plan, coordinate and monitor actions across complex organizations.</p>
-    
-    <p>
-        Appel publié par Journal of Enterprise Information Management.
-        
-        <a href="https://www.emerald.com/jeim/calls-for-submissions/1639/Agentic-and-Generative-AI-in-Healthcare?searchresult=1">Lire l'appel complet sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/emerald-agentic-and-generative-ai-in-healthcare-organizations-governance-clinical-workflow-integration-and-responsible-value-creation/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    <h2>Potential topics</h2>
+    <h2>Associate editors</h2>
     <ul>
         
-        <li>How are GenAI and Agentic AI reshaping clinical, administrative, and managerial workflows in healthcare organizations?</li>
-        
-        <li>How do healthcare organizations govern Agentic AI systems across care pathways?</li>
-        
-        <li>What organizational capabilities are needed to move from experimental GenAI applications to integrated and scalable Agentic healthcare systems?</li>
-        
-        <li>How can healthcare organizations ensure meaningful human oversight when AI systems become more autonomous, proactive, and embedded in clinical or administrative processes?</li>
-        
-        <li>How do GenAI and agentic AI create, capture, or potentially destroy value for different healthcare stakeholders?</li>
-        
-        <li>How do Agentic and GenAI systems transform healthcare knowledge management?</li>
-        
-        <li>How can healthcare organizations evaluate and measure the clinical, organizational, economic, ethical, and societal value generated by GenAI and Agentic AI adoption?</li>
-        
-        <li>What governance mechanisms are needed to ensure accountability, transparency and regulatory compliance in AI-enabled healthcare organizations?</li>
-        
-        <li>How do GenAI and Agentic AI affect decision-making processes within healthcare organizations?</li>
-        
-        <li>How can healthcare organizations manage risks related to automation bias, inequitable outcomes and over-reliance on AI?</li>
-        
-        <li>How do agentic AI and GenAI support healthcare system sustainability?</li>
+        <li><strong>Rajiv Sabherwal</strong>, University of Arkansas</li>
         
     </ul>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>January 1, 2027: Opening date for manuscript submissions</li>
-        
-        <li>June 30, 2027: Closing date for manuscript submissions</li>
-        
-    </ul>
-    
     
 </div>
 ]]></content:encoded>

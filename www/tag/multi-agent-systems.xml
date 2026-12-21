@@ -4,7 +4,7 @@
         <title>kerostig | Tag : multi-agent systems</title>
         <link>https://kerostig.org/tag/multi-agent-systems/</link>
         <description>Derniers appels à publications avec le tag 'multi-agent systems'.</description>
-        <lastBuildDate>Mon, 19 Oct 2026 07:50:56 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:51:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -36,11 +36,9 @@
     
     
     
-    <p>Modern operations research faces challenges in dynamic and uncertain environments where traditional methodologies struggle. This special issue focuses on Collaborative Intelligence—integrating human expertise, artificial intelligence, and distributed problem-solving to enhance adaptability and efficiency in complex operations through multi-agent coordination, human-AI collaboration, and machine learning.</p>
+    <p>Modern operations research increasingly demands approaches that combine human expertise with artificial intelligence and distributed problem-solving capabilities. This special issue seeks research that explores how collaborative intelligence—the synergy between human decision-makers, AI-driven systems, and mathematical optimization—can address the complexity, uncertainty, and dynamic nature of contemporary operational challenges.</p>
     
-    <p>The special issue seeks research bridging autonomous AI systems and human decision-makers by combining computational power with human intuition and ethical reasoning. Contributions should address how collaborative approaches improve system resilience, handle uncertainty, and increase trust in AI-driven systems through theoretical advancements and computational methods that extend operations research to adaptive and multi-agent frameworks.</p>
-    
-    <p>Researchers are invited to submit original contributions involving innovative mathematical models, algorithms, and practical applications demonstrating how collaborative intelligence enhances decision-making in complex operational environments, balancing theoretical rigor with practical relevance.</p>
+    <p>The issue welcomes contributions spanning theoretical models, computational algorithms, and practical applications that demonstrate how human-AI collaboration, multi-agent coordination, decentralized optimization, and machine learning can enhance decision-making and system resilience. Submissions should showcase both rigorous mathematical foundations and real-world relevance, emphasizing the transformative potential of collaborative approaches in logistics, production, service systems, emergency response, and other complex operational environments.</p>
     
     <p>
         Appel publié par Annals of Operations Research.
@@ -55,15 +53,19 @@
         
         <li>Human-AI collaboration in OR models</li>
         
-        <li>Integration of human judgment and preferences into AI-driven decision-making</li>
+        <li>Designing OR models for human decision-maker and AI agent interaction</li>
         
-        <li>Visualization and interpretation of AI outputs</li>
+        <li>Integrating human judgment, preferences, and ethical considerations into AI-driven decision-making</li>
+        
+        <li>Visualizing and interpreting AI outputs</li>
         
         <li>Optimization algorithms for multi-agent systems</li>
         
         <li>Game-theoretic frameworks for multi-agent coordination</li>
         
-        <li>Managing conflicts and uncertainties in multi-agent decision-making</li>
+        <li>Multi-agent decision-making with diverse objectives and capabilities</li>
+        
+        <li>Conflict and uncertainty management in multi-agent systems</li>
         
         <li>Adaptive OR frameworks</li>
         
@@ -75,11 +77,13 @@
         
         <li>Learning-based optimization algorithms</li>
         
-        <li>Predictive analytics and simulation techniques</li>
+        <li>Predictive analytics and simulation for decision-making</li>
+        
+        <li>Risk management</li>
         
         <li>Resilience planning</li>
         
-        <li>Dynamic problem-solving in complex operations</li>
+        <li>Distributed problem-solving</li>
         
     </ul>
     

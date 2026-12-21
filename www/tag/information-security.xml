@@ -4,7 +4,7 @@
         <title>kerostig | Tag : information security</title>
         <link>https://kerostig.org/tag/information-security/</link>
         <description>Derniers appels à publications avec le tag 'information security'.</description>
-        <lastBuildDate>Mon, 19 Oct 2026 07:50:56 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:51:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -32,14 +32,14 @@
     
     
     
-    <p>While innovation creation has received substantial research attention, value capture from innovations remains critically important yet increasingly complex. Digital technologies, AI, data-driven business models, and globally distributed R&amp;D networks have expanded innovation reach but also created new vulnerabilities through rapid copying, disruption, and security threats. Organizations must now navigate both traditional appropriability challenges in collaborative and open innovation contexts, and emerging information security risks that threaten R&amp;D artifacts and intellectual assets.</p>
+    <p>While most innovation research focuses on creation of new products and services, capturing value from innovation is equally critical but more complex in the digital era. Organizations must protect innovations through appropriability mechanisms such as patents and trade secrecy while simultaneously managing information security risks including theft and leakage. Both perspectives are essential as innovations can be rapidly copied or disrupted in increasingly collaborative and open settings.</p>
     
-    <p>This special issue brings together two typically separate research conversations: innovation appropriability mechanisms (patents, trade secrecy, licensing, complementary assets, ecosystem governance) and information security protection (technical defenses, organizational safeguards, insider threat management). The issue seeks to understand how firms organize to balance value creation with value capture while managing information security risks in an increasingly digital, data-driven, and open innovation landscape.</p>
+    <p>This special issue seeks submissions exploring how organizations design protection and security strategies across digital platforms, ecosystems, and data-driven markets. Research can examine appropriability regimes, hybrid protection approaches, governance of data and algorithms, organizational structures for secure collaboration, insider threat management, and privacy-by-design principles. Studies may employ various methodologies and investigate individual, team, organizational, or ecosystem levels of analysis.</p>
     
     <p>
         Appel publié par R and D Management.
         
-        <a href="https://onlinelibrary.wiley.com/pb-assets/assets/14679310/cfp/Capturing-value-in-digital-era-CFP-Final-Feb-2026-v2-1771349478107.pdf">Voir l'appel sur le site de l'éditeur</a>.
+        <a href="https://onlinelibrary.wiley.com/pb-assets/assets/14679310/cfp/Capturing-value-in-digital-era_CFP_Final-Feb-2026_v2-1796659938413.pdf">Voir l'appel sur le site de l'éditeur</a>.
         
         <a href="https://kerostig.org/call/wiley-capturing-value-in-the-digital-era-organizing-for-innovation-protection-and-information-security/">Fiche de l'appel sur kerostig</a>.
     </p>
@@ -47,37 +47,35 @@
     <h2>Potential topics</h2>
     <ul>
         
-        <li>Appropriability mechanisms for digital innovation, including appropriability regimes in platforms, ecosystems, and data-driven markets</li>
+        <li>Appropriability regimes in platforms, ecosystems, and data-driven markets</li>
         
         <li>Hybrid protection strategies combining secrecy, security, and openness</li>
         
-        <li>New forms of protection for new forms of competitive advantage (static vs dynamic)</li>
+        <li>New forms of protection for competitive advantage</li>
         
         <li>Profiting from innovation under platform dominance</li>
         
-        <li>Governance of data, IP, and secrecy in university-industry collaborations and open science initiatives</li>
+        <li>Governance of data, IP, and secrecy in university-industry collaborations</li>
         
-        <li>Governance and lifecycle strategies for protecting data, algorithms, AI models, etc.</li>
+        <li>Data, algorithms, and AI protection governance</li>
         
-        <li>Risks of imitation, leakage, and exfiltration in digital/AI-driven innovation</li>
+        <li>Risks of imitation, leakage, and exfiltration in digital innovation</li>
         
-        <li>Strategies and mechanisms to protect data, algorithms, and AI models</li>
+        <li>Protection strategies for data, algorithms, and AI models</li>
         
-        <li>Protection strategies for innovations that move faster than the ability to protect them</li>
+        <li>Value capture in Industry 4.0 and smart manufacturing</li>
         
-        <li>Value capture in Industry 4.0 and smart manufacturing innovations</li>
+        <li>Organizational designs for secure collaboration</li>
         
-        <li>Organizational designs and routines for secure collaboration</li>
-        
-        <li>Institutional and regulatory conditions shaping innovation security and value capture</li>
+        <li>Institutional and regulatory conditions for innovation security</li>
         
         <li>Closing and opening innovation in the digital era</li>
         
         <li>Insider threats to R&amp;D knowledge</li>
         
-        <li>Security-by-design and privacy-by-design principles in R&amp;D and innovation processes</li>
+        <li>Security-by-design and privacy-by-design principles</li>
         
-        <li>Effective zero-trust policies in R&amp;D departments and innovation processes</li>
+        <li>Zero-trust policies in R&amp;D and innovation</li>
         
     </ul>
     
@@ -85,11 +83,11 @@
     <h2>Timeline</h2>
     <ul>
         
-        <li>Invalid DateTime: Paper development workshop</li>
-        
         <li>February 1, 2027: Submission window opens</li>
         
-        <li>April 30, 2027: Full manuscript submission deadline</li>
+        <li>April 30, 2027: Submission window closes</li>
+        
+        <li>August 31, 2027: Submission deadline for full manuscripts</li>
         
     </ul>
     
@@ -105,11 +103,25 @@
             <content:encoded><![CDATA[
 <div>
     
+        
+        <p><strong>Laura Amo</strong>, University at Buffalo, State University of New York</p>
+        
+        <p><strong>Richard Baskerville</strong>, Georgia State University</p>
+        
+        <p><strong>Rui Chen</strong>, Iowa State University</p>
+        
+        <p><strong>Matthew Hashim</strong>, University of Arizona</p>
+        
+        <p><strong>Yaojie (William) Li</strong>, University of New Orleans</p>
+        
+        <p><strong>Yuan Li</strong>, University of Tennessee at Knoxville</p>
+        
     
     
-    <p>As artificial intelligence increasingly shapes both offensive and defensive cybersecurity, this special issue emphasizes the continuing importance of human judgment and involvement in security systems. The call recognizes that while AI tools are becoming essential for threat detection and response, humans remain fundamental to effective security practice. The special issue seeks research that maintains focus on how humans can effectively collaborate with AI-based systems rather than being replaced by them.</p>
     
-    <p>The special issue invites behavioral and design science research exploring how to balance AI advancement with meaningful human participation in security. Beyond traditional topics like security compliance and training, the call particularly welcomes studies on neurosecurity approaches, AI-enabled behavioral interventions, human-AI collaboration in security decisions, and the security implications of generative AI. The work should emphasize practical applications, such as improving security awareness or detecting threats through behavioral analysis, rather than purely technical solutions.</p>
+    <p>As artificial intelligence increasingly dominates both offensive and defensive cybersecurity, this special issue emphasizes maintaining human involvement in security systems and decision-making. While AI tools help detect threats and respond to attacks, they introduce new risks through generative AI-enabled phishing and behavioral manipulation. The issue seeks research balancing AI&#39;s role with human judgment and responsibility in information security.</p>
+    
+    <p>Papers should explore how design science approaches create intelligent security artifacts enhancing human decision-making rather than replacing it, and how to mitigate human vulnerabilities while leveraging human strengths in AI-mediated security. Both established behavioral security topics and emerging issues related to AI risks and secure behavior in modern work environments are welcome.</p>
     
     <p>
         Appel publié par Information Systems Frontiers.
@@ -122,25 +134,25 @@
     <h2>Potential topics</h2>
     <ul>
         
-        <li>Neurosecurity (NeuroIS) investigations</li>
+        <li>Neurosecurity (NeuroIS) investigations of information security behavior</li>
         
-        <li>Design science and security/privacy tradeoffs</li>
+        <li>Design science treatments balancing security and privacy tradeoffs</li>
         
-        <li>Cybersecurity/privacy research and AI/ML</li>
+        <li>Cybersecurity/privacy and AI/ML advancements intersection</li>
         
-        <li>AI-enabled security awareness and training</li>
+        <li>AI-enabled security awareness, training, nudging, and behavioral interventions</li>
         
-        <li>Human-AI collaboration in security</li>
+        <li>Human-AI collaboration in security decision-making and response</li>
         
-        <li>Generative AI behavioral security implications</li>
+        <li>Generative AI behavioral security implications: phishing, social engineering, insider threats</li>
         
-        <li>Intelligent security artifacts design</li>
+        <li>Intelligent security artifacts with behavioral implications</li>
         
-        <li>Adaptive and personalized security interventions</li>
+        <li>Adaptive and context-aware security interventions enabled by AI</li>
         
-        <li>Behavioral security theories in AI environments</li>
+        <li>Behavioral security theories in AI-mediated environments</li>
         
-        <li>Security behaviors in remote and hybrid work</li>
+        <li>Security behaviors in remote work, hybrid work, IoT, and cloud environments</li>
         
     </ul>
     

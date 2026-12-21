@@ -1,19 +1,96 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
     <channel>
-        <title>kerostig | Transportation Research Part E: Logistics and Transportation Review</title>
+        <title>kerostig | Transportation Research Part E Logistics and Transportation Review</title>
         <link>https://kerostig.org/journal/transportation-research-part-e-logistics-and-transportation-review/</link>
-        <description>Derniers appels à publications pour Transportation Research Part E: Logistics and Transportation Review.</description>
-        <lastBuildDate>Mon, 19 Oct 2026 07:50:56 GMT</lastBuildDate>
+        <description>Derniers appels à publications pour Transportation Research Part E Logistics and Transportation Review.</description>
+        <lastBuildDate>Mon, 21 Dec 2026 08:51:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
         <image>
-            <title>kerostig | Transportation Research Part E: Logistics and Transportation Review</title>
+            <title>kerostig | Transportation Research Part E Logistics and Transportation Review</title>
             <url>https://kerostig.org/public/favicon/android-chrome-96x96.png</url>
             <link>https://kerostig.org/journal/transportation-research-part-e-logistics-and-transportation-review/</link>
         </image>
         <copyright>Notices : kerostig © 2026. Le texte des appels appartient à leurs éditeurs.</copyright>
+        <item>
+            <title><![CDATA[Advancements in Sustainable and Resilient Maritime and Air Transport]]></title>
+            <link>https://kerostig.org/call/elsevier-advancements-in-sustainable-and-resilient-maritime-and-air-transport/</link>
+            <guid>elsevier-advancements-in-sustainable-and-resilient-maritime-and-air-transport</guid>
+            <pubDate>Thu, 17 Dec 2026 14:44:30 GMT</pubDate>
+            <content:encoded><![CDATA[
+<div>
+    
+    
+    
+    <p>This special issue focuses on research addressing sustainability and resilience challenges in maritime and air transportation sectors. The collection seeks contributions that advance understanding of how these critical transportation modes can become more environmentally responsible while simultaneously building capacity to withstand disruptions and operational challenges.</p>
+    
+    <p>
+        Appel publié par Transportation Research Part E Logistics and Transportation Review.
+        
+        <a href="https://www.sciencedirect.com/special-issue/339853/advancements-in-sustainable-and-resilient-maritime-and-air-transport">Voir l'appel sur le site de l'éditeur</a>.
+        
+        <a href="https://kerostig.org/call/elsevier-advancements-in-sustainable-and-resilient-maritime-and-air-transport/">Fiche de l'appel sur kerostig</a>.
+    </p>
+    
+    <h2>Potential topics</h2>
+    <ul>
+        
+        <li>Sustainable maritime transport</li>
+        
+        <li>Resilient maritime transport</li>
+        
+        <li>Sustainable air transport</li>
+        
+        <li>Resilient air transport</li>
+        
+    </ul>
+    
+    
+    <h2>Timeline</h2>
+    <ul>
+        
+        <li>August 30, 2027: Submission deadline</li>
+        
+    </ul>
+    
+    
+</div>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Advancing Uncertainty-Aware Modelling and Decision-Making for Multimodal Transportation and Logistics Systems]]></title>
+            <link>https://kerostig.org/call/elsevier-advancing-uncertainty-aware-modelling-and-decision-making-for-multimodal-transportation-and-logistics-systems/</link>
+            <guid>elsevier-advancing-uncertainty-aware-modelling-and-decision-making-for-multimodal-transportation-and-logistics-systems</guid>
+            <pubDate>Thu, 17 Dec 2026 14:44:30 GMT</pubDate>
+            <content:encoded><![CDATA[
+<div>
+    
+    
+    
+    <p>This special issue focuses on developing models and decision-making frameworks that account for uncertainty in multimodal transportation and logistics systems. The collection seeks research that addresses how uncertainty can be integrated into planning and operational strategies across different transportation modes and logistics networks.</p>
+    
+    <p>
+        Appel publié par Transportation Research Part E Logistics and Transportation Review.
+        
+        <a href="https://www.sciencedirect.com/special-issue/339814/advancing-uncertainty-aware-modelling-and-decision-making-for-multimodal-transportation-and-logistics-systems">Voir l'appel sur le site de l'éditeur</a>.
+        
+        <a href="https://kerostig.org/call/elsevier-advancing-uncertainty-aware-modelling-and-decision-making-for-multimodal-transportation-and-logistics-systems/">Fiche de l'appel sur kerostig</a>.
+    </p>
+    
+    
+    <h2>Timeline</h2>
+    <ul>
+        
+        <li>July 4, 2027: Submission deadline</li>
+        
+    </ul>
+    
+    
+</div>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Building Resilient and Intelligent Maritime Transportation Systems under Geopolitical Uncertainty]]></title>
             <link>https://kerostig.org/call/elsevier-building-resilient-and-intelligent-maritime-transportation-systems-under-geopolitical-uncertainty-2/</link>
@@ -25,7 +102,7 @@
     
     
     <p>
-        Appel publié par Transportation Research Part E: Logistics and Transportation Review.
+        Appel publié par Transportation Research Part E Logistics and Transportation Review.
         
         <a href="https://www.sciencedirect.com/special-issue/330851/building-resilient-and-intelligent-maritime-transportation-systems-under-geopolitical-uncertainty">Voir l'appel sur le site de l'éditeur</a>.
         
@@ -55,7 +132,7 @@
     
     
     <p>
-        Appel publié par Transportation Research Part E: Logistics and Transportation Review.
+        Appel publié par Transportation Research Part E Logistics and Transportation Review.
         
         <a href="https://www.sciencedirect.com/special-issue/330064/data-driven-industrial-engineering-for-sustainable-transportation-and-logistics">Voir l'appel sur le site de l'éditeur</a>.
         
@@ -75,36 +152,6 @@
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[From Learning to Optimization in Intelligent Logistics Systems]]></title>
-            <link>https://kerostig.org/call/elsevier-from-learning-to-optimization-in-intelligent-logistics-systems-2/</link>
-            <guid>elsevier-from-learning-to-optimization-in-intelligent-logistics-systems-2</guid>
-            <pubDate>Tue, 11 Aug 2026 10:27:21 GMT</pubDate>
-            <content:encoded><![CDATA[
-<div>
-    
-    
-    
-    <p>
-        Appel publié par Transportation Research Part E: Logistics and Transportation Review.
-        
-        <a href="https://www.sciencedirect.com/special-issue/330065/from-learning-to-optimization-in-intelligent-logistics-systems">Voir l'appel sur le site de l'éditeur</a>.
-        
-        <a href="https://kerostig.org/call/elsevier-from-learning-to-optimization-in-intelligent-logistics-systems-2/">Fiche de l'appel sur kerostig</a>.
-    </p>
-    
-    
-    <h2>Timeline</h2>
-    <ul>
-        
-        <li>October 30, 2026: Full paper submission deadline</li>
-        
-    </ul>
-    
-    
-</div>
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[Integrating Autonomous Buses into Future Urban Mobility]]></title>
             <link>https://kerostig.org/call/elsevier-integrating-autonomous-buses-into-future-urban-mobility-2/</link>
             <guid>elsevier-integrating-autonomous-buses-into-future-urban-mobility-2</guid>
@@ -115,7 +162,7 @@
     
     
     <p>
-        Appel publié par Transportation Research Part E: Logistics and Transportation Review.
+        Appel publié par Transportation Research Part E Logistics and Transportation Review.
         
         <a href="https://www.sciencedirect.com/special-issue/325952/integrating-autonomous-buses-into-future-urban-mobility">Voir l'appel sur le site de l'éditeur</a>.
         

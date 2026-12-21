@@ -4,7 +4,7 @@
         <title>kerostig | Tag : data</title>
         <link>https://kerostig.org/tag/data/</link>
         <description>Derniers appels à publications avec le tag 'data'.</description>
-        <lastBuildDate>Thu, 03 Sep 2026 17:31:28 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:51:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
@@ -15,55 +15,51 @@
         </image>
         <copyright>Notices : kerostig © 2026. Le texte des appels appartient à leurs éditeurs.</copyright>
         <item>
-            <title><![CDATA[Theorizing the Data-AI Nexus]]></title>
-            <link>https://kerostig.org/call/tandf-theorizing-the-data-ai-nexus/</link>
-            <guid>tandf-theorizing-the-data-ai-nexus</guid>
-            <pubDate>Tue, 11 Aug 2026 00:55:16 GMT</pubDate>
+            <title><![CDATA[The Economics of Privacy and Platform Competition]]></title>
+            <link>https://kerostig.org/call/wiley-the-economics-of-privacy-and-platform-competition/</link>
+            <guid>wiley-the-economics-of-privacy-and-platform-competition</guid>
+            <pubDate>Sat, 29 Aug 2026 11:29:31 GMT</pubDate>
             <content:encoded><![CDATA[
 <div>
     
         
-        <p><strong>Cristina Alaimo</strong>, ESSEC Business School</p>
+        <p><strong>Joanna Poyago-Theotoky</strong>, University of Salento</p>
         
-        <p><strong>Lauren Waardenburg</strong>, ESSEC Business School</p>
-        
-        <p><strong>Jonny Holmström</strong>, Umeå University</p>
-        
-        <p><strong>Lior Zalmanson</strong>, Tel Aviv University</p>
-        
-        <p><strong>Reza M. Baygi</strong>, VU Amsterdam</p>
+        <p><strong>Bipasa Datta</strong>, University of York</p>
         
     
     
     
-    <p>We are living through a profound epistemic shift in the history of computation. Contemporary AI systems learn from, operate through, and increasingly generate data at unprecedented scale. Unlike symbolic approaches associated with GOFAI (Good Old-Fashioned AI), advances in machine learning and deep learning have repositioned data—not rules—as the primary substrate of computational intelligence. This transformation compels us to rethink the foundations of AI scholarship within the IS discipline and to develop new theoretical vocabularies to understand the data-AI nexus as a complex socio-technical phenomenon.</p>
+    <p>This special issue addresses the economic dimensions of privacy and data protection in digital markets, particularly in the context of online platforms. The call seeks theoretical, experimental, and applied research examining how personal data is valued, used, and protected in contemporary digital ecosystems.</p>
     
     <p>
-        Appel publié par European Journal of Information Systems.
+        Appel publié par Managerial and Decision Economics.
         
-        <a href="https://think.taylorandfrancis.com/special_issues/theorizing-the-data-ai-nexus/">Lire l'appel complet sur le site de l'éditeur</a>.
+        <a href="https://onlinelibrary.wiley.com/page/journal/10991468/homepage/call-for-papers/si-2026-000131">Voir l'appel sur le site de l'éditeur</a>.
         
-        <a href="https://kerostig.org/call/tandf-theorizing-the-data-ai-nexus/">Fiche de l'appel sur kerostig</a>.
+        <a href="https://kerostig.org/call/wiley-the-economics-of-privacy-and-platform-competition/">Fiche de l'appel sur kerostig</a>.
     </p>
     
     <h2>Potential topics</h2>
     <ul>
         
-        <li>Data and AI co-constitution: exploring where and when intelligence in AI emerges in computational architectures, datasets, or their entanglement, and how choices about data selection, curation, labelling, and historical accumulation shape what AI systems can know and do</li>
+        <li>Valuation of personal data</li>
         
-        <li>AI as a data-maker: conceptualizing AI as an active producer of data that structures, generates, and transforms the data it relies on, including the rise of AI agents and recursive dynamics where synthetic data becomes input for other AI systems</li>
+        <li>Online search</li>
         
-        <li>Data decoupled from practice: examining consequences of data production detached from institutionalized knowledge practices or situated practices of meaning-making, and implications for governance and decision-making</li>
+        <li>Data security</li>
         
-        <li>The social life of the data-AI nexus: tracing institutional, historical, and cognitive trajectories of data as it is produced, curated, transformed, and mobilized, including how organizational memory and AI agents reshape institutional dynamics</li>
+        <li>Information aggregation</li>
         
-        <li>Theoretical and methodological advances: reconceptualizing constructs such as intelligence, data quality, ground truth, training, and synthetic data as relational, temporal, and emergent phenomena</li>
+        <li>Targeted advertising</li>
         
-        <li>Cross-level insights: studying how assumptions about data and intelligence are embedded in AI systems and reshape organizational practices and societal outcomes</li>
+        <li>Price discrimination</li>
         
-        <li>Data work in organizations: examining curation, labelling, cleaning, evaluation, model development practices, and integration of generative AI into workflows</li>
+        <li>Data mining</li>
         
-        <li>Data, AI, and grand challenges: addressing climate change, public health, inequality, digital governance through responsible AI in contexts with incomplete, biased, or synthetic data</li>
+        <li>Data sales</li>
+        
+        <li>Behavioral effects in digital markets</li>
         
     </ul>
     
@@ -71,60 +67,10 @@
     <h2>Timeline</h2>
     <ul>
         
-        <li>May 28, 2026: Call launch at the Theorizing Data &amp; AI Conference</li>
-        
-        <li>January 15, 2027: Initial paper submission deadline</li>
-        
-        <li>April 15, 2027: First round authors notification</li>
-        
-        <li>May 1, 2027: Workshop for first round authors during Theorizing Data &amp; AI Conference</li>
-        
-        <li>July 31, 2027: Invited revisions deadline</li>
-        
-        <li>October 31, 2027: Second round authors notification</li>
-        
-        <li>January 15, 2028: Final revision deadline</li>
+        <li>April 30, 2027: Submission deadline</li>
         
     </ul>
     
-    
-    <h2>Associate editors</h2>
-    <ul>
-        
-        <li><strong>Aleksi Aaltonen</strong>, 
-Ida Asadi Someh</li>
-        
-        <li><strong>Ioanna Constantiou</strong>, 
-Domenico di Prisco</li>
-        
-        <li><strong>Mayur Joshi</strong>, 
-Ekaterina Jussupow</li>
-        
-        <li><strong>Jannis Kallinikos</strong>, 
-Tomislav Karačić</li>
-        
-        <li><strong>Stan Karanasios</strong>, 
-Alexander Kempton</li>
-        
-        <li><strong>Angelos Kostis</strong>, 
-Harris Kyriakou</li>
-        
-        <li><strong>Christine Legner</strong>, 
-Kalle Lyytinen</li>
-        
-        <li><strong>Eric Monteiro</strong>, 
-Jeff Parsons</li>
-        
-        <li><strong>Mike Power</strong>, 
-Jan Recker</li>
-        
-        <li><strong>Paavo Ritala</strong>, 
-Marta Stelmaszak Rosa</li>
-        
-        <li><strong>Lauri Wesssel</strong>, 
-</li>
-        
-    </ul>
     
 </div>
 ]]></content:encoded>

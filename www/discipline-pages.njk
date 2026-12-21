@@ -34,6 +34,7 @@
 {# La jointure passe par la revue (ISSN -> code FNEGE), jamais par les tags de l'appel. #}
 {% set appels = calls | appelsDeLaDiscipline(journals, discipline.code) %}
 {% set revues = journals | revuesDeLaDiscipline(discipline.code) %}
+{% set archives = calls | appelsArchivesDeLaDiscipline(journals, discipline.code, 20) %}
 
 <article class="max-w-5xl mx-auto">
 
@@ -49,6 +50,7 @@
      « 0 appel ouvert », pas « 0 appels ouverts ». #}
   <p class="text-sm opacity-70">
     {{ appels.length }} appel{{ 's' if appels.length > 1 }} ouvert{{ 's' if appels.length > 1 }}
+    {% if archives.total %}· {{ archives.total }} archivé{{ 's' if archives.total > 1 }}{% endif %}
     · {{ revues.length }} revue{{ 's' if revues.length > 1 }} classée{{ 's' if revues.length > 1 }} FNEGE dans cette discipline
   </p>
   {% if discipline.description %}
@@ -56,7 +58,7 @@
   {% endif %}
 </header>
 
-<section class="mb-12">
+<section class="mb-12" id="appels">
   <h2 class="text-lg font-bold mb-4">Appels ouverts</h2>
 
   {% if appels.length %}
@@ -105,7 +107,7 @@
       count_rang(r) {
           return r === '' ? this.counts.total : (this.counts.rang[r] || 0);
       }
-  }" x-init="
+  }" @rang-filtre.window="rang = $event.detail" x-init="
       $nextTick(() => recount());
       ['rang', 'oaOnly'].forEach(cle => $watch(cle, () => recount()));
   ">
@@ -123,7 +125,7 @@
         </template>
       </div>
       <label class="flex items-center gap-2 cursor-pointer text-sm">
-        <span>Accès ouvert uniquement</span>
+        <span>Accès ouvert (DOAJ) uniquement</span>
         <input type="checkbox" class="toggle toggle-sm flex-shrink-0" x-model="oaOnly"
                :style="oaOnly ? 'background-color:var(--color-open-access);' : ''" />
       </label>
@@ -150,6 +152,34 @@
   {% endif %}
 </section>
 
+{# Appels clos de la discipline : leurs pages sont conservees en archive (cf.
+   estAppelCloture) et la fiche revue les liste deja. Les 20 plus recents
+   seulement, la page ne devient pas une liste de centaines de lignes. Section
+   omise sans appel clos, pas de phrase de remplissage. Terracotta reserve aux
+   echeances a venir : celles-ci sont passees, elles restent neutres. #}
+{% if archives.total %}
+<section class="mb-12" id="archives">
+  <h2 class="text-lg font-bold mb-3">Appels archivés</h2>
+  <ul class="divide-y divide-base-300 border-t border-base-300">
+    {% for item in archives.appels %}
+    {% set dueDate = item.call.dates | echeancePrincipale %}
+    <li class="py-2.5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+      <span class="min-w-0">
+        <a href="{{ ('/call/' + item.call.slug + '/') | url }}" class="text-sm hover:underline">{{ item.call.title if item.call.title else item.call.metaTitle }}</a>
+        <a href="{{ ('/journal/' + item.revue.slug + '/') | url }}" class="text-xs opacity-70 hover:underline ml-1">{{ item.revue.titre }}</a>
+      </span>
+      <span class="text-xs opacity-70 flex-shrink-0">{# « clos le » seulement si l'echeance est passee : un appel retire du site de la
+         revue avant son echeance (date a venir) ne l'a pas atteinte, la date serait fausse. #}
+      {% if dueDate and dueDate.date and (dueDate.date | isInPast) %}clos le {{ dueDate.date | dateOnly }}{% else %}clos{% endif %}</span>
+    </li>
+    {% endfor %}
+  </ul>
+  {% if archives.total > archives.appels.length %}
+  <p class="text-xs opacity-70 mt-3">Les {{ archives.appels.length }} appels clos les plus récents, sur {{ archives.total }} dans cette discipline.</p>
+  {% endif %}
+</section>
+{% endif %}
+
 <section class="mb-8">
   {# Le renvoi vers la FNEGE se pose sur l'intitule de la section et non sur
      chaque ligne : la liste depasse la centaine de revues dans plusieurs
@@ -165,11 +195,12 @@
            pre-filtre, en conservant la discipline de la page quittee. Une revue en
            conflit FNEGE affiche un badge par rang (cf. corrections-issn.json). #}
         {% for r in revue | rangsFnege %}
-        <a href="{{ '/' | url }}?rang={{ r | urlencode }}&amp;disc={{ discipline.code | urlencode }}"
+        {# href statique vers la page, filtre de rang regle sur place : cf. base.html. #}
+        <a href="{{ ('/discipline/' + discipline.slug + '/') | url }}" data-rang-local="{{ r }}"
            class="badge badge-sm badge-outline font-semibold transition-colors hover:bg-primary/10"
            style="color:#2B5F8E;border-color:#2B5F8E">FNEGE {{ r }}</a>
         {% endfor %}
-        {% if revue.acces_ouvert.est_oa %}
+        {% if revue.acces_ouvert.dans_doaj %}
         <span class="badge badge-sm badge-outline font-semibold" style="color:#2F7D5C;border-color:#2F7D5C" title="{{ srcOa.infobulle(revue) }}">accès ouvert</span>
         {% endif %}
       </span>

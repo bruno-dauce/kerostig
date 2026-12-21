@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
     <channel>
-        <title>kerostig | Journal of Service Management</title>
+        <title>kerostig | Journal of service management</title>
         <link>https://kerostig.org/journal/journal-of-service-management/</link>
-        <description>Derniers appels à publications pour Journal of Service Management.</description>
-        <lastBuildDate>Mon, 19 Oct 2026 07:50:56 GMT</lastBuildDate>
+        <description>Derniers appels à publications pour Journal of service management.</description>
+        <lastBuildDate>Mon, 21 Dec 2026 08:51:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
         <image>
-            <title>kerostig | Journal of Service Management</title>
+            <title>kerostig | Journal of service management</title>
             <url>https://kerostig.org/public/favicon/android-chrome-96x96.png</url>
             <link>https://kerostig.org/journal/journal-of-service-management/</link>
         </image>
@@ -22,14 +22,24 @@
             <content:encoded><![CDATA[
 <div>
     
+        
+        <p><strong>Rebekah Russell-Bennett</strong>, Adelaide University</p>
+        
+        <p><strong>Joy Parkinson</strong>, Australian Catholic University</p>
+        
+        <p><strong>Silke Boenigk</strong>, University of Hamburg</p>
+        
     
     
-    <p>Service management focuses on the design, delivery, and improvement of services, creating value for customers and the organization by optimizing processes and resources. Service management is uniquely positioned to generate positive social impact, directly linking service design and delivery to the well-being of individuals, communities, and society. Services are the primary means through which people access healthcare, education, housing, labour, social support, and other essential resources. By enhancing equity, accessibility, and efficiency, service management research can address &quot;grand challenges&quot; such as poverty, the refugee crisis, public health crises, and inequality.</p>
+    
+    <p>Service management research traditionally concentrates on organizational outcomes such as profitability and customer satisfaction, but this narrow focus limits its capacity to address pressing societal challenges like poverty, refugee crises, public health emergencies, and inequality. Services form the backbone of how people access essential resources including healthcare, education, and social support, making service management uniquely positioned to generate positive social impact by enhancing equity, accessibility, and efficiency in service delivery.</p>
+    
+    <p>Social impact in service management is defined as the creation of value for people through research-informed scholarly activities that intentionally improve economic, human, and environmental conditions at individual, organizational, or societal levels. This special issue seeks applied research demonstrating actual change in service management phenomena, with emphasis on pragmatic solutions that translate macro-level societal challenges into actionable service management strategies using a strength-based approach to addressing vulnerability.</p>
     
     <p>
-        Appel publié par Journal of Service Management.
+        Appel publié par Journal of service management.
         
-        <a href="https://www.emerald.com/josm/calls-for-submissions/1887/How-can-service-management-research-address-Grand?searchresult=1">Lire l'appel complet sur le site de l'éditeur</a>.
+        <a href="https://www.emerald.com/josm/calls-for-submissions/1887/How-can-service-management-research-address-Grand?searchresult=1">Voir l'appel sur le site de l'éditeur</a>.
         
         <a href="https://kerostig.org/call/emerald-how-can-service-management-research-address-grand-challenges-to-create-social-impact/">Fiche de l'appel sur kerostig</a>.
     </p>
@@ -37,21 +47,21 @@
     <h2>Potential topics</h2>
     <ul>
         
-        <li>What processes and features of service management are effective in creating social impact and addressing grand challenges?</li>
+        <li>Service management processes and features for social impact</li>
         
-        <li>What are appropriate metrics and evaluation methods for service management research that addresses grand challenges and create social impact?</li>
+        <li>Metrics and evaluation methods for grand challenges</li>
         
-        <li>How can service design methodologies be applied to service ecosystems to enhance equity and inclusion for marginalized groups and customers experiencing vulnerability?</li>
+        <li>Service design for equity and inclusion</li>
         
-        <li>What governance structures and operational mechanisms are necessary to build resilient, multi-stakeholder service systems capable of effective mobilization during societal crises (e.g., pandemics, climate disasters)?</li>
+        <li>Governance structures for resilient multi-stakeholder service systems</li>
         
-        <li>What processes and strategic alignments are required to successfully scale up locally proven social service innovations into sustainable, regional, or national solutions?</li>
+        <li>Scaling social service innovations</li>
         
-        <li>How can the optimization of processes and resources (efficiency) within service organizations contribute to the grand challenges?</li>
+        <li>Process optimization and efficiency in addressing grand challenges</li>
         
-        <li>What new frameworks are needed for the design and improvement of services when the primary goal broadens beyond creating organizational value (profit) to maximizing societal well-being and addressing systemic social problems?</li>
+        <li>Frameworks for service design beyond organizational value</li>
         
-        <li>In what ways must the organizational function and governance of service management change to enable effective cross-sectoral delivery of services among diverse actors (e.g., government, non-profit, and private firms) to tackle complex grand challenges?</li>
+        <li>Cross-sectoral service delivery and organizational governance</li>
         
     </ul>
     
