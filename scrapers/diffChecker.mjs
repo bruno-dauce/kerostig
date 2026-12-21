@@ -99,6 +99,13 @@ export function estNouvelArchivage(ancienAppel) {
     return !ancienAppel || ancienAppel.active !== false;
 }
 
+// Un contentHash prefixe "reset:" marque une reextraction forcee (cf commit
+// b8e32f760) : le hash ne correspond plus a la page, mais celle-ci n'a pas
+// change. Fonction pure, exportee pour test.
+export function estReinitialisation(ancienAppel) {
+    return String(ancienAppel?.contentHash ?? '').startsWith('reset:');
+}
+
 // ranAbbreviations : abbreviations des scrapers effectivement lances ce run
 // (cf pageController.mjs / --only). Un ancien appel dont l'abbreviation
 // n'est pas dans cette liste vient d'un scraper qui n'a pas tourne cette
@@ -132,8 +139,10 @@ export async function resoudreSlugAppelNeuf(newCall, slugsVus) {
     return newCall.slug;
 }
 
-export async function integrateCalls(newCalls, ranAbbreviations = null, revuesBloquees = []) {
-    const now = new Date();
+// maintenant : horloge injectable, pour des tests deterministes. Le pipeline
+// ne l'utilise pas : la valeur par defaut est l'heure du passage.
+export async function integrateCalls(newCalls, ranAbbreviations = null, revuesBloquees = [], maintenant = new Date()) {
+    const now = maintenant;
     let oldCalls = await readData();
     newCalls = await clean(newCalls, oldCalls);
 
@@ -184,9 +193,16 @@ export async function integrateCalls(newCalls, ranAbbreviations = null, revuesBl
             
             if (oldSlugMap.has(newCall.slug)) {
                 // If slug exists but hash is different, update the existing call
+                const ancien = oldSlugMap.get(newCall.slug);
                 resultCalls.push({
-                    ...oldSlugMap.get(newCall.slug),
+                    ...ancien,
                     ...newCall,
+                    // Date du dernier changement de contenu, lue par le sitemap
+                    // (lastmodSitemap.mjs). pubDate reste la date d'ajout. Un
+                    // hash "reset:" est une reextraction voulue en masse, pas un
+                    // changement de la page : on ne date pas, et la valeur
+                    // existante, s'il y en a une, est conservee par le spread.
+                    ...(estReinitialisation(ancien) ? {} : { dateModification: now }),
                     active: true // Ensure it's marked as active
                 });
             } else {

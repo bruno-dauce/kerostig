@@ -469,3 +469,73 @@ test('un hash identique chez un autre scraper ne remplace pas l appel', async ()
     assert.equal(resultat.filter(call => call.slug === 'isj-appel-0').length, 1, 'l appel isj n est pas duplique');
     assert.equal(resultat.length, 2);
 });
+
+// --- dateModification (chantier 9) -------------------------------------------
+// Horloge injectee : integrateCalls recoit « maintenant » en 4e argument, les
+// dates attendues ne dependent donc pas de l'heure du poste.
+//
+// Aucun de ces tests n'appelle le modele : les appels sources n'ont pas de
+// rawContent, parse() rend alors l'appel tel quel sans requete. Le hash d'un
+// appel sans contenu est celui de son slug ; pour forcer « meme slug, hash
+// different », l'ancien appel porte un hash qui n'est pas celui de la page.
+const MAINTENANT = new Date('2026-12-22T09:00:00.000Z');
+const AJOUT = '2026-11-02T10:00:00.000Z';
+
+const sansContenu = (abbreviation, n) =>
+    brut(abbreviation, n).map(({ rawContent, ...reste }) => reste);
+
+async function anciensAvecHash(source, contentHash, extra = {}) {
+    return (await clean(source.map(c => ({ ...c })))).map(c => ({
+        ...c, active: true, pubDate: AJOUT, ...(contentHash ? { contentHash } : {}), ...extra,
+    }));
+}
+
+test('dateModification : un appel nouveau n en recoit pas', async () => {
+    const source = sansContenu('dmtest', 1);
+
+    const resultat = await dansUnDepotTemporaire([], () => integrateCalls(source, ['dmtest'], [], MAINTENANT));
+
+    assert.equal(resultat.length, 1);
+    assert.equal(resultat[0].pubDate, MAINTENANT.toISOString(), 'pubDate posee a la creation');
+    assert.equal('dateModification' in resultat[0], false);
+});
+
+test('dateModification : un appel inchange laisse calls.json strictement identique', async () => {
+    const source = sansContenu('dmtest', 2);
+    const anciens = await anciensAvecHash(source, null);
+    const avant = JSON.stringify(anciens, null, 2);
+
+    let apres;
+    await dansUnDepotTemporaire(anciens, async () => {
+        await integrateCalls(source, ['dmtest'], [], MAINTENANT);
+        apres = await fs.readFile('./www/_data/calls.json', 'utf8');
+    });
+
+    assert.equal(apres, avant, 'aucune ligne ne bouge');
+});
+
+test('dateModification : un appel modifie recoit la date du passage, pubDate conservee', async () => {
+    const source = sansContenu('dmtest', 1);
+    const anciens = await anciensAvecHash(source, 'hash-d-une-ancienne-version');
+
+    const resultat = await dansUnDepotTemporaire(anciens, () => integrateCalls(source, ['dmtest'], [], MAINTENANT));
+
+    assert.equal(resultat.length, 1);
+    assert.equal(resultat[0].dateModification, MAINTENANT.toISOString());
+    assert.equal(resultat[0].pubDate, AJOUT, 'pubDate reste la date d ajout');
+});
+
+test('dateModification : un ancien hash "reset:" ne pose rien et garde la valeur existante', async () => {
+    const source = sansContenu('dmtest', 2);
+    const [a, b] = await anciensAvecHash(source, null);
+    const sansDate = { ...a, contentHash: `reset:${a.contentHash}` };
+    const avecDate = { ...b, contentHash: `reset:${b.contentHash}`, dateModification: '2026-11-15T08:00:00.000Z' };
+
+    const resultat = await dansUnDepotTemporaire([sansDate, avecDate], () => integrateCalls(source, ['dmtest'], [], MAINTENANT));
+
+    const r1 = resultat.find(c => c.slug === a.slug);
+    const r2 = resultat.find(c => c.slug === b.slug);
+    assert.equal('dateModification' in r1, false, 'pas de date posee par une reextraction en masse');
+    assert.equal(r2.dateModification, '2026-11-15T08:00:00.000Z', 'la valeur existante est conservee');
+    assert.equal(r1.pubDate, AJOUT);
+});

@@ -76,6 +76,15 @@ qu'une fois ses liens retirés un à un.
 - 21 décembre 2026 : sitemap lastmod fondé sur le contenu (PR n°59),
   garde-fou worktree Windows (PR n°60). Reste : chantier 9
   (dateModification) pour affiner les dates des appels et des tags.
+- 22 décembre 2026 : chantier 9 fait (`dateModification` posée par
+  `diffChecker.mjs` dans la branche « même slug, hash différent », avec
+  quatre tests : appel nouveau, inchangé, modifié, ancien hash `reset:`).
+  Deux règles qui en découlent :
+  - toute réextraction en masse passe par un `contentHash` préfixé
+    `reset:` (cf commit `b8e32f760`) : le garde-fou ne date alors pas
+    l'appel, sinon des centaines d'appels recevraient la même date ;
+  - les tests se lancent avec `node --env-file .env --test` (sans la clé,
+    `llmParser.mjs` plante à l'import et trois fichiers échouent à tort).
 
 ## En attente, dans l'ordre
 
@@ -245,19 +254,6 @@ partir d'une classification aussi juste que possible) :
   d'Open Policy Finder sont dans Mir@bel mais sans politique ; 22 n'ont ni
   Mir@bel ni Open Policy Finder, leur ligne affiche « Non renseignée ». La
   licence des données Mir@bel reste à confirmer avant toute publication.
-
-### 9. `dateModification` posée par le mécanisme de diff
-
-`pubDate` n'est posé qu'à la création d'un appel (`diffChecker.mjs`, branche
-« Completely new call ») : quand un appel existant change (`{...ancien,
-...nouveau}`), il garde sa date d'ajout. Le `lastmod` du sitemap, calculé sur le
-contenu, retarde donc pour les appels modifiés. À faire : poser
-`dateModification: now` dans la branche « même slug, hash différent », sans
-toucher au calcul du hash ni au rappel du modèle (le mécanisme de diff garde le
-coût d'extraction minuscule), avec tests dans `diffChecker.test.mjs` : appel
-nouveau (pas de `dateModification`), appel inchangé (date intacte), appel
-modifié (date posée, `pubDate` conservé). `scrapers/lastmodSitemap.mjs` lit déjà
-ce champ s'il existe.
 
 ### 10. Casse des noms de revue
 
