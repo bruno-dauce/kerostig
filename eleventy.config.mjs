@@ -246,6 +246,27 @@ export default async function (eleventyConfig) {
                 return va - vb;
             });
     });
+
+    // Appels clos d'une discipline, les plus recents d'abord (echeance de
+    // soumission decroissante). Meme jointure que appelsDeLaDiscipline, par la
+    // revue (ISSN -> code FNEGE), et meme critere de cloture que la fiche revue
+    // (appelsArchivesDeLaRevue) : un appel est archive quand appelAffichable
+    // dit non. Renvoie {total, appels} ; appels est tronque a `limite`, le total
+    // sert a dire combien d'appels la liste ne montre pas. Chaque entree porte
+    // la revue, pour que la ligne dise de quelle revue vient l'appel.
+    eleventyConfig.addFilter("appelsArchivesDeLaDiscipline", function (allCalls, journals, code, limite = 20) {
+        if (!allCalls || !journals || !code) return { total: 0, appels: [] };
+        const ts = (call) => {
+            const t = Date.parse(echeanceSoumission(call.dates) || "");
+            return Number.isNaN(t) ? -Infinity : t;
+        };
+        const clos = allCalls
+            .filter((call) => !appelAffichable(call))
+            .map((call) => ({ call, revue: trouverRevueDeLAppel(journals, call) }))
+            .filter(({ revue }) => revue && revue.discipline_code === code)
+            .sort((a, b) => ts(b.call) - ts(a.call));
+        return { total: clos.length, appels: clos.slice(0, limite) };
+    });
     // --- fin pages discipline -------------------------------------------------
 
     // Revues effectivement couvertes par un scraper actif (scrapers/journals/*.mjs).
