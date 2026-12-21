@@ -2789,52 +2789,41 @@
     "url": "https://link.springer.com/collections/beigcgbiga",
     "title": "Business, Human Rights Abuses, and the Climate Crisis: Towards Integrated Responses",
     "slug": "springer-call-for-papers-business-human-rights-abuses-and-the-climate-crisis-towards-integrated-responses",
-    "contentHash": "658db71e12be638fbf2fb3aeaa4b1012ea55b47d232b89e9dfbb7ed4f4a6a828",
+    "contentHash": "71c0c47fb330b6d2092aeb1632f773745423c14a82ceaef8f4da5ace74bc6c3b",
     "topics": [
       "Human rights abuses and climate change nexus",
       "Modern slavery and labour exploitation",
       "Environmental destruction and greenhouse gas emissions",
-      "Climate-induced displacement and human trafficking",
-      "Vicious cycles between climate change and human rights abuses",
-      "Multi-directional complex feedback loops in value chains",
-      "Compounding injustices and social-ecological harms",
-      "Corporate responsibility and human rights frameworks",
-      "Respect, Protect, Remedy framework limitations",
-      "Diffused and temporally extended corporate responsibility",
-      "Just Transition pathways and labour rights",
+      "Climate-related displacement and vulnerability",
+      "Business responsibility and corporate accountability",
       "Due diligence and disclosure frameworks",
-      "Collective action and intergenerational duties",
-      "Rights-based approaches to nature",
-      "Trade-offs in mitigation and adaptation pathways",
-      "Renewable energy and critical mineral extraction harms",
-      "Worker and community voices in transition planning",
-      "Business ethics at human rights-climate nexus",
-      "Concepts of complicity and culpable ignorance",
-      "Shared but differentiated responsibilities",
-      "Prevention, mitigation and remedy allocation",
-      "Multi-stakeholder governance and fragmentation"
+      "Just transition pathways",
+      "Supply chain governance",
+      "Concept of remedy and respect in climate contexts",
+      "Trade-offs in mitigation and adaptation",
+      "Collective responsibility and diffused causation",
+      "Rights-based approaches to climate justice",
+      "Regulatory frameworks for business accountability"
     ],
     "description": {
       "paragraphs": [
-        "This special issue addresses the interconnected crises of human rights abuses and climate change, recognizing that environmental destruction and labour exploitation form mutually reinforcing cycles through global value chains. Existing normative frameworks—whether rooted in human rights theory or climate ethics—inadequately capture the complexity of these entangled harms and their implications for business responsibility.",
-        "The special issue invites scholars from diverse disciplines to develop conceptual insights and practical guidance at this nexus. It welcomes papers that challenge existing frameworks, develop new ethical concepts tailored to these crises, and centre affected communities' experiences. Submissions may examine how corporations should respect human rights when harms emerge cumulatively, how responsibility should be allocated across actors, and what trade-offs in transition pathways are ethically permissible.",
-        "The issue particularly encourages work explaining why current frameworks are insufficient and demonstrating how theoretical advances can inform context-sensitive solutions. Submissions may also critically examine emerging regulatory approaches and integrate insights from strategic litigation, civil society campaigns, and multi-stakeholder initiatives."
+        "This special issue addresses the interconnected crises of business-related human rights abuses and climate change, recognizing that these phenomena are mutually reinforcing rather than separate problems. The issue explores how existing normative frameworks in human rights and climate ethics struggle to account for complex, multi-directional feedback loops between social and ecological harms circulating through global value chains and earth systems.",
+        "The special issue seeks scholarly work that develops new conceptual tools and practical guidance for addressing the human rights-climate change nexus. It welcomes papers from diverse disciplines that challenge blind spots in current business ethics frameworks, particularly regarding human rights implications of climate transition pathways. Contributions should advance theory while informing practice, bringing together insights from corporate governance, law, sustainability, and international relations."
       ]
     },
     "tags": [
       "business ethics",
       "human rights",
       "climate change",
-      "labour rights",
       "corporate responsibility",
-      "supply chain governance",
-      "just transition",
-      "environmental justice"
+      "sustainability",
+      "labour rights",
+      "supply chain governance"
     ],
     "editors": [
       {
         "name": "Martijn Boersma",
-        "affiliation": "University of Sydney"
+        "affiliation": "The University of Sydney Business School"
       },
       {
         "name": "Andrew Crane",
@@ -2853,7 +2842,7 @@
     "dates": [
       {
         "date": "2026-05-20T12:00:00.000Z",
-        "description": "Special Issue Information Session",
+        "description": "Special Issue Information Session (9am BST)",
         "is_full_paper_submission_deadline": false
       },
       {
@@ -2863,23 +2852,28 @@
       },
       {
         "date": "2026-09-22T12:00:00.000Z",
-        "description": "Paper development workshop for Europe, Africa, and Americas time zones",
+        "description": "Hybrid paper development workshop for Europe / Africa / Americas",
         "is_full_paper_submission_deadline": false
       },
       {
         "date": "2026-09-25T12:00:00.000Z",
-        "description": "Paper development workshop for Asia-Pacific time zones",
+        "description": "Hybrid paper development workshop for Asia–Pacific",
         "is_full_paper_submission_deadline": false
       },
       {
         "date": "2027-02-01T12:00:00.000Z",
-        "description": "Full paper submission deadline",
+        "description": "Full paper submission deadline via Editorial Manager",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2027-02-15T12:00:00.000Z",
+        "description": "Full paper submission deadline for consideration in special issue",
         "is_full_paper_submission_deadline": true
       }
     ],
     "controle": {
-      "longueur": 1287,
-      "tauxCopie": 0.0189873417721519,
+      "longueur": 959,
+      "tauxCopie": 0,
       "relance": true,
       "topicsTropLongs": 0
     },
@@ -2894,33 +2888,35 @@
     "url": "https://link.springer.com/collections/diafadeeeg",
     "title": "To Right a Wrong: Theorizing and Guiding the Practice of Moral Repair",
     "slug": "springer-call-for-papers-to-right-a-wrong-theorizing-and-guiding-the-practice-of-moral-repair",
-    "contentHash": "d9962b6b924eac64bad549bca1cc319f722e80834bc314dcf7fec7508c332072",
+    "contentHash": "055bcea85182086a167a63bde954d747665436ee1d0c50a50566504e899da1d4",
     "topics": [
-      "Scope and limits of corporate moral repair",
-      "Moral repair procedures and approaches",
-      "Conceptualization of wrongdoing, responsibility, and victimhood",
-      "Relationship between moral repair and legal reparations",
-      "Corporate acknowledgment of responsibility and legal risks",
-      "Selection and sequencing of amends",
+      "Scope and limits of corporate moral responsibility",
+      "Moral repair approaches and procedures",
+      "Conceptualizing wrongdoing, offender, responsibility, and victimhood",
+      "Legal reparations versus morally motivated repair",
+      "Corporate acknowledgment of wrongdoing and associated risks",
+      "Ethical principles for selecting and sequencing amends",
       "Contextual factors in moral repair evaluation",
       "Symbolic forms of moral repair",
       "Spiritual and religious traditions in moral repair",
-      "Third-party mediation in moral repair",
+      "Third-party facilitation and mediation",
       "Moral repair and existing business responsibility frameworks",
-      "Moral repair and systemic capitalist harm"
+      "Moral repair under systemic capitalism"
     ],
     "description": {
       "paragraphs": [
-        "Firms increasingly acknowledge past wrongdoings and attempt to repair damaged relationships with affected stakeholders through various remedial efforts. Despite growing practical initiatives by companies like Boeing and mining corporations addressing the consequences of their actions, moral repair remains theoretically fragmented and empirically understudied. The concept is often discussed under different labels, and guidance for practice remains uncertain and context-dependent.",
-        "This special issue aims to consolidate disparate scholarly conversations about moral repair by advancing theoretical understanding, strengthening empirical analysis, and providing practical guidance. The issue seeks contributions examining the nature of corporate moral repair, its ethical foundations, the dilemmas arising in practice, and how firms can navigate the complex task of satisfying victims' needs while maintaining equity across different stakeholders. The collection welcomes multidisciplinary and methodologically diverse submissions addressing the concept's boundaries, philosophical underpinnings, relationships to legal compliance, and contextual influences."
+        "Corporations increasingly attempt to repair harm caused by wrongdoings through collaborative processes with affected stakeholders. These moral repair efforts aim to restore relationships and address negative consequences, yet they often remain controversial and leave victims dissatisfied, as seen in cases involving Boeing, Sibanye-Stillwater, and mining companies.",
+        "While scholars have examined various aspects of moral repair, the field remains fragmented with inconsistent terminology and limited empirical research. This special issue seeks to consolidate disparate scholarly conversations to advance theoretical understanding and provide practical guidance for firms navigating the paradoxical demands of moral repair: understanding victims' specific needs while maintaining equity across different victims.",
+        "The issue welcomes original contributions from multiple disciplines addressing what moral repair is and should be, its ethical dilemmas, and how firms can responsibly address these challenges. Papers may explore philosophical foundations, practical procedures, contextual factors, symbolic dimensions, and tensions between legal compliance and moral responsibility in corporate repair efforts."
       ]
     },
     "tags": [
-      "moral repair",
       "business ethics",
-      "corporate responsibility",
-      "stakeholder relations",
-      "restorative justice"
+      "moral repair",
+      "corporate wrongdoing",
+      "stakeholder relationships",
+      "reparations",
+      "responsibility"
     ],
     "editors": [
       {
@@ -2948,7 +2944,7 @@
     "dates": [
       {
         "date": "2026-06-11T12:00:00.000Z",
-        "description": "Virtual workshop for paper development",
+        "description": "Virtual workshop - informational session",
         "is_full_paper_submission_deadline": false
       },
       {
@@ -2958,9 +2954,9 @@
       }
     ],
     "controle": {
-      "longueur": 1159,
+      "longueur": 1204,
       "tauxCopie": 0,
-      "relance": false,
+      "relance": true,
       "topicsTropLongs": 0
     },
     "active": true,
@@ -5996,21 +5992,22 @@
     "url": "https://link.springer.com/collections/cadfcdhfff",
     "title": "13th Triennial Invitational Choice Symposium",
     "slug": "springer-13th-triennial-invitational-choice-symposium",
-    "contentHash": "a20272b76b67020164ec3e8900c502fa8077eefa26bc73d462721248de574d33",
+    "contentHash": "8f31407c83c91257a2e065c49b3eb1d06df3cd05482499af9fdbd2954a96a2b1",
     "topics": [
       "Individual choice behavior",
       "Decision making",
-      "Interdisciplinary research on choice",
-      "Marketing theory and practice"
+      "Interdisciplinary perspectives on choice",
+      "Consumer behavior research"
     ],
     "description": {
       "paragraphs": [
-        "Marketing Letters will publish a special collection of papers from the 13th Triennial Invitational Choice Symposium, continuing the journal's traditional role in disseminating symposium proceedings. The collection welcomes manuscripts that synthesize workshop discussions and insights to reach a broader research audience and influence future research directions.",
-        "The special collection seeks high-quality research that advances understanding of individual choice behavior and decision-making through interdisciplinary perspectives. Papers will be evaluated on their capacity to generate important and potentially transformative future research, as well as their relevance to both marketing theory and practice."
+        "Marketing Letters is publishing a special collection featuring papers from the 13th Triennial Invitational Choice Symposium. The journal has a tradition of hosting Choice Symposium proceedings, with prior contributions ranking among its most-cited works. The collection welcomes manuscripts that synthesize workshop discussions and extend their insights to broader audiences.",
+        "The special collection seeks interdisciplinary research that deepens understanding of how individuals make choices and decisions. Submissions should draw on multiple academic perspectives and demonstrate potential to drive innovative future research while remaining relevant to both marketing scholarship and practice. All manuscripts undergo the journal's standard editorial review process.",
+        "Submissions are limited to 5,000 words including abstract, main text, and references. Papers should be submitted through Marketing Letters' system, selecting 'research' as the article type and the Choice Symposium collection. Accepted articles will be published online as they are accepted and designated as part of the special collection."
       ]
     },
     "tags": [
-      "choice",
+      "choice behavior",
       "decision making",
       "marketing",
       "interdisciplinary research"
@@ -6036,14 +6033,14 @@
     "associate_editors": [],
     "dates": [
       {
-        "date": "2026-12-15T12:00:00.000Z",
+        "date": "2027-01-15T12:00:00.000Z",
         "description": "Submission deadline",
         "is_full_paper_submission_deadline": true
       }
     ],
     "controle": {
-      "longueur": 710,
-      "tauxCopie": 0.03488372093023256,
+      "longueur": 1105,
+      "tauxCopie": 0.06993006993006994,
       "relance": false,
       "topicsTropLongs": 0
     },
@@ -19307,7 +19304,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-09-06T09:51:06.483Z"
   },
   {
@@ -36806,7 +36803,8 @@
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2027-01-20T08:50:52.744Z"
   },
   {
     "journal": "Human Resource Management Journal",
@@ -40051,27 +40049,20 @@
     "url": "https://www.managementinternational.ca/2026/02/09/secret-et-silence-dans-le-management-des-organisations-en-afrique/",
     "title": "Secret et silence dans le management des organisations en Afrique",
     "slug": "mi-secret-et-silence-dans-le-management-des-organisations-en-afrique",
-    "contentHash": "214378925d41167210fd672fa9d2f41c9019091ab1f7476d109e2ad36abfc9e9",
+    "contentHash": "d946e153e7d37e0f143d9ce7930f1c6c80a00c90cea3c9317e37b4db5f47ec82",
     "topics": [
-      "Pratiques de secret et de silence dans les contextes organisationnels africains",
-      "Dynamiques de pouvoir et de contrôle liées au secret en Afrique",
-      "Impacts du silence sur la communication organisationnelle et la gouvernance",
-      "Aspects culturels, historiques et politiques du secret dans les organisations africaines",
-      "Résistance, conformité et stratégies d'adaptation face au silence imposé",
-      "Éthique et responsabilité managériale dans la gestion du secret organisationnel"
+      "Secret et silence",
+      "Management des organisations",
+      "Afrique"
     ],
     "description": {
       "paragraphs": [
-        "Cet appel à contributions s'intéresse aux phénomènes de secret et de silence dans les organisations opérant en Afrique. Il vise à explorer comment ces pratiques façonnent les dynamiques organisationnelles, les relations de pouvoir et les processus de gestion, tout en considérant les spécificités contextuelles du continent africain.",
-        "La revue recherche des travaux qui examinent les manifestations du secret et du silence dans différents types d'organisations, leurs causes, leurs conséquences et leurs implications pour le management. Les contributions doivent intégrer une perspective critique et contextuelle, tenant compte des dimensions culturelles, historiques et institutionnelles africaines."
+        "Cet appel à contributions invite les chercheurs à explorer les phénomènes de secret et de silence dans le contexte du management organisationnel africain. Il s'adresse aux académiques et praticiens intéressés par la compréhension des dynamiques informelles, des non-dits et des pratiques cachées qui influencent la gestion des organisations en Afrique."
       ]
     },
     "tags": [
       "management africain",
-      "secret organisationnel",
-      "silence",
-      "gouvernance",
-      "dynamiques de pouvoir"
+      "secret et silence"
     ],
     "editors": [
       {
@@ -40102,13 +40093,19 @@
     "associate_editors": [],
     "dates": [
       {
-        "date": "2026-11-30T11:00:00.000Z",
+        "date": "2026-11-30T12:00:00.000Z",
         "description": "Date limite de soumission",
         "is_full_paper_submission_deadline": true
       }
     ],
     "active": true,
-    "pubDate": "2026-08-12T16:46:36.302Z"
+    "pubDate": "2026-08-12T16:46:36.302Z",
+    "controle": {
+      "longueur": 352,
+      "tauxCopie": 0,
+      "relance": false,
+      "topicsTropLongs": 0
+    }
   },
   {
     "journal": "Revue française de gestion",
@@ -41773,27 +41770,31 @@
     "url": "https://link.springer.com/collections/egaahfecfe",
     "title": "Data Science",
     "slug": "springer-data-science",
-    "contentHash": "7cb2eccc88772c26a1c191bf7e0b99f764827f167ced96a85059bf6bd01f01fa",
+    "contentHash": "be90ed10ccdc77a7e0e56bac39e20106630b784d4dec107497133bb20e051d71",
     "topics": [
       "Ethics and governance in analytics",
       "Big data and analytics",
       "Organizational issues in analytics adoption",
       "Data quality and analytics",
       "Analytics and decision support",
-      "OR techniques and applications",
       "Predictive analytics",
-      "Data visualization"
+      "Optimization techniques",
+      "Data visualization",
+      "Problem structuring",
+      "Soft OR techniques"
     ],
     "description": {
       "paragraphs": [
-        "This special section seeks papers advancing both theoretical foundations and practical applications of data science and predictive analytics. The focus is on demonstrating how new analytical techniques create measurable organizational value and may necessitate organizational change to be effective. The section bridges operations research and analytics by exploring how OR methods and innovations from the analytics movement can be integrated together."
+        "This special section seeks papers advancing both theoretical foundations and practical applications of data science and predictive analytics. The focus extends beyond technique description to demonstrate how methods create organizational value and potentially drive organizational change needed for effective implementation.",
+        "The section bridges operations research and analytics by examining how OR disciplines and data science techniques address contemporary organizational challenges. Topics of interest include ethical data handling and governance, applications of optimization to large-scale datasets, adoption barriers in organizations, data quality assessment, and integration of visualization and problem-structuring approaches in analytics projects."
       ]
     },
     "tags": [
       "data science",
       "analytics",
       "operations research",
-      "predictive analytics"
+      "predictive analytics",
+      "big data"
     ],
     "editors": [
       {
@@ -41824,7 +41825,7 @@
     "active": true,
     "pubDate": "2026-08-11T21:25:02.631Z",
     "controle": {
-      "longueur": 453,
+      "longueur": 756,
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
@@ -50758,14 +50759,15 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T01:40:43.907Z",
     "controle": {
       "longueur": 796,
       "tauxCopie": 0,
       "relance": true,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2027-01-20T08:50:52.744Z"
   },
   {
     "journal": "Academy of Management Perspectives",
