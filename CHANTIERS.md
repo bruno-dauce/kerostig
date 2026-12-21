@@ -73,6 +73,9 @@ qu'une fois ses liens retirés un à un.
   désactivé ; le run manuel du 2026-11-07 en avait désactivé 13 à tort
   — PR #55. Validé en conditions réelles le 2026-11-07 : 2 appels
   préservés sur 244, aucun désactivé à tort.
+- 21 décembre 2026 : sitemap lastmod fondé sur le contenu (PR n°59),
+  garde-fou worktree Windows (PR n°60). Reste : chantier 9
+  (dateModification) pour affiner les dates des appels et des tags.
 
 ## En attente, dans l'ordre
 
