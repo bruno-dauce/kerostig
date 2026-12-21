@@ -5,6 +5,8 @@ import { DateTime } from "luxon";
 import { echeanceDepassee } from "./scrapers/echeance.mjs";
 import { extraireDescription, resumerDescription, lienSourceOriginale, lienContactEditeurs } from "./scrapers/extrait.mjs";
 import { trouverAppelConjoint } from "./scrapers/numerosConjoints.mjs";
+import { execFileSync } from "node:child_process";
+import { lastmodAppel, plusRecente, enIso, plafonner } from "./scrapers/lastmodSitemap.mjs";
 import { descriptionMetaRevue, revuesVoisines } from "./scrapers/ficheRevue.mjs";
 import { titreMetaAppel, descriptionMetaAppel } from "./scrapers/metaAppel.mjs";
 
@@ -804,6 +806,72 @@ export default async function (eleventyConfig) {
             dansDoaj: ao && typeof ao.dans_doaj === "boolean" ? ao.dans_doaj : null,
             lienOriginal: Boolean(lienSourceOriginale(call)),
         });
+    });
+
+    // <lastmod> du sitemap, fonde sur le contenu (cf scrapers/lastmodSitemap.mjs).
+    // Une page sans date fiable n'a pas de lastmod : le gabarit l'omet.
+    const normIssn = (v) => (v || "").toString().replace(/[^0-9Xx]/g, "").toUpperCase();
+    const indexLastmod = new WeakMap();
+    const indexDesDates = (allCalls, journals) => {
+        if (indexLastmod.has(allCalls)) return indexLastmod.get(allCalls);
+        const parIssn = new Map();
+        const parDiscipline = new Map();
+        const toutes = [];
+        const garder = (map, cle, t) => {
+            if (cle && (!map.has(cle) || t > map.get(cle))) map.set(cle, t);
+        };
+        for (const call of allCalls) {
+            const t = lastmodAppel(call);
+            if (t === null) continue;
+            toutes.push(t);
+            garder(parIssn, normIssn(call.issn), t);
+            const revue = trouverRevueDeLAppel(journals, call);
+            garder(parDiscipline, revue && revue.discipline_code, t);
+        }
+        const index = { parIssn, parDiscipline, global: plusRecente(toutes) };
+        indexLastmod.set(allCalls, index);
+        return index;
+    };
+
+    // Pages editoriales : date du dernier commit du fichier. Dans un clone
+    // superficiel (Cloudflare peut en faire un), tous les fichiers recoivent la
+    // date du seul commit present : cette date n'est alors pas fiable, on l'omet.
+    let cloneSuperficiel;
+    const dateDernierCommit = (inputPath) => {
+        try {
+            if (cloneSuperficiel === undefined) {
+                cloneSuperficiel = execFileSync("git", ["rev-parse", "--is-shallow-repository"], { encoding: "utf8" }).trim() !== "false";
+            }
+            if (cloneSuperficiel) return null;
+            const iso = execFileSync("git", ["log", "-1", "--format=%cI", "--", inputPath], { encoding: "utf8" }).trim();
+            const t = Date.parse(iso);
+            return Number.isNaN(t) ? null : t;
+        } catch {
+            return null;
+        }
+    };
+
+    eleventyConfig.addFilter("lastmodSitemap", function (page, allCalls, journals) {
+        const donnees = page.data || {};
+        const index = indexDesDates(allCalls || [], journals);
+        let t = null;
+        if (donnees.call) {
+            t = lastmodAppel(donnees.call);
+        } else if (donnees.tag && Array.isArray(donnees.tag.calls)) {
+            t = plusRecente(donnees.tag.calls.map((c) => lastmodAppel(c)));
+        } else if (donnees.revue) {
+            const ids = [donnees.revue.eissn, donnees.revue.pissn, donnees.revue.issn_cle].map(normIssn).filter(Boolean);
+            t = plusRecente(ids.map((id) => index.parIssn.get(id) ?? null));
+        } else if (donnees.discipline) {
+            t = index.parDiscipline.get(donnees.discipline.code) ?? null;
+        } else if (page.url === "/") {
+            t = index.global;
+        } else if (/(about|mentions-legales|soutenir)\.html$/.test(page.inputPath || "")) {
+            t = dateDernierCommit(page.inputPath);
+        }
+        // Plafond commun a toutes les pages : aucun lastmod dans le futur, quelle
+        // que soit la source de la date (appel, dernier commit, horloge du clone).
+        return enIso(plafonner(t));
     });
 
     // Retire les espaces et l'indentation entre les balises d'une carte d'appel.

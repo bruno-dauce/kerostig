@@ -234,6 +234,19 @@ partir d'une classification aussi juste que possible) :
   Mir@bel ni Open Policy Finder, leur ligne affiche « Non renseignée ». La
   licence des données Mir@bel reste à confirmer avant toute publication.
 
+### 9. `dateModification` posée par le mécanisme de diff
+
+`pubDate` n'est posé qu'à la création d'un appel (`diffChecker.mjs`, branche
+« Completely new call ») : quand un appel existant change (`{...ancien,
+...nouveau}`), il garde sa date d'ajout. Le `lastmod` du sitemap, calculé sur le
+contenu, retarde donc pour les appels modifiés. À faire : poser
+`dateModification: now` dans la branche « même slug, hash différent », sans
+toucher au calcul du hash ni au rappel du modèle (le mécanisme de diff garde le
+coût d'extraction minuscule), avec tests dans `diffChecker.test.mjs` : appel
+nouveau (pas de `dateModification`), appel inchangé (date intacte), appel
+modifié (date posée, `pubDate` conservé). `scrapers/lastmodSitemap.mjs` lit déjà
+ce champ s'il existe.
+
 ### 10. Casse des noms de revue
 
 Constat du 2026-10-20 : des fiches affichent un nom en minuscules, par exemple
