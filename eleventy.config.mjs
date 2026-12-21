@@ -713,6 +713,18 @@ export default async function (eleventyConfig) {
         return calls.filter(appelAffichable);
     });
 
+    // Plus grande valeur d'un champ numerique dans une liste d'objets : sert a
+    // mettre a l'echelle le graphique d'evolution de la fiche revue (Nunjucks ne
+    // laisse pas un set dans une boucle sortir de celle-ci).
+    eleventyConfig.addFilter("maximumDe", function (liste, champ) {
+        return (liste || []).reduce((m, x) => Math.max(m, Number(x && x[champ]) || 0), 0);
+    });
+
+    // Entier avec separateur de milliers a la francaise (6 350 et non 6350).
+    eleventyConfig.addFilter("nombreFr", function (n) {
+        return Number.isFinite(Number(n)) && n !== null ? new Intl.NumberFormat("fr-FR").format(Number(n)) : "";
+    });
+
     // Seuil d'indexation d'une page tag, en nombre d'appels reellement affiches.
     //
     // Sur les 1266 pages tag generees, 226 n'affichent aucun appel (leur unique

@@ -254,10 +254,70 @@
     {% set dueDate = call.dates | echeancePrincipale %}
     <li class="py-2.5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
       <a href="{{ ('/call/' + call.slug + '/') | url }}" class="text-sm hover:underline">{{ call.title if call.title else call.metaTitle }}</a>
-      <span class="text-xs opacity-70 flex-shrink-0">{% if dueDate and dueDate.date %}clos le {{ dueDate.date | dateOnly }}{% else %}clos{% endif %}</span>
+      <span class="text-xs opacity-70 flex-shrink-0">{# « clos le » seulement si l'echeance est passee : un appel retire du site de la
+         revue avant son echeance (date a venir) ne l'a pas atteinte, la date serait fausse. #}
+      {% if dueDate and dueDate.date and (dueDate.date | isInPast) %}clos le {{ dueDate.date | dateOnly }}{% else %}clos{% endif %}</span>
     </li>
     {% endfor %}
   </ul>
+</section>
+{% endif %}
+
+{# Evolution du volume publie, d'apres OpenAlex (metriques.evolution, cf.
+   enrichissement/ajouter-evolution-openalex.mjs). Section omise quand la cle
+   manque : historique trop court ou revue absente d'OpenAlex, jamais de valeur
+   inventee. Barres en bleu d'etude : le vert est reserve a l'acces ouvert, le
+   terracotta aux echeances. #}
+{% set ev = revue.metriques.evolution if revue.metriques else null %}
+{% if ev and ev.annees and ev.annees.length %}
+{% set maxArticles = ev.annees | maximumDe('articles') %}
+{% set nb = ev.annees.length %}
+<section class="mb-8">
+  <h2 class="text-lg font-bold mb-3">Évolution du volume publié</h2>
+
+  <figure class="mb-3">
+    <svg viewBox="0 0 300 96" class="w-full max-w-md" role="img"
+         aria-label="Articles publiés par an dans {{ revue.titre }}, de {{ ev.annees[0].annee }} à {{ ev.annees[nb - 1].annee }}">
+      {% for a in ev.annees %}
+      {% set h = ((a.articles / maxArticles) * 70) if maxArticles else 0 %}
+      <rect x="{{ (loop.index0 * (294 / nb) + 3) | round(1) }}" y="{{ (76 - h) | round(1) }}" width="{{ ((294 / nb) - 6) | round(1) }}" height="{{ h | round(1) }}" fill="#2B5F8E" rx="1">
+        <title>{{ a.annee }} : {{ a.articles }} articles</title>
+      </rect>
+      {% endfor %}
+      <line x1="0" y1="76.5" x2="300" y2="76.5" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+      <text x="3" y="91" font-size="10" fill="currentColor" fill-opacity="0.7">{{ ev.annees[0].annee }}</text>
+      <text x="297" y="91" font-size="10" fill="currentColor" fill-opacity="0.7" text-anchor="end">{{ ev.annees[nb - 1].annee }}</text>
+    </svg>
+    <figcaption class="text-xs opacity-70 mt-1">Articles publiés par an, d'après OpenAlex. Maximum : {{ maxArticles | nombreFr }} articles.</figcaption>
+  </figure>
+
+  <ul class="text-sm space-y-1.5">
+    {% if ev.variation %}
+    <li>Volume annuel moyen de {{ ev.variation.moyenne_recente | nombreFr }} articles sur {{ ev.variation.periode_recente[0] }}-{{ ev.variation.periode_recente[1] }}, contre {{ ev.variation.moyenne_precedente | nombreFr }} sur {{ ev.variation.periode_precedente[0] }}-{{ ev.variation.periode_precedente[1] }} ({% if ev.variation.pourcentage > 0 %}+{% endif %}{{ ev.variation.pourcentage }} %).</li>
+    {% endif %}
+    {% if ev.part_acces_ouvert_derniere_annee != null %}
+    <li>Part d'articles en accès ouvert en {{ ev.annees[nb - 1].annee }} : {{ ev.part_acces_ouvert_derniere_annee }} %.</li>
+    {% endif %}
+    {% if ev.citations_total != null %}
+    <li>{{ ev.citations_total | nombreFr }} citations reçues au total{% if ev.i10_index != null %}, dont {{ ev.i10_index | nombreFr }} articles cités au moins dix fois (indice i10){% endif %}.</li>
+    {% endif %}
+    {% if ev.premiere_annee_openalex %}
+    <li>Premiers articles recensés par OpenAlex : {{ ev.premiere_annee_openalex }}. Cette année ne date pas forcément la création de la revue.</li>
+    {% endif %}
+  </ul>
+
+  <details class="mt-3 text-sm">
+    <summary class="cursor-pointer opacity-80 hover:underline">Voir les chiffres année par année</summary>
+    <table class="table table-sm mt-2 max-w-xs">
+      <thead><tr><th>Année</th><th class="text-right">Articles</th>{% if ev.annees[nb - 1].acces_ouvert != null %}<th class="text-right">En accès ouvert</th>{% endif %}</tr></thead>
+      <tbody>
+        {% for a in ev.annees | reverse %}
+        <tr><td>{{ a.annee }}</td><td class="text-right">{{ a.articles | nombreFr }}</td>{% if a.acces_ouvert != null %}<td class="text-right">{{ a.acces_ouvert | nombreFr }}</td>{% endif %}</tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </details>
+  <p class="text-xs opacity-70 mt-2 text-right">Source : OpenAlex</p>
 </section>
 {% endif %}
 
