@@ -1,5 +1,111 @@
 [
   {
+    "journal": "Human Resource Management Journal",
+    "abbreviation": "wiley",
+    "issn": "1748-8583",
+    "metaTitle": "Challenging Ideal Worker Norms through Neuroinclusive Human Resource Management (NHRM) Systems",
+    "url": "https://onlinelibrary.wiley.com/pb-assets/assets/17488583/cfp/HRMJ_SI%20CfP_NeurinclusiveHRM_FINAL_2027-1797593563430.pdf",
+    "title": "Challenging Ideal Worker Norms through Neuroinclusive Human Resource Management (NHRM) Systems",
+    "slug": "wiley-challenging-ideal-worker-norms-through-neuroinclusive-human-resource-management-nhrm-systems",
+    "contentHash": "caa8faea4c1e4f082fc2ffb2f0bf721f0d1093d992bc17b642a542b9d7262e0f",
+    "topics": [
+      "Neuroinclusive human resource management",
+      "Ideal worker norms",
+      "Neurodiversity in the workplace",
+      "Inclusive organizational practices",
+      "Neurodivergent employees",
+      "HR systems and policies",
+      "Workplace accommodation",
+      "Neurodiversity and organizational culture"
+    ],
+    "description": {
+      "paragraphs": [
+        "This special issue examines how human resource management systems can be redesigned to challenge traditional ideal worker norms and promote neuroinclusion in organizations. The call seeks research on neuroinclusive HR practices that recognize and support neurodivergent employees, including those with autism, ADHD, dyslexia, and other neurological differences."
+      ]
+    },
+    "tags": [
+      "neurodiversity",
+      "human resources",
+      "organizational inclusion",
+      "disability",
+      "workplace practices"
+    ],
+    "editors": [],
+    "associate_editors": [],
+    "dates": [
+      {
+        "date": "2028-03-01T11:00:00.000Z",
+        "description": "Submission window opens",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2028-03-31T10:00:00.000Z",
+        "description": "Submission deadline",
+        "is_full_paper_submission_deadline": true
+      }
+    ],
+    "controle": {
+      "longueur": 361,
+      "tauxCopie": 0,
+      "relance": false,
+      "topicsTropLongs": 0
+    },
+    "active": true,
+    "pubDate": "2026-12-24T14:50:26.335Z"
+  },
+  {
+    "journal": "Human Resource Management Journal",
+    "abbreviation": "wiley",
+    "issn": "1748-8583",
+    "metaTitle": "When Colleagues Are the Community: Human Resource Management, Difference, and Chosen Community on International Assignemtn",
+    "url": "https://onlinelibrary.wiley.com/cfp/HRMJSI_WhenColleaguesareCommunity_FINAL_2027.pdf",
+    "title": "When Colleagues Are the Community: Human Resource Management, Difference, and Chosen Community on International Assignment",
+    "slug": "wiley-when-colleagues-are-the-community-human-resource-management-difference-and-chosen-community-on-international-assignemtn",
+    "contentHash": "946618e9ead58789934ba8b56f8f898387a4e9209ce0e1838b464c3786708e60",
+    "topics": [
+      "International assignee experience and adaptation",
+      "Social integration of expatriates",
+      "Workplace community and belonging",
+      "Diversity and inclusion in international contexts",
+      "Host country national relationships",
+      "Third-country national experiences",
+      "Psychological adjustment and well-being",
+      "Organizational support systems",
+      "Cultural identity negotiation",
+      "Family and social networks on assignment"
+    ],
+    "description": {
+      "paragraphs": [
+        "This special issue examines how international assignees form meaningful communities and connections in their host locations, particularly through workplace relationships with colleagues. Rather than relying solely on traditional expatriate support networks or family structures, the call focuses on how assigned employees create chosen communities and experience belonging through their professional interactions and social integration at work.",
+        "The collection seeks scholarly work exploring the human resource management dimensions of international assignment, including how organizations support expatriates in building workplace communities, how differences in background and culture shape these relationships, and how individual assignees navigate social integration across organizational and national boundaries."
+      ]
+    },
+    "tags": [
+      "international assignment",
+      "expatriation",
+      "human resource management",
+      "workplace community",
+      "diversity and inclusion"
+    ],
+    "editors": [],
+    "associate_editors": [],
+    "dates": [
+      {
+        "date": "2028-01-01T11:00:00.000Z",
+        "description": "Submission window",
+        "is_full_paper_submission_deadline": true
+      }
+    ],
+    "controle": {
+      "longueur": 815,
+      "tauxCopie": 0,
+      "relance": false,
+      "topicsTropLongs": 0
+    },
+    "active": true,
+    "pubDate": "2026-12-24T14:50:26.335Z"
+  },
+  {
     "journal": "Journal of Vocational Behavior",
     "abbreviation": "elsevier",
     "issn": "1095-9084",
@@ -2116,7 +2222,7 @@
     "url": "https://onlinelibrary.wiley.com/page/journal/14682273/call-for-papers/displacement",
     "title": "Displacement and the Internationalised University: Rethinking Inclusion, Knowledge and Academic Membership",
     "slug": "wiley-displacement-and-the-internationalised-university-rethinking-inclusion-knowledge-and-academic-membership",
-    "contentHash": "b038ac341dba59198a1ce5c0f709a0a7d822b016151a36692e5f5846c521929e",
+    "contentHash": "57d5ae618146b2db866e83d9281353c54e78803c9cb8d93d319a5d84ed39e8a8",
     "topics": [
       "Rethinking the university through displacement",
       "Internationalisation and hospitality",
@@ -2124,31 +2230,34 @@
       "Academic membership and universality",
       "Bordering and institutional responsibility",
       "Institutional inclusion and support",
-      "Access and participation",
+      "Access and recognition",
+      "Participation and belonging",
       "Sanctuary and academic humanitarianism",
       "Migration governance and legal status",
-      "Sustainable inclusion",
+      "Sustainable inclusion beyond temporary support",
       "Academic careers and professional reconstruction",
       "Disrupted academic trajectories",
       "Qualification and experience recognition",
       "Academic labour markets and professional identity",
       "Comparative and conceptual contributions",
       "Research ethics and decolonial approaches",
-      "Participatory research methods"
+      "Participatory research methods",
+      "Displacement across different national and institutional contexts"
     ],
     "description": {
       "paragraphs": [
-        "Universities increasingly support displaced students and scholars through specialized programs, yet significant gaps remain in understanding how they experience institutional membership and long-term participation. Current research often treats these groups separately and focuses on access rather than what happens after entry, including recognition of prior knowledge and progression to academic authority.",
-        "This special issue examines displacement across diverse geographic contexts and migration regimes, investigating how legal status, institutional categorization, and recognition practices shape experiences. It connects displacement to internationalization debates, challenging assumptions that international mobility is voluntary by highlighting how forced displacement involves constrained, unequally resourced mobility.",
-        "The collection invites conceptual, empirical, and methodological contributions using displacement as a lens to examine universities themselves. It welcomes work on institutional inclusion, epistemic recognition, sanctuary initiatives, academic career reconstruction, and the relationship between forced mobility and internationalization, aiming to advance equitable forms of academic participation beyond emergency responses."
+        "Higher education institutions have developed various support mechanisms for displaced students and scholars, yet significant research gaps remain regarding long-term institutional membership, epistemic recognition, and how experiences differ across geographic and institutional contexts. This special issue brings together previously separate literatures to examine how displacement shapes academic participation and inclusion over time.",
+        "The special issue connects displacement to debates on higher education internationalisation, examining how forced mobility differs from voluntary international academic movement. It investigates how legal status, institutional categorisation, and recognition practices shape educational and professional trajectories within universities.",
+        "The collection welcomes conceptual, empirical, and methodological contributions examining institutional inclusion, epistemic recognition, academic careers after displacement, and the relationship between forced mobility and internationalisation, particularly from diverse geographic contexts."
       ]
     },
     "tags": [
       "displacement",
       "higher education",
-      "forced migration",
+      "refugee students",
+      "displaced scholars",
       "academic inclusion",
-      "refugee students"
+      "institutional belonging"
     ],
     "editors": [
       {
@@ -2171,19 +2280,25 @@
     "associate_editors": [],
     "dates": [
       {
+        "date": "2027-01-10T11:00:00.000Z",
+        "description": "Abstract submission deadline",
+        "is_full_paper_submission_deadline": false
+      },
+      {
         "date": "2027-03-07T11:00:00.000Z",
-        "description": "Submission deadline",
+        "description": "Full manuscript submission deadline",
         "is_full_paper_submission_deadline": true
       }
     ],
     "controle": {
-      "longueur": 1253,
-      "tauxCopie": 0,
+      "longueur": 1066,
+      "tauxCopie": 0.017543859649122806,
       "relance": true,
       "topicsTropLongs": 0
     },
     "active": true,
-    "pubDate": "2026-12-17T14:44:30.961Z"
+    "pubDate": "2026-12-17T14:44:30.961Z",
+    "dateModification": "2026-12-24T14:50:26.335Z"
   },
   {
     "journal": "Global Strategy Journal",
@@ -4355,51 +4470,40 @@
     "abbreviation": "wiley",
     "issn": "1467-8543",
     "metaTitle": "Embedding Voice in the Political Economy",
-    "url": "https://onlinelibrary.wiley.com/pb-assets/assets/14678543/cfp/BJIR-CFP-EmbeddingVoice-1794578509320.pdf",
+    "url": "https://onlinelibrary.wiley.com/pb-assets/assets/14678543/cfp/BJIR-CFP-EmbeddingVoice-1797528441570.pdf",
     "title": "Embedding Voice in the Political Economy",
     "slug": "wiley-embedding-voice-in-the-political-economy",
-    "contentHash": "7319b9c40b747c8120ffc0c564a7a9f9a2e310c694942c0b09c39cedc0dfab0f",
+    "contentHash": "5ddde676fb1394059bfac185c0518c3b94ef9a4361dec9ba671762887d2919ff",
     "topics": [
-      "Employee voice and power distribution",
-      "Voice in 21st century capitalism",
+      "Employee voice and political economy",
+      "Power distribution at work",
+      "Voice mechanisms and worker representation",
       "Platform capitalism and worker voice",
       "Institutional experimentation and voice regulation",
-      "Union renewal and state power",
       "Voice and control within firms",
-      "Worker silence and agency",
-      "Voices from the margins and systemic discrimination",
-      "Indigenous and migrant voice",
-      "Social movements and voice",
+      "Systemic discrimination and marginalized voices",
       "Voice under macro-political crises",
-      "Elite agendas and voice during crises",
-      "Cultures of solidarity and protest",
-      "Voice and cost-of-living movements",
-      "Power resources theory",
-      "Polycrisis and employment relations",
-      "Labour process and control",
-      "Collaborative work and community building",
-      "Labour governance in multinational corporations",
-      "Global value chains",
-      "Comparative capitalism and institutions",
-      "Systemic racism and patriarchy in work",
-      "Settler-colonial contexts and voice",
-      "Neoliberal capitalism and voice",
+      "Neoliberal capitalism and voice opportunities",
+      "Democratic backsliding and worker voice",
+      "Settler-colonial contexts and worker voice",
       "Digitalisation and voice channels",
       "Green transitions and worker voice",
-      "Good work charters"
+      "Power resources theory",
+      "Labour process and control",
+      "Comparative capitalism and institutions"
     ],
     "description": {
       "paragraphs": [
-        "This special issue examines how employee voice functions within power structures and broader political economic systems. While voice has traditionally been studied as feedback and dialogue, the editors argue that insufficient attention has been paid to how voice relates to systemic inequalities, contemporary transformations like digitalisation and climate transitions, and shifting distributions of actor power. The call seeks critical, interdisciplinary research that theorizes voice as fundamentally embedded in political economic relations rather than treating external contexts as background factors.",
-        "The special issue welcomes papers exploring five main areas: power and voice under contemporary capitalism; institutional spaces for regulating voice; voice and employer control dynamics; marginalized voices and systemic discrimination; and voice during macropolitical crises. Contributors should propose research challenging conventional assumptions about effective voice and generating evidence for activists, policymakers, and workers. Theory papers, empirical work using various methodologies, and interdisciplinary contributions are welcome, provided they make explicit contributions to employment relations scholarship."
+        "This special issue examines employee voice as a political mechanism within work and industrial relations, moving beyond narrow conceptions to understand how voice relates to broader power structures in the political economy. The collection seeks to bridge theoretical divides between voice scholarship and critical political economy perspectives, integrating concepts such as power resources theory, settler-colonial analysis, and systemic discrimination.",
+        "The issue invites critical and interdisciplinary research that challenges conventional understandings of voice effectiveness. Papers should examine how voice is shaped by or can challenge power asymmetries in contemporary capitalism, including platform capitalism, institutional spaces for voice regulation, employer-initiated voice within hierarchies, voices from marginalized groups, and voice dynamics during macro-political crises."
       ]
     },
     "tags": [
       "employee voice",
-      "political economy",
       "industrial relations",
-      "power structures",
-      "labour governance"
+      "political economy",
+      "labour relations",
+      "worker representation"
     ],
     "editors": [
       {
@@ -4423,17 +4527,17 @@
     "dates": [
       {
         "date": "2027-03-31T10:00:00.000Z",
-        "description": "Extended abstracts deadline (1000 words)",
+        "description": "Extended abstract submission deadline",
         "is_full_paper_submission_deadline": false
       },
       {
         "date": "2027-04-30T10:00:00.000Z",
-        "description": "Authors notified of abstract acceptance decisions",
+        "description": "Notification of abstract acceptance decision",
         "is_full_paper_submission_deadline": false
       },
       {
         "date": "2027-08-30T10:00:00.000Z",
-        "description": "Professional development workshop in Sydney, Australia",
+        "description": "Paper development workshop in Sydney, Australia",
         "is_full_paper_submission_deadline": false
       },
       {
@@ -4443,13 +4547,14 @@
       }
     ],
     "controle": {
-      "longueur": 1231,
+      "longueur": 890,
       "tauxCopie": 0,
       "relance": true,
       "topicsTropLongs": 0
     },
     "active": true,
-    "pubDate": "2026-11-17T23:12:41.586Z"
+    "pubDate": "2026-11-17T23:12:41.586Z",
+    "dateModification": "2026-12-24T14:50:26.335Z"
   },
   {
     "journal": "Creativity and Innovation Management",
@@ -4494,8 +4599,9 @@
       "relance": false,
       "topicsTropLongs": 0
     },
-    "active": true,
-    "pubDate": "2026-11-17T23:12:41.586Z"
+    "active": false,
+    "pubDate": "2026-11-17T23:12:41.586Z",
+    "gracePeriod": "2027-01-23T14:50:26.335Z"
   },
   {
     "journal": "Journal of International Accounting Research",
@@ -14261,8 +14367,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-09-21T08:26:56.052Z"
+    "active": false,
+    "pubDate": "2026-09-21T08:26:56.052Z",
+    "gracePeriod": "2027-01-23T14:50:26.335Z"
   },
   {
     "journal": "Journal of Business Venturing Insights",
@@ -28403,7 +28510,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-29T11:29:31.659Z"
+    "pubDate": "2026-08-29T11:29:31.659Z",
+    "gracePeriod": "2027-01-23T14:50:26.335Z"
   },
   {
     "journal": "Growth and Change",
@@ -28820,7 +28928,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-29T11:29:31.659Z"
+    "pubDate": "2026-08-29T11:29:31.659Z",
+    "gracePeriod": "2027-01-23T14:50:26.335Z"
   },
   {
     "journal": "Journal of Futures Markets",
@@ -30006,7 +30115,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-29T11:29:31.659Z"
+    "pubDate": "2026-08-29T11:29:31.659Z",
+    "gracePeriod": "2027-01-23T14:50:26.335Z"
   },
   {
     "journal": "Human Resource Management",
@@ -31593,7 +31703,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-29T11:29:31.659Z"
+    "pubDate": "2026-08-29T11:29:31.659Z",
+    "gracePeriod": "2027-01-23T14:50:26.335Z"
   },
   {
     "journal": "Canadian Journal of Administrative Sciences / Revue Canadienne des Sciences de l Administration",
@@ -36814,7 +36925,7 @@
     "url": "https://onlinelibrary.wiley.com/pb-assets/assets/17488583/cfp/CfP-SI-HRMScales2025-1749142310090.pdf",
     "title": "Advancing Robust Scale Development for Human Resource Management Research",
     "slug": "wiley-advancing-robust-scale-development-for-human-resource-management-research",
-    "contentHash": "ea56f75c4ab5896dd74c14122181bbc15e2d6b3095e21fa6879ef8e2716a9c48",
+    "contentHash": "d49d632a4f781f9a071d04f60f92410dd914abc263b7278ec5e61075f71835a5",
     "topics": [],
     "description": {
       "paragraphs": []
@@ -36822,20 +36933,16 @@
     "tags": [],
     "editors": [],
     "associate_editors": [],
-    "dates": [
-      {
-        "date": "2025-10-01T10:00:00.000Z",
-        "description": "Submission window opens",
-        "is_full_paper_submission_deadline": false
-      },
-      {
-        "date": "2025-11-30T11:00:00.000Z",
-        "description": "Submission window closes",
-        "is_full_paper_submission_deadline": true
-      }
-    ],
-    "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z"
+    "dates": [],
+    "active": true,
+    "pubDate": "2026-08-17T15:52:40.006Z",
+    "controle": {
+      "longueur": 0,
+      "tauxCopie": null,
+      "relance": false,
+      "topicsTropLongs": 0
+    },
+    "dateModification": "2026-12-24T14:50:26.335Z"
   },
   {
     "journal": "Corporate Governance An International Review",
@@ -37047,7 +37154,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z"
+    "pubDate": "2026-08-17T15:52:40.006Z",
+    "gracePeriod": "2027-01-23T14:50:26.335Z"
   },
   {
     "journal": "Human Resource Management Journal",
@@ -37243,8 +37351,9 @@
     "editors": [],
     "associate_editors": [],
     "dates": [],
-    "active": true,
-    "pubDate": "2026-08-17T15:52:40.006Z"
+    "active": false,
+    "pubDate": "2026-08-17T15:52:40.006Z",
+    "gracePeriod": "2027-01-23T14:50:26.335Z"
   },
   {
     "journal": "Journal of Supply Chain Management",
@@ -37444,8 +37553,9 @@
     "editors": [],
     "associate_editors": [],
     "dates": [],
-    "active": true,
-    "pubDate": "2026-08-17T15:52:40.006Z"
+    "active": false,
+    "pubDate": "2026-08-17T15:52:40.006Z",
+    "gracePeriod": "2027-01-23T14:50:26.335Z"
   },
   {
     "journal": "Journal of Consumer Behaviour",
@@ -37904,7 +38014,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z"
+    "pubDate": "2026-08-17T15:52:40.006Z",
+    "gracePeriod": "2027-01-23T14:50:26.335Z"
   },
   {
     "journal": "International Journal of Management Reviews",
@@ -44070,26 +44181,40 @@
     "url": "https://www.sciencedirect.com/special-issue/333137/academic-engagement-promises-potential-and-unintended-consequences",
     "title": "Academic Engagement: Promises, Potential, and Unintended Consequences",
     "slug": "elsevier-academic-engagement-promises-potential-and-unintended-consequences-2",
-    "contentHash": "596d3af5960afe8fb3541ba95bbccec74283e85f4c0bd206162db693c92c471c",
-    "topics": [],
+    "contentHash": "6416023161387cd8a6df9ef52248f66092c6bfd166681020ed148971bace7139",
+    "topics": [
+      "Academic engagement",
+      "Research policy",
+      "Higher education engagement"
+    ],
     "description": {
-      "paragraphs": []
+      "paragraphs": [
+        "This special issue examines academic engagement, exploring both its benefits and drawbacks. The collection invites scholarly work that critically investigates how academic institutions and researchers engage with external stakeholders and communities, considering the range of outcomes these interactions produce."
+      ]
     },
     "tags": [
+      "academic engagement",
       "research policy",
-      "academic engagement"
+      "higher education"
     ],
     "editors": [],
     "associate_editors": [],
     "dates": [
       {
-        "date": "2027-06-01T10:00:00.000Z",
+        "date": "2027-07-30T10:00:00.000Z",
         "description": "Submission deadline",
         "is_full_paper_submission_deadline": true
       }
     ],
     "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "controle": {
+      "longueur": 313,
+      "tauxCopie": 0,
+      "relance": false,
+      "topicsTropLongs": 0
+    },
+    "dateModification": "2026-12-24T14:50:26.335Z"
   },
   {
     "journal": "Journal of International Accounting, Auditing and Taxation",
@@ -44621,8 +44746,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "active": false,
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-01-23T14:50:26.335Z"
   },
   {
     "journal": "Journal of Experimental Social Psychology",
@@ -46748,8 +46874,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "active": false,
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-01-23T14:50:26.335Z"
   },
   {
     "journal": "Transportation Research Part A: Policy and Practice",
