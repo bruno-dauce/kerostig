@@ -22,10 +22,11 @@ function ms(valeur) {
 
 // Derniere date a laquelle la fiche d'un appel a change, en ms epoch, ou null.
 //
-// - dateModification, si le pipeline la porte (pas encore le cas : diffChecker
-//   ne pose pubDate qu'a la creation d'un appel) ;
-// - sinon pubDate, la date d'ajout. Pour un appel modifie depuis, elle retarde :
-//   c'est volontaire, un lastmod trop ancien vaut mieux qu'un lastmod faux ;
+// - dateModification, posee par diffChecker.mjs quand un appel connu change de
+//   contenu (absente des appels jamais modifies depuis son introduction) ;
+// - sinon pubDate, la date d'ajout. Pour un appel modifie avant l'introduction
+//   de dateModification, elle retarde : c'est volontaire, un lastmod trop
+//   ancien vaut mieux qu'un lastmod faux ;
 // - la cloture : passe l'echeance et la tolerance, la fiche prend son bandeau
 //   « appel clôturé » et sort des listes. Cette date est un changement de contenu.
 export function lastmodAppel(call, { maintenant = Date.now(), toleranceJours = 7 } = {}) {
