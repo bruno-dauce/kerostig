@@ -36666,8 +36666,7 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-18T07:45:36.781Z",
-    "gracePeriod": "2026-12-23T10:45:09.200Z"
+    "pubDate": "2026-08-18T07:45:36.781Z"
   },
   {
     "journal": "Business Ethics Quarterly",
@@ -36755,9 +36754,8 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": false,
-    "pubDate": "2026-08-18T07:45:36.781Z",
-    "gracePeriod": "2026-12-23T10:45:09.200Z"
+    "active": true,
+    "pubDate": "2026-08-18T07:45:36.781Z"
   },
   {
     "journal": "Management and Organization Review",
@@ -36914,8 +36912,7 @@
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
-    },
-    "gracePeriod": "2027-01-20T08:50:52.744Z"
+    }
   },
   {
     "journal": "Human Resource Management Journal",
