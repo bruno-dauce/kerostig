@@ -1,5 +1,66 @@
 [
   {
+    "journal": "Journal of Business Finance &amp Accounting",
+    "abbreviation": "wiley",
+    "issn": "1468-5957",
+    "metaTitle": "2027 JBFA CONFERENCE",
+    "url": "https://onlinelibrary.wiley.com/page/journal/14685957/homepage/call-for-papers/jbfa-conference",
+    "title": "2027 JBFA Conference",
+    "slug": "wiley-2027-jbfa-conference",
+    "contentHash": "ef25ec0834630e25c1057b7ab60815327c202542b2f5e0f650330fc821bebb7c",
+    "topics": [
+      "Financial and non-financial reporting",
+      "Performance measurement",
+      "Corporate finance",
+      "Accounting-based asset pricing",
+      "Corporate governance",
+      "Novel research methods and data",
+      "International perspectives",
+      "International institutional differences",
+      "Theoretical papers with empirical predictions",
+      "Critiques and reviews of international research literatures"
+    ],
+    "description": {
+      "paragraphs": [
+        "The JBFA Conference welcomes high-quality research papers in financial and non-financial reporting, performance measurement, corporate finance, accounting-based asset pricing, and corporate governance. The conference particularly encourages submissions using novel research methods or data, as well as papers adopting international perspectives or exploring international institutional differences."
+      ]
+    },
+    "tags": [
+      "accounting",
+      "finance",
+      "corporate governance",
+      "conference",
+      "research"
+    ],
+    "editors": [],
+    "associate_editors": [],
+    "dates": [
+      {
+        "date": "2026-12-10T11:00:00.000Z",
+        "description": "Original papers submission deadline",
+        "is_full_paper_submission_deadline": true
+      },
+      {
+        "date": "2027-03-01T11:00:00.000Z",
+        "description": "Notification of acceptance decisions",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2027-05-17T10:00:00.000Z",
+        "description": "Conference dates",
+        "is_full_paper_submission_deadline": false
+      }
+    ],
+    "controle": {
+      "longueur": 398,
+      "tauxCopie": 0,
+      "relance": false,
+      "topicsTropLongs": 0
+    },
+    "active": true,
+    "pubDate": "2026-12-29T23:59:08.762Z"
+  },
+  {
     "journal": "Human Resource Management Journal",
     "abbreviation": "wiley",
     "issn": "1748-8583",
@@ -4599,9 +4660,8 @@
       "relance": false,
       "topicsTropLongs": 0
     },
-    "active": false,
-    "pubDate": "2026-11-17T23:12:41.586Z",
-    "gracePeriod": "2027-01-23T14:50:26.335Z"
+    "active": true,
+    "pubDate": "2026-11-17T23:12:41.586Z"
   },
   {
     "journal": "Journal of International Accounting Research",
@@ -37057,8 +37117,9 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-17T15:52:40.006Z"
+    "active": false,
+    "pubDate": "2026-08-17T15:52:40.006Z",
+    "gracePeriod": "2027-01-28T23:59:08.762Z"
   },
   {
     "journal": "Journal of Supply Chain Management",
@@ -37086,8 +37147,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-17T15:52:40.006Z"
+    "active": false,
+    "pubDate": "2026-08-17T15:52:40.006Z",
+    "gracePeriod": "2027-01-28T23:59:08.762Z"
   },
   {
     "journal": "Journal of Consumer Behaviour",
@@ -37151,8 +37213,7 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z",
-    "gracePeriod": "2027-01-23T14:50:26.335Z"
+    "pubDate": "2026-08-17T15:52:40.006Z"
   },
   {
     "journal": "Human Resource Management Journal",
@@ -37279,8 +37340,9 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-17T15:52:40.006Z"
+    "active": false,
+    "pubDate": "2026-08-17T15:52:40.006Z",
+    "gracePeriod": "2027-01-28T23:59:08.762Z"
   },
   {
     "journal": "Journal of Supply Chain Management",
@@ -37308,8 +37370,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-17T15:52:40.006Z"
+    "active": false,
+    "pubDate": "2026-08-17T15:52:40.006Z",
+    "gracePeriod": "2027-01-28T23:59:08.762Z"
   },
   {
     "journal": "Journal of Supply Chain Management",
@@ -37328,8 +37391,9 @@
     "editors": [],
     "associate_editors": [],
     "dates": [],
-    "active": true,
-    "pubDate": "2026-08-17T15:52:40.006Z"
+    "active": false,
+    "pubDate": "2026-08-17T15:52:40.006Z",
+    "gracePeriod": "2027-01-28T23:59:08.762Z"
   },
   {
     "journal": "Creativity and Innovation Management",
@@ -37348,9 +37412,8 @@
     "editors": [],
     "associate_editors": [],
     "dates": [],
-    "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z",
-    "gracePeriod": "2027-01-23T14:50:26.335Z"
+    "active": true,
+    "pubDate": "2026-08-17T15:52:40.006Z"
   },
   {
     "journal": "Journal of Supply Chain Management",
@@ -37376,7 +37439,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z"
+    "pubDate": "2026-08-17T15:52:40.006Z",
+    "gracePeriod": "2027-01-28T23:59:08.762Z"
   },
   {
     "journal": "Human Resource Management Journal",
@@ -38011,8 +38075,7 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z",
-    "gracePeriod": "2027-01-23T14:50:26.335Z"
+    "pubDate": "2026-08-17T15:52:40.006Z"
   },
   {
     "journal": "International Journal of Management Reviews",
@@ -38074,7 +38137,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z"
+    "pubDate": "2026-08-17T15:52:40.006Z",
+    "gracePeriod": "2027-01-28T23:59:08.762Z"
   },
   {
     "journal": "Revue de l'Entrepreneuriat",
@@ -48050,7 +48114,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-01-28T23:59:08.762Z"
   },
   {
     "journal": "Information Processing & Management",
@@ -48616,7 +48681,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-01-28T23:59:08.762Z"
   },
   {
     "journal": "International Journal of Project Management",
