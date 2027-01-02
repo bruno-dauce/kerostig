@@ -1,5 +1,246 @@
 [
   {
+    "journal": "Journal of Retailing",
+    "abbreviation": "elsevier",
+    "issn": "1873-3271",
+    "metaTitle": "Healthy and Sustainable Food Choices in Retailing",
+    "url": "https://www.sciencedirect.com/special-issue/340390/healthy-and-sustainable-food-choices-in-retailing",
+    "title": "Healthy and Sustainable Food Choices in Retailing",
+    "slug": "elsevier-healthy-and-sustainable-food-choices-in-retailing",
+    "contentHash": "22f1b4187028f377f7bbf4d70d2cd73c2cd355c4a3dcb252b3b5f8a150382776",
+    "topics": [
+      "Healthy food choices",
+      "Sustainable food choices",
+      "Retailing"
+    ],
+    "description": {
+      "paragraphs": [
+        "This special issue of the Journal of Retailing explores research on how retail environments and practices influence consumer choices toward healthier and more sustainable food options. The issue aims to advance understanding of the mechanisms through which retailers can promote food selections that benefit both consumer health and environmental sustainability."
+      ]
+    },
+    "tags": [
+      "food retail",
+      "health",
+      "sustainability",
+      "consumer behavior"
+    ],
+    "editors": [],
+    "associate_editors": [],
+    "dates": [
+      {
+        "date": "2027-04-30T10:00:00.000Z",
+        "description": "Submission deadline",
+        "is_full_paper_submission_deadline": true
+      }
+    ],
+    "controle": {
+      "longueur": 362,
+      "tauxCopie": 0,
+      "relance": false,
+      "topicsTropLongs": 0
+    },
+    "active": true,
+    "pubDate": "2027-01-02T18:07:08.504Z"
+  },
+  {
+    "journal": "Safety Science",
+    "abbreviation": "elsevier",
+    "issn": "1879-1042",
+    "metaTitle": "Working on Safety 2026 (WOS2026)",
+    "url": "https://www.sciencedirect.com/special-issue/340293/working-on-safety-2026-wos2026",
+    "title": "Working on Safety 2026",
+    "slug": "elsevier-working-on-safety-2026-wos2026",
+    "contentHash": "0ca14c143272cd644ab7d4d3dadc8d714dd55fa21d69092b81d612390fbae664",
+    "topics": [
+      "Safety science",
+      "Occupational safety",
+      "Workplace hazards",
+      "Safety management",
+      "Risk assessment",
+      "Safety culture",
+      "Accident prevention",
+      "Safety intervention",
+      "Safety behavior",
+      "Hazard mitigation"
+    ],
+    "description": {
+      "paragraphs": [
+        "This special issue focuses on contemporary safety science research and practice. The call invites submissions that contribute to understanding and improving workplace safety through various theoretical and practical approaches. The work encompasses occupational health and safety concerns and their management in working environments."
+      ]
+    },
+    "tags": [
+      "safety science",
+      "occupational safety",
+      "workplace safety"
+    ],
+    "editors": [],
+    "associate_editors": [],
+    "dates": [
+      {
+        "date": "2027-07-19T10:00:00.000Z",
+        "description": "Submission deadline",
+        "is_full_paper_submission_deadline": true
+      }
+    ],
+    "controle": {
+      "longueur": 334,
+      "tauxCopie": 0,
+      "relance": false,
+      "topicsTropLongs": 0
+    },
+    "active": true,
+    "pubDate": "2027-01-02T18:07:08.504Z"
+  },
+  {
+    "journal": "Journal of Enterprising Communities: People and Places in the Global Economy",
+    "abbreviation": "emerald",
+    "issn": "1750-6212",
+    "metaTitle": "Enterprising Futures and The Dynamics of South-South Partnerships: Emerging Ecosystems in Africa and South Asia",
+    "url": "https://www.emerald.com/jec/calls-for-submissions/2285/Enterprising-Futures-and-The-Dynamics-of-South?searchresult=1",
+    "title": "Enterprising Futures and The Dynamics of South–South Partnerships: Emerging Ecosystems in Africa and South Asia",
+    "slug": "emerald-enterprising-futures-and-the-dynamics-of-south-south-partnerships-emerging-ecosystems-in-africa-and-south-asia",
+    "contentHash": "0cb4c264355a357c6ea2166f7234fb625d75a2cd41180edcf8dcccabf15971a3",
+    "topics": [
+      "South-South collaborations and entrepreneurial ecosystems",
+      "Grassroots and community-based enterprises",
+      "Academic and educational entrepreneurship ecosystems",
+      "Corporate and intrapreneurial ecosystems in emerging markets",
+      "Youth, gender, and diaspora entrepreneurship networks",
+      "Sport entrepreneurship and global sporting events",
+      "Public-private partnerships and policy-driven ecosystems",
+      "Policy, regulation, and institutional support for entrepreneurship",
+      "Cultural, social, and digital transformations in enterprise creation",
+      "University roles in fostering entrepreneurial capability"
+    ],
+    "description": {
+      "paragraphs": [
+        "This special issue examines emerging entrepreneurial ecosystems at the intersection of Africa and South Asia, responding to shifting dynamics in South-South partnerships. The collection addresses how recent geopolitical changes and trade disruptions are reshaping entrepreneurship across the Global South, from state-owned enterprises to grassroots initiatives and academic collaboration.",
+        "The issue explores how interconnected systems—including community enterprises, university-industry partnerships, corporate innovation, and diaspora networks—are being transformed through cross-border knowledge exchange. It aims to advance understanding of entrepreneurship and innovation by drawing insights from African and South Asian contexts and examining how South-South linkages differ from traditional development models."
+      ]
+    },
+    "tags": [
+      "entrepreneurship",
+      "south-south partnerships",
+      "africa",
+      "south asia",
+      "emerging markets",
+      "ecosystems"
+    ],
+    "editors": [
+      {
+        "name": "Nnamdi Madichie",
+        "affiliation": "Gordon Institute of Business Science, University of Pretoria"
+      },
+      {
+        "name": "Meghna Chhabra",
+        "affiliation": "Delhi School of Business"
+      },
+      {
+        "name": "Natanya Meyer",
+        "affiliation": "University of Johannesburg"
+      }
+    ],
+    "associate_editors": [],
+    "dates": [
+      {
+        "date": "2027-01-01T11:00:00.000Z",
+        "description": "Opening date for manuscript submissions",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2027-03-31T10:00:00.000Z",
+        "description": "Closing date for manuscript submissions",
+        "is_full_paper_submission_deadline": true
+      }
+    ],
+    "controle": {
+      "longueur": 816,
+      "tauxCopie": 0,
+      "relance": true,
+      "topicsTropLongs": 0
+    },
+    "active": true,
+    "pubDate": "2027-01-02T18:07:08.504Z"
+  },
+  {
+    "journal": "International Journal of Gender and Entrepreneurship",
+    "abbreviation": "emerald",
+    "issn": "1756-6274",
+    "metaTitle": "Entrepreneurship as Extraction: Gender, Power, and the Political Economy of Empowerment",
+    "url": "https://www.emerald.com/ijge/calls-for-submissions/2284/Entrepreneurship-as-Extraction-Gender-Power-and?searchresult=1",
+    "title": "Entrepreneurship as Extraction: Gender, Power, and the Political Economy of Empowerment",
+    "slug": "emerald-entrepreneurship-as-extraction-gender-power-and-the-political-economy-of-empowerment",
+    "contentHash": "4a0897a02bedc5d3bb231a2d586a7987993585cb8723c5e340b7def2d7871b26",
+    "topics": [
+      "Debt, microfinance, and financialisation in women's entrepreneurship",
+      "Unpaid labour and household-level resource redistribution",
+      "Digital platforms and algorithmic forms of value capture",
+      "Informality, survival entrepreneurship, and structural vulnerability",
+      "Crisis-driven entrepreneurship",
+      "Policy discourses of empowerment and self-reliance",
+      "Intersectional analyses",
+      "Feminist political economy perspectives on entrepreneurship",
+      "Financial extraction mechanisms",
+      "Labour and social reproduction extraction",
+      "Digital and platform-based extraction",
+      "Policy and governance extraction"
+    ],
+    "description": {
+      "paragraphs": [
+        "This special issue reconceptualises entrepreneurship as a site of extraction rather than automatic empowerment. It examines how entrepreneurial systems may systematically appropriate women's labour, time, social relations, and resources under structural inequality, while externalising risks and limiting wealth accumulation.",
+        "The collection focuses on four mechanisms of extraction: financial systems generating value through debt and risk transfer; unpaid and affective labour within entrepreneurial households; digital platforms capturing data while leaving precarity with entrepreneurs; and policy frameworks shifting state responsibility to individuals. The issue bridges micro-level entrepreneurial practices with broader political-economic structures including financialisation, platform capitalism, and state restructuring.",
+        "Contributions should engage with extraction mechanisms and address how women navigate extractive dynamics, how institutions shape extraction intensity, and what alternative entrepreneurship models might reduce extractive pressures."
+      ]
+    },
+    "tags": [
+      "gender and entrepreneurship",
+      "political economy",
+      "extraction",
+      "value capture",
+      "feminist economics",
+      "women's empowerment"
+    ],
+    "editors": [
+      {
+        "name": "Bridget N. O. Irene",
+        "affiliation": "De Montfort University"
+      },
+      {
+        "name": "Joan Lockyer",
+        "affiliation": "."
+      },
+      {
+        "name": "Henry Aluko",
+        "affiliation": "York St Johns"
+      },
+      {
+        "name": "Elona Ndlovu",
+        "affiliation": "Tswhane University of Technology"
+      }
+    ],
+    "associate_editors": [],
+    "dates": [
+      {
+        "date": "2026-01-12T11:00:00.000Z",
+        "description": "Opening date for manuscript submissions",
+        "is_full_paper_submission_deadline": false
+      },
+      {
+        "date": "2027-11-30T11:00:00.000Z",
+        "description": "Closing date for manuscript submissions",
+        "is_full_paper_submission_deadline": true
+      }
+    ],
+    "controle": {
+      "longueur": 1060,
+      "tauxCopie": 0.03333333333333333,
+      "relance": true,
+      "topicsTropLongs": 0
+    },
+    "active": true,
+    "pubDate": "2027-01-02T18:07:08.504Z"
+  },
+  {
     "journal": "Journal of Business Finance &amp Accounting",
     "abbreviation": "wiley",
     "issn": "1468-5957",
@@ -732,40 +973,36 @@
     "url": "https://www.sciencedirect.com/special-issue/340045/prevention-in-transition-social-inequalities-misuses-and-emerging-preventive-technologies",
     "title": "Prevention in Transition: Social Inequalities, Misuses, and Emerging Preventive Technologies",
     "slug": "elsevier-prevention-in-transition-social-inequalities-misuses-and-emerging-preventive-technologies",
-    "contentHash": "2acc8c9a96012c9f574d4ca8786c62574a624d68f0d15f58aa10424ca503bcee",
-    "topics": [
-      "Social inequalities and prevention",
-      "Prevention misuses",
-      "Emerging preventive technologies"
-    ],
+    "contentHash": "c811441821d5e547d076587ffe5e3e7c63c6c17128fcd29fda27ad5740907d5d",
+    "topics": [],
     "description": {
       "paragraphs": [
-        "This special issue examines how preventive approaches are evolving amid social inequalities and technological change. It addresses challenges where prevention strategies may be misapplied or misused, and explores how new preventive technologies are reshaping health interventions and policies across different populations."
+        "This special issue in Social Science & Medicine examines prevention practices and policies in contexts of social change and transition. It addresses how preventive approaches intersect with social inequalities, potential misuses of prevention frameworks, and the emergence of new preventive technologies."
       ]
     },
     "tags": [
       "prevention",
       "social inequalities",
-      "emerging technologies",
       "public health"
     ],
     "editors": [],
     "associate_editors": [],
     "dates": [
       {
-        "date": "2027-01-15T11:00:00.000Z",
+        "date": "2027-01-31T11:00:00.000Z",
         "description": "Submission deadline",
         "is_full_paper_submission_deadline": true
       }
     ],
     "controle": {
-      "longueur": 322,
+      "longueur": 304,
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
     },
     "active": true,
-    "pubDate": "2026-12-17T14:44:30.961Z"
+    "pubDate": "2026-12-17T14:44:30.961Z",
+    "dateModification": "2027-01-02T18:07:08.504Z"
   },
   {
     "journal": "Transport Policy",
@@ -1374,28 +1611,27 @@
     "url": "https://www.emerald.com/ijchm/calls-for-submissions/2279/Hospitality-Experience-Design-Service-Innovation?searchresult=1",
     "title": "Hospitality Experience Design & Service Innovation for Niche Markets",
     "slug": "emerald-hospitality-experience-design-and-service-innovation-for-niche-markets",
-    "contentHash": "de9d10b8c4afacb95fd0360289661690c758c3d583139bb540085b495ba071ff",
+    "contentHash": "e945fc6a3ba217d9756be65d701b88fefed8c4f858130c02a0aae9f30f5a461c",
     "topics": [
-      "Niche Market Identification and Consumer Understanding",
-      "Experience Design and Co-Creation in Specialized Hospitality Contexts",
-      "Service Innovation and Emerging Technologies for Niche Segments",
-      "Authenticity, Meaning, and Emotional Engagement in Niche Hospitality Consumption",
-      "Inclusive and Sustainable Hospitality Innovation",
-      "Strategic and Organizational Implications"
+      "Niche market identification and consumer understanding",
+      "Experience design and co-creation in specialized hospitality contexts",
+      "Service innovation and emerging technologies for niche segments",
+      "Authenticity, meaning, and emotional engagement in niche hospitality consumption",
+      "Inclusive and sustainable hospitality innovation",
+      "Strategic and organizational implications of niche-focused business models"
     ],
     "description": {
       "paragraphs": [
-        "The hospitality industry faces pressure to move beyond standardized service models and address increasingly diverse consumer preferences. Niche markets—distinct consumer segments with specialized needs and identities such as wellness tourists, neurodivergent guests, digital nomads, and sustainability-conscious travelers—require hospitality organizations to fundamentally rethink how experiences are designed and services are delivered to generate competitive advantages.",
-        "This special issue seeks to advance understanding of how hospitality organizations create distinctive experiences and develop service innovations for niche markets. It encourages interdisciplinary research that integrates hospitality management, consumer psychology, service innovation, and emerging technologies to uncover generalizable insights into when and how niche-specific consumer needs drive hospitality innovation, and what organizational capabilities enable its success.",
-        "The collection aims to establish a forward-looking research agenda that positions niche markets as catalysts for reconceptualizing hospitality experience design, service innovation, and sustainable value creation."
+        "The hospitality industry must move beyond standardized service models toward specialized offerings for diverse consumer segments. Niche markets—narrow segments with distinct preferences such as wellness tourists, aging populations, neurodivergent guests, digital nomads, and sustainability-conscious consumers—require organizations to fundamentally reconsider how experiences are designed and services delivered.",
+        "This special issue advances understanding of how hospitality organizations design distinctive experiences and develop service innovations for niche markets. It welcomes theoretical and empirical research bridging hospitality management with consumer psychology and innovation management, examining how consumer heterogeneity drives hospitality innovation and what organizational capabilities enable success in specialized contexts."
       ]
     },
     "tags": [
-      "hospitality management",
-      "service innovation",
+      "hospitality",
       "niche markets",
       "experience design",
-      "consumer psychology"
+      "service innovation",
+      "consumer experience"
     ],
     "editors": [
       {
@@ -1434,13 +1670,14 @@
       }
     ],
     "controle": {
-      "longueur": 1166,
-      "tauxCopie": 0.05185185185185185,
-      "relance": false,
+      "longueur": 843,
+      "tauxCopie": 0.05434782608695652,
+      "relance": true,
       "topicsTropLongs": 0
     },
     "active": true,
-    "pubDate": "2026-12-17T14:44:30.961Z"
+    "pubDate": "2026-12-17T14:44:30.961Z",
+    "dateModification": "2027-01-02T18:07:08.504Z"
   },
   {
     "journal": "British Food Journal",
@@ -1665,8 +1902,9 @@
       "relance": true,
       "topicsTropLongs": 0
     },
-    "active": true,
-    "pubDate": "2026-12-17T14:44:30.961Z"
+    "active": false,
+    "pubDate": "2026-12-17T14:44:30.961Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Industrial Management & Data Systems",
@@ -6147,7 +6385,7 @@
       "relance": true,
       "topicsTropLongs": 0
     },
-    "active": true,
+    "active": false,
     "pubDate": "2026-11-02T09:26:51.424Z"
   },
   {
@@ -8543,8 +8781,9 @@
       "relance": true,
       "topicsTropLongs": 0
     },
-    "active": true,
-    "pubDate": "2026-10-17T17:01:51.922Z"
+    "active": false,
+    "pubDate": "2026-10-17T17:01:51.922Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "International Journal of Managing Projects in Business",
@@ -10816,8 +11055,9 @@
       "relance": false,
       "topicsTropLongs": 0
     },
-    "active": true,
-    "pubDate": "2026-09-30T23:00:11.523Z"
+    "active": false,
+    "pubDate": "2026-09-30T23:00:11.523Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of Product & Brand Management",
@@ -12532,7 +12772,7 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-09-26T23:07:58.478Z"
   },
   {
@@ -17069,7 +17309,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-09-06T09:51:06.483Z"
+    "pubDate": "2026-09-06T09:51:06.483Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of Informetrics",
@@ -17833,7 +18074,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-09-06T09:51:06.483Z"
+    "pubDate": "2026-09-06T09:51:06.483Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Technology in Society",
@@ -18337,8 +18579,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-09-06T09:51:06.483Z"
+    "active": false,
+    "pubDate": "2026-09-06T09:51:06.483Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Cities",
@@ -18517,8 +18760,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-09-06T09:51:06.483Z"
+    "active": false,
+    "pubDate": "2026-09-06T09:51:06.483Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of Systems and Software",
@@ -19234,8 +19478,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-09-06T09:51:06.483Z"
+    "active": false,
+    "pubDate": "2026-09-06T09:51:06.483Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of Organizational Effectiveness: People and Performance",
@@ -19533,14 +19778,15 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-09-06T09:51:06.483Z",
     "controle": {
       "longueur": 862,
       "tauxCopie": 0,
       "relance": true,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of Consumer Marketing",
@@ -19858,8 +20104,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-09-06T09:51:06.483Z"
+    "active": false,
+    "pubDate": "2026-09-06T09:51:06.483Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Kybernetes",
@@ -19905,7 +20152,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-09-06T09:51:06.483Z"
   },
   {
@@ -21102,14 +21349,15 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-09-06T09:51:06.483Z",
     "controle": {
       "longueur": 1029,
       "tauxCopie": 0,
       "relance": true,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Kybernetes",
@@ -21225,8 +21473,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-09-06T09:51:06.483Z"
+    "active": false,
+    "pubDate": "2026-09-06T09:51:06.483Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "VINE Journal of Information and Knowledge Management Systems",
@@ -26856,7 +27105,7 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-29T11:29:31.659Z"
   },
   {
@@ -29666,7 +29915,7 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-29T11:29:31.659Z"
   },
   {
@@ -30105,7 +30354,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-29T11:29:31.659Z"
   },
   {
@@ -35635,7 +35884,7 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-18T17:57:56.114Z"
   },
   {
@@ -37117,9 +37366,8 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z",
-    "gracePeriod": "2027-01-28T23:59:08.762Z"
+    "active": true,
+    "pubDate": "2026-08-17T15:52:40.006Z"
   },
   {
     "journal": "Journal of Supply Chain Management",
@@ -37147,9 +37395,8 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z",
-    "gracePeriod": "2027-01-28T23:59:08.762Z"
+    "active": true,
+    "pubDate": "2026-08-17T15:52:40.006Z"
   },
   {
     "journal": "Journal of Consumer Behaviour",
@@ -37340,9 +37587,8 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z",
-    "gracePeriod": "2027-01-28T23:59:08.762Z"
+    "active": true,
+    "pubDate": "2026-08-17T15:52:40.006Z"
   },
   {
     "journal": "Journal of Supply Chain Management",
@@ -37370,9 +37616,8 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z",
-    "gracePeriod": "2027-01-28T23:59:08.762Z"
+    "active": true,
+    "pubDate": "2026-08-17T15:52:40.006Z"
   },
   {
     "journal": "Journal of Supply Chain Management",
@@ -37391,9 +37636,8 @@
     "editors": [],
     "associate_editors": [],
     "dates": [],
-    "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z",
-    "gracePeriod": "2027-01-28T23:59:08.762Z"
+    "active": true,
+    "pubDate": "2026-08-17T15:52:40.006Z"
   },
   {
     "journal": "Creativity and Innovation Management",
@@ -37439,8 +37683,7 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z",
-    "gracePeriod": "2027-01-28T23:59:08.762Z"
+    "pubDate": "2026-08-17T15:52:40.006Z"
   },
   {
     "journal": "Human Resource Management Journal",
@@ -38036,7 +38279,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-17T15:52:40.006Z"
   },
   {
@@ -38137,8 +38380,7 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-17T15:52:40.006Z",
-    "gracePeriod": "2027-01-28T23:59:08.762Z"
+    "pubDate": "2026-08-17T15:52:40.006Z"
   },
   {
     "journal": "Revue de l'Entrepreneuriat",
@@ -40270,7 +40512,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-12T16:46:36.302Z",
     "controle": {
       "longueur": 352,
@@ -44336,7 +44578,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Transportation Research Part A: Policy and Practice",
@@ -45263,7 +45506,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Food Policy",
@@ -46470,7 +46714,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of Economic Behavior & Organization",
@@ -46692,7 +46937,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Transportation Research Part A: Policy and Practice",
@@ -46753,8 +46999,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "active": false,
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of International Money and Finance",
@@ -46852,14 +47099,15 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T10:27:21.121Z",
     "controle": {
       "longueur": 339,
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Government Information Quarterly",
@@ -46966,8 +47214,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "active": false,
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Transportation Research Part B: Methodological",
@@ -47243,29 +47492,38 @@
     "url": "https://www.sciencedirect.com/special-issue/329889/improving-productivity-in-health-care",
     "title": "Improving productivity in health care",
     "slug": "elsevier-improving-productivity-in-health-care",
-    "contentHash": "7a0c723178f4df4872d8176a86cf10a3b8d67928cb8b0dd3648ff021cef1e111",
-    "topics": [],
+    "contentHash": "e9c2a4eecdfd391dead41239aa552142ec0c7a1449eb3e06fed475d9bb626de5",
+    "topics": [
+      "Health care productivity"
+    ],
     "description": {
       "paragraphs": [
-        "This special issue focuses on approaches to enhance productivity within health care systems. It seeks submissions that address strategies and innovations aimed at improving the efficiency and effectiveness of health care delivery."
+        "This special issue focuses on strategies and approaches to enhance productivity within health care systems. The call invites research that addresses practical solutions for improving efficiency and effectiveness in health care delivery and operations."
       ]
     },
     "tags": [
-      "health care",
-      "productivity",
-      "health policy"
+      "health policy",
+      "health care systems",
+      "productivity"
     ],
     "editors": [],
     "associate_editors": [],
     "dates": [
       {
-        "date": "2026-12-31T11:00:00.000Z",
+        "date": "2027-03-31T10:00:00.000Z",
         "description": "Submission deadline",
         "is_full_paper_submission_deadline": true
       }
     ],
     "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "controle": {
+      "longueur": 251,
+      "tauxCopie": 0,
+      "relance": false,
+      "topicsTropLongs": 0
+    },
+    "dateModification": "2027-01-02T18:07:08.504Z"
   },
   {
     "journal": "Journal of International Management",
@@ -47483,8 +47741,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "active": false,
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Food Policy",
@@ -47680,7 +47939,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of International Accounting, Auditing and Taxation",
@@ -47745,8 +48005,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "active": false,
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of Environmental Management",
@@ -47771,8 +48032,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "active": false,
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of Financial Stability",
@@ -48114,8 +48376,7 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-11T10:27:21.121Z",
-    "gracePeriod": "2027-01-28T23:59:08.762Z"
+    "pubDate": "2026-08-11T10:27:21.121Z"
   },
   {
     "journal": "Information Processing & Management",
@@ -49091,7 +49352,8 @@
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of International Management",
@@ -49146,8 +49408,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "active": false,
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Computers & Industrial Engineering",
@@ -49179,7 +49442,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "European Management Journal",
@@ -49314,8 +49578,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "active": false,
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Omega",
@@ -49566,8 +49831,9 @@
     "editors": [],
     "associate_editors": [],
     "dates": [],
-    "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "active": false,
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Transportation Research Part D: Transport and Environment",
@@ -49842,8 +50108,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "active": false,
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Industrial Marketing Management",
@@ -50000,7 +50267,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Industrial Marketing Management",
@@ -50146,8 +50414,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "active": false,
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of International Money and Finance",
@@ -50467,7 +50736,8 @@
       }
     ],
     "active": false,
-    "pubDate": "2026-08-11T10:27:21.121Z"
+    "pubDate": "2026-08-11T10:27:21.121Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "International Journal of Research in Marketing",
@@ -51768,7 +52038,7 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T00:55:16.972Z"
   },
   {
@@ -53479,7 +53749,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T00:55:16.972Z"
   },
   {
@@ -53764,7 +54034,7 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T00:55:16.972Z"
   },
   {
@@ -54295,7 +54565,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T00:55:16.972Z"
   },
   {
@@ -54358,7 +54628,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T00:55:16.972Z"
   },
   {
@@ -55045,7 +55315,7 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T00:55:16.972Z"
   },
   {
@@ -57016,7 +57286,7 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-11T00:55:16.972Z"
   },
   {
@@ -58228,14 +58498,15 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2026-08-10T23:47:12.235Z",
     "controle": {
       "longueur": 1090,
       "tauxCopie": 0,
       "relance": false,
       "topicsTropLongs": 0
-    }
+    },
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of Managerial Psychology",
@@ -58922,8 +59193,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-10T23:47:12.235Z"
+    "active": false,
+    "pubDate": "2026-08-10T23:47:12.235Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "Journal of Service Management",
@@ -59149,8 +59421,9 @@
         "is_full_paper_submission_deadline": true
       }
     ],
-    "active": true,
-    "pubDate": "2026-08-10T23:47:12.235Z"
+    "active": false,
+    "pubDate": "2026-08-10T23:47:12.235Z",
+    "gracePeriod": "2027-02-01T18:07:08.504Z"
   },
   {
     "journal": "International Marketing Review",
@@ -61501,7 +61774,7 @@
         "is_full_paper_submission_deadline": false
       }
     ],
-    "active": true,
+    "active": false,
     "pubDate": "2025-08-14T03:33:30.272Z"
   },
   {
